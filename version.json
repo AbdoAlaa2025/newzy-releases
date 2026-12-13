@@ -1,7 +1,7 @@
 {
-  "version": "0.3.1",
-  "url": "https://github.com/AbdoAlaa2025/newzy-releases/releases/download/v0.3.1/newzy-life-0.3.1.apk",
-  "size": 55619241,
-  "sha256": "d25dceebbf158d1003d11de6e4bad7197498233a8cf3fd27e2a4305efe6d1640",
-  "notes": "0.3.1 - hardened online: hashed room topic, AES-256 payloads, no personal ids, rate limits. 0.3.0 - online plaza and world chat."
+  "version": "0.3.2",
+  "url": "https://github.com/AbdoAlaa2025/newzy-releases/releases/download/v0.3.2/newzy-life-0.3.2.apk",
+  "size": 55623337,
+  "sha256": "738eca51eb4f65210d959839c4948b1eb986b13d93ce7e83f1b018b957839c12",
+  "notes": "0.3.2 - new outfits and home decor. 0.3.1 - hardened online. 0.3.0 - online plaza and chat."
 }
