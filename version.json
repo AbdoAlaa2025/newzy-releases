@@ -1,8 +1,8 @@
 {
-  "version": "0.9.11",
-  "versionCode": 55,
-  "url": "https://github.com/AbdoAlaa2025/newzy-releases/releases/download/v0.9.11/newzy-life-0.9.11.apk",
-  "sha256": "7c2cb7f84e7d19a415038b8f44ce1e102eed0af8e9690203fdef7aa97412bcbc",
-  "size": 161215073,
-  "notes": "Plaza life: NPCs walk routes and greet you in passing, outfit compliments, day/sunset/night cycle with lamps switching on, softer night shadows."
+  "version": "0.9.12",
+  "versionCode": 56,
+  "url": "https://github.com/AbdoAlaa2025/newzy-releases/releases/download/v0.9.12/newzy-life-0.9.12.apk",
+  "sha256": "b07ecb51670b4e3e260b183374a82be0e7a4fe19c606b78987ed9192cb7d5296",
+  "size": 161223565,
+  "notes": "Night readability: real lamp lights with ground light circles, trees darken at night, no night shadow artifacts, NPCs keep distance from the player."
 }
