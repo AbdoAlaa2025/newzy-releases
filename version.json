@@ -1,8 +1,8 @@
 {
-  "version": "0.8.0",
-  "versionCode": 39,
-  "url": "https://github.com/AbdoAlaa2025/newzy-releases/releases/download/v0.8.0/newzy-life-0.8.0.apk",
-  "sha256": "274e530aeafa041016cde69d6419ad0d069aad6a34e73964cede3754791ebc8d",
+  "version": "0.8.1",
+  "versionCode": 40,
+  "url": "https://github.com/AbdoAlaa2025/newzy-releases/releases/download/v0.8.1/newzy-life-0.8.1.apk",
+  "sha256": "dd4923fc20fbaf117ea280a914c85a85265d830bff0665d3815b23f5b86d3856",
   "size": 161139622,
-  "notes": "Bed pose finished: body on the bedding, head on the pillow facing the camera, arms along the body with the palm flat on the blanket. Whole bed and whole body in frame."
+  "notes": "Levels and badges: level 12 badge is Legend 3, and the last two levels reward a white wardrobe and a chandelier instead of items you already own."
 }
