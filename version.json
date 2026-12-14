@@ -1,8 +1,8 @@
 {
-  "version": "0.8.2",
-  "versionCode": 41,
-  "url": "https://github.com/AbdoAlaa2025/newzy-releases/releases/download/v0.8.2/newzy-life-0.8.2.apk",
-  "sha256": "b2afb8a346bfc5ea6ccb4bc71690d3a350d813980f36cb4d3aff80942202d220",
+  "version": "0.8.3",
+  "versionCode": 42,
+  "url": "https://github.com/AbdoAlaa2025/newzy-releases/releases/download/v0.8.3/newzy-life-0.8.3.apk",
+  "sha256": "45965e80b85ee5dab4c3fccdeb2aaf427990740f113e752d7d4ec37861ccb19f",
   "size": 161147814,
-  "notes": "Visit mode: three ready-made homes you can enter from the plaza, each with its own furniture and colours. Editing and buying are locked inside someone else's home."
+  "notes": "Table tops render as wood (no black holes) and the bed is a single assembled piece; divider moved away from the bed, leftover pink slab removed."
 }
