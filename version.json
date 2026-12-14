@@ -1,8 +1,8 @@
 {
-  "version": "0.7.8",
-  "versionCode": 37,
-  "url": "https://github.com/AbdoAlaa2025/newzy-releases/releases/download/v0.7.8/newzy-life-0.7.8.apk",
-  "sha256": "fa8845ad57d225e3526265d3114604209cbec456bc53676054f50efb00359f81",
+  "version": "0.7.9",
+  "versionCode": 38,
+  "url": "https://github.com/AbdoAlaa2025/newzy-releases/releases/download/v0.7.9/newzy-life-0.7.9.apk",
+  "sha256": "e6a1ce89ed6b0c38541db07e5c833f4ce30203be9254bc46e3979f59a924a84d",
   "size": 161139622,
-  "notes": "Bed: body now rests on the mattress with the head at the pillow and the feet flat on it; camera looks at the bed from the side instead of over the pillows. Camera no longer sits inside furniture (0.70x1.60 m clearance box) and the sitting camera is a 3/4 angle, so the marble counter edge is out of the chair frame."
+  "notes": "Bed: the body lies on top of the bedding with the head on the mattress and the face toward the camera; the camera shows the whole bed and the whole body. Bed pillows are smaller and sit at the headboard."
 }
