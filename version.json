@@ -1,8 +1,8 @@
 {
-  "version": "0.9.21",
-  "versionCode": 65,
-  "url": "https://github.com/AbdoAlaa2025/newzy-releases/releases/download/v0.9.21/newzy-life-0.9.21.apk",
-  "sha256": "48815fa7e055945d4f9ae56713d4d7d7105758e86238db5d33cdbb8100ed245d",
-  "size": 161240249,
+  "version": "0.9.22",
+  "versionCode": 66,
+  "url": "https://github.com/AbdoAlaa2025/newzy-releases/releases/download/v0.9.22/newzy-life-0.9.22.apk",
+  "sha256": "ac37450a16ee3c5a6bccfbf6727a5fb6f1649559cd6163941c89c43b352c2f9c",
+  "size": 161244486,
   "notes": "Mission screen: fixed subtitle, big-money card with badge and progress bar, readable counters."
 }
