@@ -1,8 +1,8 @@
 {
-  "version": "0.9.22",
-  "versionCode": 66,
-  "url": "https://github.com/AbdoAlaa2025/newzy-releases/releases/download/v0.9.22/newzy-life-0.9.22.apk",
-  "sha256": "ac37450a16ee3c5a6bccfbf6727a5fb6f1649559cd6163941c89c43b352c2f9c",
+  "version": "0.9.23",
+  "versionCode": 67,
+  "url": "https://github.com/AbdoAlaa2025/newzy-releases/releases/download/v0.9.23/newzy-life-0.9.23.apk",
+  "sha256": "50d4db82e5f6c031f8a8ea481e78425f5e54e111875ea682fc341d0818939f20",
   "size": 161244486,
-  "notes": "Wood parquet floor and a light plaster wall texture, both generated in code with no added assets; ceiling closed."
+  "notes": "Mission screen: fixed subtitle, big-money card with badge and progress bar, readable counters."
 }
