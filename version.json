@@ -1,8 +1,8 @@
 {
-  "version": "0.9.7",
-  "versionCode": 51,
-  "url": "https://github.com/AbdoAlaa2025/newzy-releases/releases/download/v0.9.7/newzy-life-0.9.7.apk",
-  "sha256": "d3eb6d60290c1c97699bcd799462c2cbc213303f4cfafd82f7fc1a3a9e49b12a",
-  "size": 161198220,
-  "notes": "Clothes shop: six outfits with prices and thumbnails, bought with coins and worn immediately, owned outfits switchable for free; skin tone and body size now apply to the character."
+  "version": "0.9.8",
+  "versionCode": 52,
+  "url": "https://github.com/AbdoAlaa2025/newzy-releases/releases/download/v0.9.8/newzy-life-0.9.8.apk",
+  "sha256": "20c7695140713c4effa631c21e24a862029b9e01b758f639fad1d59cf27b5978",
+  "size": 161206881,
+  "notes": "Twelve achievements with progress bars, counts and coin rewards (620 total); one-time completion banner; progress saved across restarts."
 }
