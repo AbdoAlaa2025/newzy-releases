@@ -1,8 +1,8 @@
 {
-  "version": "0.9.17",
-  "versionCode": 61,
-  "url": "https://github.com/AbdoAlaa2025/newzy-releases/releases/download/v0.9.17/newzy-life-0.9.17.apk",
-  "sha256": "d023cfcf6492b25029bd41fad65e2bffcf37a2c7987c80a7f2377b1679c9784c",
+  "version": "0.9.18",
+  "versionCode": 62,
+  "url": "https://github.com/AbdoAlaa2025/newzy-releases/releases/download/v0.9.18/newzy-life-0.9.18.apk",
+  "sha256": "f69b7f4b44fd8e2e783c6e9b56ac18c7906b86fc7cc8c9b1d00f2be8a43c158e",
   "size": 161236153,
-  "notes": "12-stage main path + 19 side missions with 4 difficulties + big money mission; jobs pay x3; shop prices x2."
+  "notes": "Plaza floor is tiled paving again (darker than the street), chamfered edge, no hard seam."
 }
