@@ -1,8 +1,8 @@
 {
-  "version": "0.9.13",
-  "versionCode": 57,
-  "url": "https://github.com/AbdoAlaa2025/newzy-releases/releases/download/v0.9.13/newzy-life-0.9.13.apk",
-  "sha256": "6f25196cac9d941f98257b9ea14fb2d1afce0d6386000f1fa07c5993b7300ded",
-  "size": 161223565,
-  "notes": "New mission chain with five ordered steps and coin rewards (310 total); speech bubbles clamped below the top HUD bar."
+  "version": "0.9.14",
+  "versionCode": 58,
+  "url": "https://github.com/AbdoAlaa2025/newzy-releases/releases/download/v0.9.14/newzy-life-0.9.14.apk",
+  "sha256": "00943d26463b0f2f0077eab204465809b3c5edb2d891d66ea50ccb5b6e67023a",
+  "size": 161227961,
+  "notes": "Arabic-Indic digits across all Arabic UI; plaza floor texture replaced to remove the dark stripe on the paving."
 }
