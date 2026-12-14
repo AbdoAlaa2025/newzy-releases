@@ -1,8 +1,8 @@
 {
-  "version": "0.9.8",
-  "versionCode": 52,
-  "url": "https://github.com/AbdoAlaa2025/newzy-releases/releases/download/v0.9.8/newzy-life-0.9.8.apk",
-  "sha256": "20c7695140713c4effa631c21e24a862029b9e01b758f639fad1d59cf27b5978",
-  "size": 161206881,
-  "notes": "Twelve achievements with progress bars, counts and coin rewards (620 total); one-time completion banner; progress saved across restarts."
+  "version": "0.9.9",
+  "versionCode": 53,
+  "url": "https://github.com/AbdoAlaa2025/newzy-releases/releases/download/v0.9.9/newzy-life-0.9.9.apk",
+  "sha256": "2288bf75009d9ada6d9bf453645f866d6a8bbd5d68278c7cdc402f095491eceb",
+  "size": 161210977,
+  "notes": "About and intellectual property section in settings: developer and owner, official Facebook page with an open button, asset licensing note, copyright line."
 }
