@@ -1,8 +1,8 @@
 {
-  "version": "0.9.10",
-  "versionCode": 54,
-  "url": "https://github.com/AbdoAlaa2025/newzy-releases/releases/download/v0.9.10/newzy-life-0.9.10.apk",
-  "sha256": "2d2ca3ce7972bb946eecc478c4fbfe267ce4f4ff8aee950f84bc69f76ad6660c",
-  "size": 161210977,
-  "notes": "Settings: update and download buttons grouped at the bottom, Arabic save line with Arabic numerals in day/month/year order."
+  "version": "0.9.11",
+  "versionCode": 55,
+  "url": "https://github.com/AbdoAlaa2025/newzy-releases/releases/download/v0.9.11/newzy-life-0.9.11.apk",
+  "sha256": "7c2cb7f84e7d19a415038b8f44ce1e102eed0af8e9690203fdef7aa97412bcbc",
+  "size": 161215073,
+  "notes": "Plaza life: NPCs walk routes and greet you in passing, outfit compliments, day/sunset/night cycle with lamps switching on, softer night shadows."
 }
