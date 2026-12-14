@@ -1,8 +1,1 @@
-{
-  "version": "0.7.0",
-  "code": 29,
-  "url": "https://github.com/AbdoAlaa2025/newzy-releases/releases/download/v0.7.0/newzy-life-0.7.0.apk",
-  "size": 161093167,
-  "sha256": "87871e29a6fc69ff9e3cfe5d3c80c563abea80a91c53f652d9fa77e450a3231d",
-  "notes": "double backup save (.bak2) + last saved line in settings"
-}
+{"version":"0.7.1","code":30,"url":"https://github.com/AbdoAlaa2025/newzy-releases/releases/download/v0.7.1/newzy-life-0.7.1.apk","size":161109867,"sha256":"2fa482b08719d559ea9444a1931a8be7394d12d06658e0086994f58feac13d19","notes":"quests, level-up banner, account delete, save hardening"}
