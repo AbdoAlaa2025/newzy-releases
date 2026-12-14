@@ -1,8 +1,8 @@
 {
-  "version": "0.7.4",
-  "versionCode": 33,
-  "url": "https://github.com/AbdoAlaa2025/newzy-releases/releases/download/v0.7.4/newzy-life-0.7.4.apk",
-  "sha256": "533d876ea3ddef0061948a2fe7227af79210e3f55b734bd0decc0a8b0d809543",
+  "version": "0.7.5",
+  "versionCode": 34,
+  "url": "https://github.com/AbdoAlaa2025/newzy-releases/releases/download/v0.7.5/newzy-life-0.7.5.apk",
+  "sha256": "e9c6fcbe43fc36b78455944f69d65739cb2321598cdf66713e7925d600550219",
   "size": 161135526,
-  "notes": "Badge digits fixed, talk button pinned to bottom, free spawn point"
+  "notes": "Arabic-Indic digits replaced with ASCII everywhere visible; audit checks for them"
 }
