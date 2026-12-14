@@ -1,8 +1,9 @@
 {
-  "version": "0.7.7",
+  "version": "0.7.8",
   "versionCode": 36,
-  "url": "https://github.com/AbdoAlaa2025/newzy-releases/releases/download/v0.7.7/newzy-life-0.7.7.apk",
-  "sha256": "c5711cd844c1863a667ad202dc63455191358a27fa9e6e805bf8cd76229ec157",
+  "url": "https://github.com/AbdoAlaa2025/newzy-releases/releases/download/v0.7.8/newzy-life-0.7.8.apk",
+  "sha256": "fa8845ad57d225e3526265d3114604209cbec456bc53676054f50efb00359f81",
   "size": 161139622,
-  "notes": "Bed lie pose rebuilt (body rests on the mattress, legs flat, head on the pillow); camera swings around the player when a wall or furniture crowds it; 3/4 bed camera angle; camera cannot sit inside furniture"
+  "notes": "Bed lie pose rebuilt (body rests on the mattress, legs flat, head on the pillow); camera swings around the player when a wall or furniture crowds it; 3/4 bed camera angle; camera cannot sit inside furniture",
+  "code": 37
 }
