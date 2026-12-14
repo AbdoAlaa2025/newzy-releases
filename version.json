@@ -1,8 +1,8 @@
 {
-  "version": "0.6.7",
-  "code": 26,
-  "url": "https://github.com/AbdoAlaa2025/newzy-releases/releases/download/v0.6.7/newzy-life-0.6.7.apk",
-  "size": 161084975,
-  "sha256": "b59c3ab2a9153b58b1fe8fcfc9d32c42a8bcf2101edea4460c026fbaf55ea386",
-  "notes": "real 3D previews for every furniture item; version + online row fixes"
+  "version": "0.6.8",
+  "versionCode": 27,
+  "url": "https://github.com/AbdoAlaa2025/newzy-releases/releases/download/v0.6.8/newzy-life-0.6.8.apk",
+  "size": 161093167,
+  "sha256": "89b6b2ed374d52ad61a858121fe10bf5fc32fcae018e4f85527b0c2b4e5d2896",
+  "notes": "responsive panels + furniture sitting"
 }
