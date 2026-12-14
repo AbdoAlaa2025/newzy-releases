@@ -1,8 +1,8 @@
 {
-  "version": "0.6.4",
-  "code": 23,
-  "url": "https://github.com/AbdoAlaa2025/newzy-releases/releases/download/v0.6.4/newzy-life-0.6.4.apk",
-  "size": 161047509,
-  "sha256": "de8a7e7f1e188808e365b14cab2ab90561ffdf3173eea553677f27a65a5e6d8f",
-  "notes": "cloud account + cloud save, levels/XP, stronger in-app update check, cloud write throttle"
+  "version": "0.6.5",
+  "code": 24,
+  "url": "https://github.com/AbdoAlaa2025/newzy-releases/releases/download/v0.6.5/newzy-life-0.6.5.apk",
+  "size": 161084975,
+  "sha256": "842c4ca831f6c16817bbe507d212643585eb3a755cc01f57bb32954477ec803f",
+  "notes": "offline-first: free finger rotation, player turn, camera sensitivity/smoothing settings"
 }
