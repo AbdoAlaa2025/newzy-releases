@@ -1,9 +1,8 @@
 {
   "version": "0.7.8",
-  "versionCode": 36,
+  "versionCode": 37,
   "url": "https://github.com/AbdoAlaa2025/newzy-releases/releases/download/v0.7.8/newzy-life-0.7.8.apk",
   "sha256": "fa8845ad57d225e3526265d3114604209cbec456bc53676054f50efb00359f81",
   "size": 161139622,
-  "notes": "Bed lie pose rebuilt (body rests on the mattress, legs flat, head on the pillow); camera swings around the player when a wall or furniture crowds it; 3/4 bed camera angle; camera cannot sit inside furniture",
-  "code": 37
+  "notes": "Bed: body now rests on the mattress with the head at the pillow and the feet flat on it; camera looks at the bed from the side instead of over the pillows. Camera no longer sits inside furniture (0.70x1.60 m clearance box) and the sitting camera is a 3/4 angle, so the marble counter edge is out of the chair frame."
 }
