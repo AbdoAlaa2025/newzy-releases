@@ -1,8 +1,8 @@
 {
-  "version": "0.7.9",
-  "versionCode": 38,
-  "url": "https://github.com/AbdoAlaa2025/newzy-releases/releases/download/v0.7.9/newzy-life-0.7.9.apk",
-  "sha256": "e6a1ce89ed6b0c38541db07e5c833f4ce30203be9254bc46e3979f59a924a84d",
+  "version": "0.8.0",
+  "versionCode": 39,
+  "url": "https://github.com/AbdoAlaa2025/newzy-releases/releases/download/v0.8.0/newzy-life-0.8.0.apk",
+  "sha256": "274e530aeafa041016cde69d6419ad0d069aad6a34e73964cede3754791ebc8d",
   "size": 161139622,
-  "notes": "Bed: the body lies on top of the bedding with the head on the mattress and the face toward the camera; the camera shows the whole bed and the whole body. Bed pillows are smaller and sit at the headboard."
+  "notes": "Bed pose finished: body on the bedding, head on the pillow facing the camera, arms along the body with the palm flat on the blanket. Whole bed and whole body in frame."
 }
