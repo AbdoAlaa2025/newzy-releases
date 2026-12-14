@@ -1,8 +1,8 @@
 {
-  "version": "0.8.1",
-  "versionCode": 40,
-  "url": "https://github.com/AbdoAlaa2025/newzy-releases/releases/download/v0.8.1/newzy-life-0.8.1.apk",
-  "sha256": "dd4923fc20fbaf117ea280a914c85a85265d830bff0665d3815b23f5b86d3856",
-  "size": 161139622,
-  "notes": "Levels and badges: level 12 badge is Legend 3, and the last two levels reward a white wardrobe and a chandelier instead of items you already own."
+  "version": "0.8.2",
+  "versionCode": 41,
+  "url": "https://github.com/AbdoAlaa2025/newzy-releases/releases/download/v0.8.2/newzy-life-0.8.2.apk",
+  "sha256": "b2afb8a346bfc5ea6ccb4bc71690d3a350d813980f36cb4d3aff80942202d220",
+  "size": 161147814,
+  "notes": "Visit mode: three ready-made homes you can enter from the plaza, each with its own furniture and colours. Editing and buying are locked inside someone else's home."
 }
