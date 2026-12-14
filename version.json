@@ -1,8 +1,8 @@
 {
-  "version": "0.9.14",
-  "versionCode": 58,
-  "url": "https://github.com/AbdoAlaa2025/newzy-releases/releases/download/v0.9.14/newzy-life-0.9.14.apk",
-  "sha256": "00943d26463b0f2f0077eab204465809b3c5edb2d891d66ea50ccb5b6e67023a",
+  "version": "0.9.15",
+  "versionCode": 59,
+  "url": "https://github.com/AbdoAlaa2025/newzy-releases/releases/download/v0.9.15/newzy-life-0.9.15.apk",
+  "sha256": "cab5a8b7826a7627135d402f1edbf4752c4b5c60aac4121877019c608c3eb365",
   "size": 161227961,
-  "notes": "Arabic-Indic digits across all Arabic UI; plaza floor texture replaced to remove the dark stripe on the paving."
+  "notes": "Plaza floor is tiled paving again (darker than the street), chamfered edge, no hard seam."
 }
