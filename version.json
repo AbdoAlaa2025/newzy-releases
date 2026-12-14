@@ -1,8 +1,8 @@
 {
-  "version": "0.9.1",
-  "versionCode": 45,
-  "url": "https://github.com/AbdoAlaa2025/newzy-releases/releases/download/v0.9.1/newzy-life-0.9.1.apk",
-  "sha256": "03390cae574137ecd59cf574a4c20db31492ec9aca7bbf122fa5159604116943",
+  "version": "0.9.2",
+  "versionCode": 46,
+  "url": "https://github.com/AbdoAlaa2025/newzy-releases/releases/download/v0.9.2/newzy-life-0.9.2.apk",
+  "sha256": "065cb9a205f2bcfa9f98ffe89aedfcd060aac03f58146cadd3921d4c65c64f86",
   "size": 161160448,
-  "notes": "Plaza characters now look different from each other (clothes, heights, accessories); only the nearest one speaks, in a small bubble above their head; the dance floor is a checkered stage."
+  "notes": "Speech bubble is a screen-space label now (Arabic never mirrored), floating hats removed, six characters with six different outfits and heights."
 }
