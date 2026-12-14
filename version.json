@@ -1,8 +1,8 @@
 {
-  "version": "0.9.3",
-  "versionCode": 47,
-  "url": "https://github.com/AbdoAlaa2025/newzy-releases/releases/download/v0.9.3/newzy-life-0.9.3.apk",
-  "sha256": "8a92509a60b0c9fba779db4335aa98094db779049d4a02962f71d4bf7ab73ae0",
-  "size": 161164695,
-  "notes": "Coin-collecting mini-game on the stage: 45-second round, live score and countdown, 2 coins paid per coin collected, result screen; stage floor gaps fixed."
+  "version": "0.9.4",
+  "versionCode": 48,
+  "url": "https://github.com/AbdoAlaa2025/newzy-releases/releases/download/v0.9.4/newzy-life-0.9.4.apk",
+  "sha256": "bbdc5300cd3b2035849aff732fddca9e3dd5bcb51f227b9f94b34c566eda9820",
+  "size": 161173032,
+  "notes": "Coin game: player is placed on the stage at round start and clamped to the stage edges; smaller coins kept inside the floor. Party mode: music, moving coloured lights and characters gathering to dance."
 }
