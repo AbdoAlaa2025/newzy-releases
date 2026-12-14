@@ -1,8 +1,8 @@
 {
-  "version": "0.6.6",
-  "code": 25,
-  "url": "https://github.com/AbdoAlaa2025/newzy-releases/releases/download/v0.6.6/newzy-life-0.6.6.apk",
+  "version": "0.6.7",
+  "code": 26,
+  "url": "https://github.com/AbdoAlaa2025/newzy-releases/releases/download/v0.6.7/newzy-life-0.6.7.apk",
   "size": 161084975,
-  "sha256": "c5bd7189fd652330d8e4ab9ba4dcbfa0b1c598fcffed304007b289172ff551b1",
-  "notes": "in-game version matches release; online row locked while online layer is off"
+  "sha256": "b59c3ab2a9153b58b1fe8fcfc9d32c42a8bcf2101edea4460c026fbaf55ea386",
+  "notes": "real 3D previews for every furniture item; version + online row fixes"
 }
