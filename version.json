@@ -1,1 +1,8 @@
-{"version":"0.7.1","code":30,"url":"https://github.com/AbdoAlaa2025/newzy-releases/releases/download/v0.7.1/newzy-life-0.7.1.apk","size":161109867,"sha256":"2fa482b08719d559ea9444a1931a8be7394d12d06658e0086994f58feac13d19","notes":"quests, level-up banner, account delete, save hardening"}
+{
+  "version": "0.7.2",
+  "versionCode": 31,
+  "url": "https://github.com/AbdoAlaa2025/newzy-releases/releases/download/v0.7.2/newzy-life-0.7.2.apk",
+  "sha256": "ec84e5e37f911b3ad3df1e7005473f51344d90710f3c37a8f4ebf7a4cc8d3dce",
+  "size": 161135526,
+  "notes": "Arabic text fixes, cinema sign, wider decor, seasonal offers, smoother movement"
+}
