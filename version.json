@@ -1,8 +1,8 @@
 {
-  "version": "0.8.4",
-  "versionCode": 43,
-  "url": "https://github.com/AbdoAlaa2025/newzy-releases/releases/download/v0.8.4/newzy-life-0.8.4.apk",
-  "sha256": "a36ab8ab93ca2b493a7f4fcfeaedc4f88da083d02fe748277782310881fe196e",
-  "size": 161147814,
-  "notes": "Wood chair rebuilt as assembled box pieces (legs meet the seat, open back)."
+  "version": "0.9.0",
+  "versionCode": 44,
+  "url": "https://github.com/AbdoAlaa2025/newzy-releases/releases/download/v0.9.0/newzy-life-0.9.0.apk",
+  "sha256": "7b6da22464c4e7d8d2022530a7b20392a3f39d2a76dff0187e5a6627f5d090f6",
+  "size": 161156155,
+  "notes": "Plaza characters greet you when you come close and give a daily task with a coin reward; the dialogue window opens now."
 }
