@@ -1,8 +1,8 @@
 {
-  "version": "0.8.3",
-  "versionCode": 42,
-  "url": "https://github.com/AbdoAlaa2025/newzy-releases/releases/download/v0.8.3/newzy-life-0.8.3.apk",
-  "sha256": "45965e80b85ee5dab4c3fccdeb2aaf427990740f113e752d7d4ec37861ccb19f",
+  "version": "0.8.4",
+  "versionCode": 43,
+  "url": "https://github.com/AbdoAlaa2025/newzy-releases/releases/download/v0.8.4/newzy-life-0.8.4.apk",
+  "sha256": "a36ab8ab93ca2b493a7f4fcfeaedc4f88da083d02fe748277782310881fe196e",
   "size": 161147814,
-  "notes": "Table tops render as wood (no black holes) and the bed is a single assembled piece; divider moved away from the bed, leftover pink slab removed."
+  "notes": "Wood chair rebuilt as assembled box pieces (legs meet the seat, open back)."
 }
