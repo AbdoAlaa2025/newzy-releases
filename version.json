@@ -1,8 +1,8 @@
 {
-  "version": "0.6.5",
-  "code": 24,
-  "url": "https://github.com/AbdoAlaa2025/newzy-releases/releases/download/v0.6.5/newzy-life-0.6.5.apk",
+  "version": "0.6.6",
+  "code": 25,
+  "url": "https://github.com/AbdoAlaa2025/newzy-releases/releases/download/v0.6.6/newzy-life-0.6.6.apk",
   "size": 161084975,
-  "sha256": "842c4ca831f6c16817bbe507d212643585eb3a755cc01f57bb32954477ec803f",
-  "notes": "offline-first: free finger rotation, player turn, camera sensitivity/smoothing settings"
+  "sha256": "c5bd7189fd652330d8e4ab9ba4dcbfa0b1c598fcffed304007b289172ff551b1",
+  "notes": "in-game version matches release; online row locked while online layer is off"
 }
