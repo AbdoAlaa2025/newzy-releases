@@ -1,8 +1,8 @@
 {
-  "version": "0.9.4",
-  "versionCode": 48,
-  "url": "https://github.com/AbdoAlaa2025/newzy-releases/releases/download/v0.9.4/newzy-life-0.9.4.apk",
-  "sha256": "bbdc5300cd3b2035849aff732fddca9e3dd5bcb51f227b9f94b34c566eda9820",
-  "size": 161173032,
-  "notes": "Coin game: player is placed on the stage at round start and clamped to the stage edges; smaller coins kept inside the floor. Party mode: music, moving coloured lights and characters gathering to dance."
+  "version": "0.9.5",
+  "versionCode": 49,
+  "url": "https://github.com/AbdoAlaa2025/newzy-releases/releases/download/v0.9.5/newzy-life-0.9.5.apk",
+  "sha256": "070e4ab1924f4aa24661cefd6e4e0887a5eef4ccd0821bfb67d69991df4693ca",
+  "size": 161177128,
+  "notes": "Stage screen showing the game name and the party name while the party runs; bench and plant removed from the dance floor; outfit, shoes and hair colours now apply to the character."
 }
