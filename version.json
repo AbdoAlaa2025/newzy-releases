@@ -1,8 +1,8 @@
 {
-  "version": "0.9.0",
-  "versionCode": 44,
-  "url": "https://github.com/AbdoAlaa2025/newzy-releases/releases/download/v0.9.0/newzy-life-0.9.0.apk",
-  "sha256": "7b6da22464c4e7d8d2022530a7b20392a3f39d2a76dff0187e5a6627f5d090f6",
-  "size": 161156155,
-  "notes": "Plaza characters greet you when you come close and give a daily task with a coin reward; the dialogue window opens now."
+  "version": "0.9.1",
+  "versionCode": 45,
+  "url": "https://github.com/AbdoAlaa2025/newzy-releases/releases/download/v0.9.1/newzy-life-0.9.1.apk",
+  "sha256": "03390cae574137ecd59cf574a4c20db31492ec9aca7bbf122fa5159604116943",
+  "size": 161160448,
+  "notes": "Plaza characters now look different from each other (clothes, heights, accessories); only the nearest one speaks, in a small bubble above their head; the dance floor is a checkered stage."
 }
