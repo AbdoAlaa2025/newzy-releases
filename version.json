@@ -1,8 +1,8 @@
 {
-  "version": "0.9.6",
-  "versionCode": 50,
-  "url": "https://github.com/AbdoAlaa2025/newzy-releases/releases/download/v0.9.6/newzy-life-0.9.6.apk",
-  "sha256": "0d63f9d0d0d8bee0162b385f439a67c1904515670d26b7ec6c90cb527c1e14b6",
-  "size": 161189722,
-  "notes": "Four daily tasks per day picked from a pool of nine, with counters, claim buttons and a running log; moving party lights (sweeping colour spots and orbiting lamps)."
+  "version": "0.9.7",
+  "versionCode": 51,
+  "url": "https://github.com/AbdoAlaa2025/newzy-releases/releases/download/v0.9.7/newzy-life-0.9.7.apk",
+  "sha256": "d3eb6d60290c1c97699bcd799462c2cbc213303f4cfafd82f7fc1a3a9e49b12a",
+  "size": 161198220,
+  "notes": "Clothes shop: six outfits with prices and thumbnails, bought with coins and worn immediately, owned outfits switchable for free; skin tone and body size now apply to the character."
 }
