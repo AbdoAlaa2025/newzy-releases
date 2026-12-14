@@ -1,1 +1,8 @@
-{"version": "0.6.1", "versionCode": 20, "url": "https://github.com/AbdoAlaa2025/newzy-releases/releases/download/v0.6.1/newzy-life-0.6.1.apk", "size": 160993001, "sha256": "cf218a87fc5d7039c17b63be4cde098ed66fc91784bdbe7d9ca904da955f04b5", "notes": "grid placement: snap, 45deg rotation, invalid placement rejected"}
+{
+  "version": "0.6.3",
+  "code": 22,
+  "url": "https://github.com/AbdoAlaa2025/newzy-releases/releases/download/v0.6.3/newzy-life-0.6.3.apk",
+  "size": 161047509,
+  "sha256": "60183c87bc293c2a9c2450fdbfba26941e19ce9c806cc7a3ff8a0657e35d92a1",
+  "notes": "cloud account + cloud save, levels/XP, stronger in-app update check"
+}
