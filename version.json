@@ -1,8 +1,8 @@
 {
-  "version": "0.9.37",
-  "versionCode": 81,
-  "url": "https://github.com/AbdoAlaa2025/newzy-releases/releases/download/v0.9.37/newzy-life-0.9.37.apk",
-  "sha256": "6f3e3f1c8fc986992d36646af3cd3e4b97da9aa52001167d49eff6313de315f6",
-  "size": 161812375,
-  "notes": "New home screen: top bar with ten working sections (VIP, friends, mail, store, travel, homes, craft, new, diary, free), a player panel with level, XP bar and coins, four cards (design, moves, closet, photos) and a character bar for switching, renaming and deleting characters. Every button opens a real screen that does something. Checked in desktop Godot, NOT TESTED ON AN ANDROID DEVICE."
+  "version": "0.9.38",
+  "versionCode": 82,
+  "url": "https://github.com/AbdoAlaa2025/newzy-releases/releases/download/v0.9.38/newzy-life-0.9.38.apk",
+  "sha256": "fc89555cf42f84003b7898f55dac64ff7a620bedaf7065aa50057683a5ac3cad",
+  "size": 161824816,
+  "notes": "The character now faces the camera in the home room with a soft light on the face. Mail and Diary are full screens: mail has letters with coins, a new/read state and a claim button that is saved; the diary has today missions and weekly missions with progress bars, saved progress and weekly reset. The settings list shows the camera sensitivity row without scrolling. Checked in desktop Godot, NOT TESTED ON AN ANDROID DEVICE."
 }
