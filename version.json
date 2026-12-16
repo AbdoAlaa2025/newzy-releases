@@ -1,8 +1,8 @@
 {
-  "version": "0.9.28",
-  "versionCode": 72,
-  "url": "https://github.com/AbdoAlaa2025/newzy-releases/releases/download/v0.9.28/newzy-life-0.9.28.apk",
-  "sha256": "7ed491a36862c03bb6188427c3519a8f82a511a1f42b02c3603e1fc5d777a4f6",
-  "size": 161721206,
-  "notes": "World expansion step 1: districts + travel, daily shift, district-tagged tasks, lighter plaza. NOT TESTED ON A DEVICE."
+  "version": "0.9.29",
+  "versionCode": 73,
+  "url": "https://github.com/AbdoAlaa2025/newzy-releases/releases/download/v0.9.29/newzy-life-0.9.29.apk",
+  "sha256": "0f60ad2bb3d845d700e6d5800c46abd318a654a0210b8c81960b98f52eeeccb2",
+  "size": 161737898,
+  "notes": "World expansion step 2: Newzy Park (ferris wheel, carousel, shooting gallery, prize counter) + tickets. NOT TESTED ON A DEVICE."
 }
