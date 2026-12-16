@@ -4,15 +4,15 @@
   "url": "https://github.com/AbdoAlaa2025/newzy-releases/releases/download/v0.9.40/newzy-life-0.9.40.apk",
   "sha256": "75e065d0366d23ca3f335d983510b5c83877d356873b4d1440175ebc4c434cae",
   "size": 161833179,
-  "notes": "Mail letters now come back every day (local date key, so two days away brings them all back). Photos are archived instead of deleted when they pass 300 MB, and the screen shows the archive count. Saving goes through one interface (SaveManager) so no screen writes settings directly. Dead code removed. Checked in desktop Godot, NOT TESTED ON AN ANDROID DEVICE.",
-  "versionName": "0.9.39",
-  "sizeBytes": 161833165,
+  "notes": "Mail letters come back every day. Photos are archived instead of deleted at 300 MB. Saving goes through one interface. Checked in desktop Godot, NOT TESTED ON AN ANDROID DEVICE.",
+  "versionName": "0.9.40",
+  "sizeBytes": 161833179,
   "releasedAt": "2026-12-17",
   "notes_ar": [
-    "«صور» بقت شاشة حقيقية: معرض لكل الصور اللي صورتها، بمعاينة كبيرة ومسح، وزر تصوير جواه.",
-    "خطابات البريد بقى فيها مرفقات أثاث بتتقبض مع الخطاب وبتتحفظ في مخزون البيت.",
-    "الشخصية مواجهة الكاميرا وإضاءة على الوش.",
-    "البريد والمذكرات شاشات كاملة، والإعدادات بتبان من غير سحب.",
+    "الخطابات بترجع كل يوم تاني (بمفتاح تاريخ محلي، فلو قفلت اللعبة يومين ترجع كلها).",
+    "الصور بتتنقل لمجلد «أرشيف الصور» بدل ما تتمسح لما تعدّي ٣٠٠ ميجا، والشاشة بتقول فيه كام صورة في الأرشيف.",
+    "الحفظ كله بقى من واجهة واحدة، ومفيش شاشة بتكتب الإعدادات لوحدها.",
+    "مرفقات البريد (٣ خطابات) وشاشة الصور من 0.9.39.",
     "اتجرّبت في Godot على الكمبيوتر، لسه ما اتعملهاش تجربة على جهاز أندرويد."
   ]
 }
