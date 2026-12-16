@@ -1,8 +1,8 @@
 {
-  "version": "0.9.31",
-  "versionCode": 75,
-  "url": "https://github.com/AbdoAlaa2025/newzy-releases/releases/download/v0.9.31/newzy-life-0.9.31.apk",
-  "sha256": "ce61d0ad1500e29835df4a72c20a198c9f0623695f4575edacd5b86f059760bc",
+  "version": "0.9.32",
+  "versionCode": 76,
+  "url": "https://github.com/AbdoAlaa2025/newzy-releases/releases/download/v0.9.32/newzy-life-0.9.32.apk",
+  "sha256": "8e05a71f64a6560c3d5b59ca357301c17b4b1b0f0eeb26ec6d1ee8b25a219542",
   "size": 161754282,
-  "notes": "HUD margins fixed and measured at 360/390/412 wide (coins chip top-left, 4 actions top-right, district title under the chip, all with 8px margins). NOT TESTED ON A DEVICE."
+  "notes": "HUD top bar rebuilt as a real margin+spaceBetween layout with 8px measured on the 390x844 export; tickets chip added; the park ferris wheel now fits fully in frame. NOT TESTED ON A DEVICE."
 }
