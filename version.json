@@ -1,8 +1,8 @@
 {
-  "version": "0.9.27",
-  "versionCode": 71,
-  "url": "https://github.com/AbdoAlaa2025/newzy-releases/releases/download/v0.9.27/newzy-life-0.9.27.apk",
-  "sha256": "b2530604795d0072d416b44e76833b346b503055c22a4c8195de5f5d6386c5a0",
-  "size": 161503598,
-  "notes": "Mission screen: fixed subtitle, big-money card with badge and progress bar, readable counters."
+  "version": "0.9.28",
+  "versionCode": 72,
+  "url": "https://github.com/AbdoAlaa2025/newzy-releases/releases/download/v0.9.28/newzy-life-0.9.28.apk",
+  "sha256": "7ed491a36862c03bb6188427c3519a8f82a511a1f42b02c3603e1fc5d777a4f6",
+  "size": 161721206,
+  "notes": "World expansion step 1: districts + travel, daily shift, district-tagged tasks, lighter plaza. NOT TESTED ON A DEVICE."
 }
