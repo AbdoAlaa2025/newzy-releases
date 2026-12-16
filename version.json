@@ -4,5 +4,5 @@
   "url": "https://github.com/AbdoAlaa2025/newzy-releases/releases/download/v0.9.36/newzy-life-0.9.36.apk",
   "sha256": "71c11d86cbc87ac44515cc2b373653e914d054d4e9fae3151c89f2d1f7b1a4b0",
   "size": 161783252,
-  "notes": "Khan Souq opens from Newzy Plaza. Haggle at the clothes, perfume, and silver stalls with a clear risk/reward choice, collect souvenirs, and find the hidden coin chest in a different spot each day. Checked in desktop Godot, NOT TESTED ON AN ANDROID DEVICE."
+  "notes": "Cache safety fix: the cache cleanup and the Clear button now only touch the cache folders (user://cache, user://tmp, user://updates) and never the save files or the in-game photo gallery; Clear asks for confirmation first. Includes the 0.9.35 performance pass (auto graphics tier from RAM, CPU cores and GPU class; smoother camera; capped cache). Checked in desktop Godot; NOT TESTED ON AN ANDROID DEVICE."
 }
