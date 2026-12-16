@@ -1,8 +1,8 @@
 {
-  "version": "0.9.33",
-  "versionCode": 77,
-  "url": "https://github.com/AbdoAlaa2025/newzy-releases/releases/download/v0.9.33/newzy-life-0.9.33.apk",
-  "sha256": "025421f9c175b3975fa5f24d52b299869624d7d021aef14904bfc44943be602f",
-  "size": 161766723,
-  "notes": "Khan Souq opens from Newzy Plaza. Haggle at the clothes, perfume, and silver stalls, collect souvenirs, and find the hidden coin chest in a different spot each day. Checked in desktop Godot, NOT TESTED ON AN ANDROID DEVICE."
+  "version": "0.9.34",
+  "versionCode": 78,
+  "url": "https://github.com/AbdoAlaa2025/newzy-releases/releases/download/v0.9.34/newzy-life-0.9.34.apk",
+  "sha256": "fe597781840a7f5dff17f0325e9be90b625bf8099645e08c8d7bcf2ac519b584",
+  "size": 161770819,
+  "notes": "Khan Souq opens from Newzy Plaza. Haggle at the clothes, perfume, and silver stalls with a clear risk/reward choice, collect souvenirs, and find the hidden coin chest in a different spot each day. Checked in desktop Godot, NOT TESTED ON AN ANDROID DEVICE."
 }
