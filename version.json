@@ -1,8 +1,8 @@
 {
-  "version": "0.9.30",
-  "versionCode": 74,
-  "url": "https://github.com/AbdoAlaa2025/newzy-releases/releases/download/v0.9.30/newzy-life-0.9.30.apk",
-  "sha256": "12c2def76762b72130e5b2ee040c3c66f26a0789a90c411287fb9c9b284b2350",
-  "size": 161750186,
-  "notes": "HUD layout rebuilt (coins alone, 4 buttons max + More, district title) checked at 390px wide. NOT TESTED ON A DEVICE."
+  "version": "0.9.31",
+  "versionCode": 75,
+  "url": "https://github.com/AbdoAlaa2025/newzy-releases/releases/download/v0.9.31/newzy-life-0.9.31.apk",
+  "sha256": "ce61d0ad1500e29835df4a72c20a198c9f0623695f4575edacd5b86f059760bc",
+  "size": 161754282,
+  "notes": "HUD margins fixed and measured at 360/390/412 wide (coins chip top-left, 4 actions top-right, district title under the chip, all with 8px margins). NOT TESTED ON A DEVICE."
 }
