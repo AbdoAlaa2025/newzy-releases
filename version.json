@@ -1,8 +1,8 @@
 {
-  "version": "0.9.35",
-  "versionCode": 79,
-  "url": "https://github.com/AbdoAlaa2025/newzy-releases/releases/download/v0.9.35/newzy-life-0.9.35.apk",
-  "sha256": "81b6d3eac142a0a1febcdd70f8ce54ca9a088d8df704a08bdf274a3d8401951c",
-  "size": 161779156,
-  "notes": "Performance and graphics pass: the graphics level now picks itself from the device (RAM, CPU cores, GPU class) with three real render profiles (render scale, MSAA, shadows, view distance, lights, NPC count), the camera updates on render frames with frame-rate independent smoothing and a throttled obstruction search, and the cache is capped at 96 MB with automatic cleanup. Khan Souq is still there. Checked in desktop Godot at 1600x720 and 390x844; NOT TESTED ON AN ANDROID DEVICE."
+  "version": "0.9.36",
+  "versionCode": 80,
+  "url": "https://github.com/AbdoAlaa2025/newzy-releases/releases/download/v0.9.36/newzy-life-0.9.36.apk",
+  "sha256": "71c11d86cbc87ac44515cc2b373653e914d054d4e9fae3151c89f2d1f7b1a4b0",
+  "size": 161783252,
+  "notes": "Khan Souq opens from Newzy Plaza. Haggle at the clothes, perfume, and silver stalls with a clear risk/reward choice, collect souvenirs, and find the hidden coin chest in a different spot each day. Checked in desktop Godot, NOT TESTED ON AN ANDROID DEVICE."
 }
