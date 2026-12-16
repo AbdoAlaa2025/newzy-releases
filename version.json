@@ -1,8 +1,8 @@
 {
-  "version": "0.9.32",
-  "versionCode": 76,
-  "url": "https://github.com/AbdoAlaa2025/newzy-releases/releases/download/v0.9.32/newzy-life-0.9.32.apk",
-  "sha256": "8e05a71f64a6560c3d5b59ca357301c17b4b1b0f0eeb26ec6d1ee8b25a219542",
-  "size": 161754282,
-  "notes": "HUD top bar rebuilt as a real margin+spaceBetween layout with 8px measured on the 390x844 export; tickets chip added; the park ferris wheel now fits fully in frame. NOT TESTED ON A DEVICE."
+  "version": "0.9.33",
+  "versionCode": 77,
+  "url": "https://github.com/AbdoAlaa2025/newzy-releases/releases/download/v0.9.33/newzy-life-0.9.33.apk",
+  "sha256": "025421f9c175b3975fa5f24d52b299869624d7d021aef14904bfc44943be602f",
+  "size": 161766723,
+  "notes": "Khan Souq opens from Newzy Plaza. Haggle at the clothes, perfume, and silver stalls, collect souvenirs, and find the hidden coin chest in a different spot each day. Checked in desktop Godot, NOT TESTED ON AN ANDROID DEVICE."
 }
