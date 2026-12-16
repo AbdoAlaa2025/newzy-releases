@@ -1,8 +1,8 @@
 {
-  "version": "0.9.36",
-  "versionCode": 80,
-  "url": "https://github.com/AbdoAlaa2025/newzy-releases/releases/download/v0.9.36/newzy-life-0.9.36.apk",
-  "sha256": "71c11d86cbc87ac44515cc2b373653e914d054d4e9fae3151c89f2d1f7b1a4b0",
-  "size": 161783252,
-  "notes": "Cache safety fix: the cache cleanup and the Clear button now only touch the cache folders (user://cache, user://tmp, user://updates) and never the save files or the in-game photo gallery; Clear asks for confirmation first. Includes the 0.9.35 performance pass (auto graphics tier from RAM, CPU cores and GPU class; smoother camera; capped cache). Checked in desktop Godot; NOT TESTED ON AN ANDROID DEVICE."
+  "version": "0.9.37",
+  "versionCode": 81,
+  "url": "https://github.com/AbdoAlaa2025/newzy-releases/releases/download/v0.9.37/newzy-life-0.9.37.apk",
+  "sha256": "6f3e3f1c8fc986992d36646af3cd3e4b97da9aa52001167d49eff6313de315f6",
+  "size": 161812375,
+  "notes": "New home screen: top bar with ten working sections (VIP, friends, mail, store, travel, homes, craft, new, diary, free), a player panel with level, XP bar and coins, four cards (design, moves, closet, photos) and a character bar for switching, renaming and deleting characters. Every button opens a real screen that does something. Checked in desktop Godot, NOT TESTED ON AN ANDROID DEVICE."
 }
