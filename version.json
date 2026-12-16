@@ -4,15 +4,15 @@
   "url": "https://github.com/AbdoAlaa2025/newzy-releases/releases/download/v0.9.39/newzy-life-0.9.39.apk",
   "sha256": "47a6498256bb12c47e653a7b5d7612dd8b47583e1a2443ffcaf55852d0aff671",
   "size": 161833165,
-  "notes": "Photos is a real screen now: a gallery of every shot you took with a preview, delete and a shoot button inside it. Mail letters carry furniture attachments that are claimed with the letter and saved to your home inventory. Checked in desktop Godot, NOT TESTED ON AN ANDROID DEVICE.",
-  "versionName": "0.9.38",
-  "sizeBytes": 161824816,
+  "notes": "Photos is a real screen now: a gallery of every shot with a preview, delete and a shoot button inside it. Mail letters carry furniture attachments that are claimed with the letter and saved to the home inventory. Checked in desktop Godot, NOT TESTED ON AN ANDROID DEVICE.",
+  "versionName": "0.9.39",
+  "sizeBytes": 161833165,
   "releasedAt": "2026-12-17",
   "notes_ar": [
-    "الشخصية بقت مواجهة الكاميرا وإضاءة على الوش في أوضة البيت.",
-    "البريد بقى شاشة كاملة: خطابات بعملات، ومؤشر «جديد/مقروء»، وزر «اقبض» بيتحفظ.",
-    "المذكرات: مهام النهاردة ومهام الأسبوع بأشرطة تقدّم، والتحصيل بيتحفظ والأسبوع بيتجدد.",
-    "الإعدادات بقت بتبان كاملة من غير سحب، وصف «حساسية الكاميرا» ظاهر.",
+    "«صور» بقت شاشة حقيقية: معرض لكل الصور اللي صورتها، بمعاينة كبيرة ومسح، وزر تصوير جواه.",
+    "خطابات البريد بقى فيها مرفقات أثاث بتتقبض مع الخطاب وبتتحفظ في مخزون البيت.",
+    "الشخصية مواجهة الكاميرا وإضاءة على الوش.",
+    "البريد والمذكرات شاشات كاملة، والإعدادات بتبان من غير سحب.",
     "اتجرّبت في Godot على الكمبيوتر، لسه ما اتعملهاش تجربة على جهاز أندرويد."
   ]
 }
