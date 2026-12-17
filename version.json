@@ -1,17 +1,16 @@
 {
-  "version": "0.9.41",
-  "versionCode": 85,
-  "url": "https://github.com/AbdoAlaa2025/newzy-releases/releases/download/v0.9.41/newzy-life-0.9.41.apk",
-  "sha256": "4ade8408512f7cfded7c7ee708b5216285194a67e4368e25a05c5d58b46c8532",
-  "size": 161849939,
-  "notes": "Items now live in a data file. New head accessories. Save restore hardened. Checked in desktop Godot, NOT TESTED ON AN ANDROID DEVICE.",
-  "versionName": "0.9.41",
-  "sizeBytes": 161849939,
+  "version": "0.9.42",
+  "versionCode": 86,
+  "url": "https://github.com/AbdoAlaa2025/newzy-releases/releases/download/v0.9.42/newzy-life-0.9.42.apk",
+  "sha256": "a321d79c2f0de8d1b371c7628f23e888b21751b2ae9cc1c24c8d4f80ccb1092a",
+  "size": 161854108,
+  "notes": "Fixed the update loop: the app now reads its own version and version code from a build-stamped file (data/build_info.json) instead of a constant that was never bumped, and compares version codes the same way Android does. 0.9.41 reported itself as 0.9.38, so it offered the same update forever even after a successful install. Checked in desktop Godot, NOT TESTED ON AN ANDROID DEVICE.",
+  "versionName": "0.9.42",
+  "sizeBytes": 161854108,
   "releasedAt": "2026-12-17",
   "notes_ar": [
-    "الأصناف بقت في ملف بيانات (data/catalog.json) مع قارئ وفحص مطابقة — إضافة عناصر جديدة مابتحتاجش كود.",
-    "إكسسوارات رأس جديدة: نظارة شمس، كاب، هيدفون، حلق — ومعاها تاب «إكسسوار» في محرر الشخصية.",
-    "الحفظ اتأمّن: الإعدادات والشخصية مايضيعوش لو جزء منهم فاضي، والأطقم المملوكة اتشالت منها التكرار.",
+    "مشكلة التحديث اتحلت: اللعبة بقت تعرف نسختها الحقيقية من ملف بيتكتب وقت البناء (data/build_info.json) بدل رقم ثابت ماكانش بيتغير، وبقت تقارن رقم النسخة (versionCode) بنفس طريقة أندرويد.",
+    "0.9.41 كانت بتقول عن نفسها 0.9.38، عشان كده كانت بتعرض نفس التحديث كل مرة حتى بعد ما التثبيت ينجح.",
     "اتجرّبت في Godot على الكمبيوتر، لسه ما اتعملهاش تجربة على جهاز أندرويد."
   ]
 }
