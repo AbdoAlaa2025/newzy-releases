@@ -1,16 +1,16 @@
 {
-  "version": "0.9.46",
-  "versionCode": 90,
-  "url": "https://github.com/AbdoAlaa2025/newzy-releases/releases/download/v0.9.46/newzy-life-0.9.46.apk",
-  "sha256": "b2232c12ee0fed755eaf8f1163d1c934e24f3a43b1c5afcb931c342914c7ac49",
+  "version": "0.9.47",
+  "versionCode": 91,
+  "url": "https://github.com/AbdoAlaa2025/newzy-releases/releases/download/v0.9.47/newzy-life-0.9.47.apk",
+  "sha256": "c6ca27ba24178b25355c9608aad6241bd6043405e79021e51d0d17f90fa98416",
   "size": 161862300,
-  "notes": "The character editor was building a different avatar from the one you play. The creator screen used a second, code-built avatar while the home and the world use the MakeHuman one, so the floating sunglasses and the bald patch seen in the editor never existed in the game. The editor now uses the same avatar as the game, so what you design is what you play. Checked in desktop Godot, NOT TESTED ON AN ANDROID DEVICE.",
-  "versionName": "0.9.46",
+  "notes": "The sunglasses are real glasses now: one small lens per eye with a thin gold frame, a bridge and arms, sized inside the width of the face instead of one wide black bar across it. Checked in desktop Godot at play distance and close up, NOT TESTED ON AN ANDROID DEVICE.",
+  "versionName": "0.9.47",
   "sizeBytes": 161862300,
   "releasedAt": "2026-12-17",
   "notes_ar": [
-    "شاشة اختيار الشخصية كانت بتبني أفاتار مختلف عن اللي بتلعب بيه: المحرر كان بيستخدم موديل تاني مبني بالكود، والبيت والعالم بيستخدموا موديل MakeHuman. عشان كده النضارة الطايرة والفراغ في قمة الراس كانوا في المحرر بس ومكانوش موجودين في اللعبة.",
-    "المحرر بقى بيستخدم نفس الأفاتار اللي في اللعبة — يعني اللي بتصممه هو اللي بتلعب بيه.",
+    "النضارة بقت نضارة حقيقية: عدسة صغيرة على كل عين بإطار رفيع وجسر ودراعات، وعرضها جوه حدود الوش — بدل الشريط الأسود العريض اللي كان قاطع الوش.",
+    "اتأكدت منها من مسافة اللعب ومن قريب جوه اللعبة (مش من المحرر).",
     "اتجرّبت في Godot على الكمبيوتر، لسه ما اتعملهاش تجربة على جهاز أندرويد."
   ]
 }
