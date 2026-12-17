@@ -4,15 +4,14 @@
   "url": "https://github.com/AbdoAlaa2025/newzy-releases/releases/download/v0.9.41/newzy-life-0.9.41.apk",
   "sha256": "4ade8408512f7cfded7c7ee708b5216285194a67e4368e25a05c5d58b46c8532",
   "size": 161849939,
-  "notes": "Content moved to a data file (data/catalog.json) with a loader and a parity check, so items can be added without touching code. New head accessories (sunglasses, cap, headphones, earrings) with their own creator tab. Save restore hardened: settings and avatar no longer vanish if their block is empty, and owned looks are de-duplicated on load. Checked in desktop Godot, NOT TESTED ON AN ANDROID DEVICE.",
-  "versionName": "0.9.40",
-  "sizeBytes": 161833179,
+  "notes": "Items now live in a data file. New head accessories. Save restore hardened. Checked in desktop Godot, NOT TESTED ON AN ANDROID DEVICE.",
+  "versionName": "0.9.41",
+  "sizeBytes": 161849939,
   "releasedAt": "2026-12-17",
   "notes_ar": [
-    "الخطابات بترجع كل يوم تاني (بمفتاح تاريخ محلي، فلو قفلت اللعبة يومين ترجع كلها).",
-    "الصور بتتنقل لمجلد «أرشيف الصور» بدل ما تتمسح لما تعدّي ٣٠٠ ميجا، والشاشة بتقول فيه كام صورة في الأرشيف.",
-    "الحفظ كله بقى من واجهة واحدة، ومفيش شاشة بتكتب الإعدادات لوحدها.",
-    "مرفقات البريد (٣ خطابات) وشاشة الصور من 0.9.39.",
+    "الأصناف بقت في ملف بيانات (data/catalog.json) مع قارئ وفحص مطابقة — إضافة عناصر جديدة مابتحتاجش كود.",
+    "إكسسوارات رأس جديدة: نظارة شمس، كاب، هيدفون، حلق — ومعاها تاب «إكسسوار» في محرر الشخصية.",
+    "الحفظ اتأمّن: الإعدادات والشخصية مايضيعوش لو جزء منهم فاضي، والأطقم المملوكة اتشالت منها التكرار.",
     "اتجرّبت في Godot على الكمبيوتر، لسه ما اتعملهاش تجربة على جهاز أندرويد."
   ]
 }
