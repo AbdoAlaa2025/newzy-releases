@@ -1,17 +1,17 @@
 {
-  "version": "0.9.48",
-  "versionCode": 92,
-  "url": "https://github.com/AbdoAlaa2025/newzy-releases/releases/download/v0.9.48/newzy-life-0.9.48.apk",
-  "sha256": "e3b54efe4161657e352b0632990492d956545b4a36d7c83d9d5a516d81a54dbb",
+  "version": "0.9.49",
+  "versionCode": 93,
+  "url": "https://github.com/AbdoAlaa2025/newzy-releases/releases/download/v0.9.49/newzy-life-0.9.49.apk",
+  "sha256": "bfb798e5a757ad8bdbdc4b8f40bc7c44e1e918d1aa60cd0abf465b0c54da88b2",
   "size": 161866396,
-  "notes": "Cartoon proportions on the character: the head is 15 percent bigger and the body slightly shorter, with the sunglasses and hair scaled in the same pass so nothing detaches or mushrooms. Eyebrows are lighter and softer so the default face reads neutral instead of scowling. Checked inside the game at play distance and close up, NOT TESTED ON AN ANDROID DEVICE.",
-  "versionName": "0.9.48",
+  "notes": "Sunglasses are back on the eyes after the cartoon proportion change: the accessory was being scaled twice (its own 1.15 on top of the head bone scale that already applied), which pushed each lens outward past the eye. The accessory is no longer scaled from the origin; the glasses geometry is sized for the bigger head instead. A fringe piece lowers the hairline for the bigger head. Checked inside the game close up, NOT TESTED ON AN ANDROID DEVICE.",
+  "versionName": "0.9.49",
   "sizeBytes": 161866396,
   "releasedAt": "2026-12-17",
   "notes_ar": [
-    "نسب كرتونية للشخصية: الراس أكبر ١٥٪ والجسم أقصر شوية، والنضارة والشعر اتكبّروا في نفس التعديل عشان مفيش حاجة تطفو أو تطلع مشروم.",
-    "الحواجب بقت أفتح وأنعم، فالوش الافتراضي بقى محايد مش متجهّم.",
-    "اتأكدت من جوه اللعبة: من مسافة اللعب ومن قريب.",
+    "النضارة رجعت على العين بعد تكبير الراس: الإكسسوار كان بيتكبّر مرتين (١٫١٥ بتاعته فوق مقياس عظمة الراس اللي كان شغال عليه أصلاً = ١٫٣٢)، فكل عدسة اتبعدت برة العين. شلت التكبير من نقطة الأصل وعملت مقاس النضارة نفسها للراس الكبيرة.",
+    "نزلة شعر بتنزّل خط الشعر عشان الراس بقت أكبر.",
+    "اتأكدت من جوه اللعبة من قريب.",
     "اتجرّبت في Godot على الكمبيوتر، لسه ما اتعملهاش تجربة على جهاز أندرويد."
   ]
 }
