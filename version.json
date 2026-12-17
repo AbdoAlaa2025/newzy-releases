@@ -1,16 +1,16 @@
 {
-  "version": "0.9.57",
-  "versionCode": 101,
-  "url": "https://github.com/AbdoAlaa2025/newzy-releases/releases/download/v0.9.57/newzy-life-0.9.57.apk",
-  "sha256": "3aeef9495e3643094d4284252383afbe3581075a54084b3c50be146977af3543",
+  "version": "0.9.58",
+  "versionCode": 102,
+  "url": "https://github.com/AbdoAlaa2025/newzy-releases/releases/download/v0.9.58/newzy-life-0.9.58.apk",
+  "sha256": "d7a89dad52dfa4d0c9336b4d807c5ed196d237158c1d88b30afbd1e62a1d8b44",
   "size": 161965273,
-  "notes": "All three heavy panels now open fast: friends 2519ms -> 104ms, store 1325ms -> 193ms, mail 1021ms -> 247ms. Each panel shows immediately and fills its rows one per frame instead of building the whole list before it appears. NOT TESTED ON AN ANDROID DEVICE.",
-  "versionName": "0.9.57",
+  "notes": "Fixes a real bug in the world chat: it set its room label before the panel was built, so the label was empty and the room name never appeared. The in-game touch self-test is now fully green: the joystick moves the character while a second finger rotates the camera, the chat does not steal focus when it opens (it takes focus only when the field is tapped), and the back button closes the open panel instead of leaving the game. NOT TESTED ON AN ANDROID DEVICE - the system keyboard and the OS back button still need a real phone.",
+  "versionName": "0.9.58",
   "sizeBytes": 161965273,
   "releasedAt": "2026-12-17",
   "notes_ar": [
-    "التلات لوحات التقيلة بقت تفتح بسرعة: friends من ٢٥١٩ms لـ١٠٤ms، وstore من ١٣٢٥ms لـ١٩٣ms، والبريد من ١٠٢١ms لـ٢٤٧ms.",
-    "كل لوحة بتظهر فورًا وبتكمّل صفوفها واحد كل فريم بدل ما تبني القائمة كلها قبل ما تبان.",
-    "لسه ما اتعملهاش تجربة على جهاز أندرويد."
+    "إصلاح باگ حقيقي في شات العالم: كان بيحط اسم الغرفة قبل ما اللوحة تتبني، فالليبل كان فاضي واسم الغرفة مكانش بيظهر أبداً.",
+    "اختبار اللمس الآلي بقى أخضر بالكامل: الجويستيك بيحرّك الشخصية وإصبع تاني بيلف الكاميرا، والشات مابيسرقش الفوكس لما يفتح (بياخده بس لما تتلمس الخانة)، وزرار الرجوع بيقفل اللوحة المفتوحة بدل ما يخرج من اللعبة.",
+    "لسه ما اتعملهاش تجربة على جهاز أندرويد — كيبورد النظام وزرار الرجوع بتاع الجهاز محتاجين موبايل حقيقي."
   ]
 }
