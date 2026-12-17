@@ -1,17 +1,17 @@
 {
-  "version": "0.9.44",
-  "versionCode": 88,
-  "url": "https://github.com/AbdoAlaa2025/newzy-releases/releases/download/v0.9.44/newzy-life-0.9.44.apk",
-  "sha256": "2246e125cd187d2ae45633d1dc61a787010ca870572a3c8fb910c7cd7a8b5eae",
+  "version": "0.9.45",
+  "versionCode": 89,
+  "url": "https://github.com/AbdoAlaa2025/newzy-releases/releases/download/v0.9.45/newzy-life-0.9.45.apk",
+  "sha256": "09a8ac5a5f75c369598a7dd079e3cc65209be94a752bc6de3e76c0aec51dd3ba",
   "size": 161862300,
-  "notes": "Item shapes now come from the data file. A furniture item can be built from box, cylinder and sphere parts listed in data/catalog.json, with its collision box and seat point also in the data, so a new item needs no code at all. Three items were added this way as proof: a wooden chest, a standing lamp and a round pouf. The content check now allows the data file to hold more items than the code, as long as every code item is still present with the same price. Checked in desktop Godot, NOT TESTED ON AN ANDROID DEVICE.",
-  "versionName": "0.9.44",
+  "notes": "Art pass on the character so it matches the room. Removed the teeth and tongue meshes: 7,568 triangles that are invisible at play distance and made the face read as a realistic human inside a stylised room. Every character material is now toon-shaded with a light rim, flat roughness and no gloss, using the room palette, without touching the skeleton or the animations. Avatar is 31,520 triangles, down from 39,088; the room stays at 37,770. Checked in desktop Godot, NOT TESTED ON AN ANDROID DEVICE.",
+  "versionName": "0.9.45",
   "sizeBytes": 161862300,
   "releasedAt": "2026-12-17",
   "notes_ar": [
-    "أشكال الأثاث بقت من ملف البيانات: أي قطعة بتتبني من أجزاء (مكعب، أسطوانة، كورة) مكتوبة في data/catalog.json، ومعاها صندوق التصادم ونقطة القعود — يعني إضافة قطعة جديدة مابتحتاجش أي كود.",
-    "اتضافت ٣ قطع كده كإثبات: صندوق خشب، أباجورة قايمة، وبوف دائري.",
-    "فحص المحتوى بقى بيسمح إن الملف يبقى فيه عناصر أكتر من الكود، بشرط إن كل عنصر في الكود موجود بنفس السعر.",
+    "تعديل على شكل الشخصية عشان تبقى بنفس أسلوب الأوضة: اتشالت الأسنان واللسان (٧٥٦٨ مثلث مش باينين من مسافة اللعب وكانوا بيخلّوا الوش واقعي جوه أوضة كرتونية).",
+    "كل مواد الشخصية بقت تظليل كرتوني متدرّج مع حد خفيف، من غير لمعان، وبنفس ألوان الأوضة — من غير أي لمس للهيكل أو الأنيميشن.",
+    "مثلثات الشخصية نزلت من ٣٩٠٨٨ لـ٣١٥٢٠، والأوضة زي ما هي ٣٧٧٧٠.",
     "اتجرّبت في Godot على الكمبيوتر، لسه ما اتعملهاش تجربة على جهاز أندرويد."
   ]
 }
