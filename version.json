@@ -1,17 +1,16 @@
 {
-  "version": "0.9.45",
-  "versionCode": 89,
-  "url": "https://github.com/AbdoAlaa2025/newzy-releases/releases/download/v0.9.45/newzy-life-0.9.45.apk",
-  "sha256": "09a8ac5a5f75c369598a7dd079e3cc65209be94a752bc6de3e76c0aec51dd3ba",
+  "version": "0.9.46",
+  "versionCode": 90,
+  "url": "https://github.com/AbdoAlaa2025/newzy-releases/releases/download/v0.9.46/newzy-life-0.9.46.apk",
+  "sha256": "b2232c12ee0fed755eaf8f1163d1c934e24f3a43b1c5afcb931c342914c7ac49",
   "size": 161862300,
-  "notes": "Art pass on the character so it matches the room. Removed the teeth and tongue meshes: 7,568 triangles that are invisible at play distance and made the face read as a realistic human inside a stylised room. Every character material is now toon-shaded with a light rim, flat roughness and no gloss, using the room palette, without touching the skeleton or the animations. Avatar is 31,520 triangles, down from 39,088; the room stays at 37,770. Checked in desktop Godot, NOT TESTED ON AN ANDROID DEVICE.",
-  "versionName": "0.9.45",
+  "notes": "The character editor was building a different avatar from the one you play. The creator screen used a second, code-built avatar while the home and the world use the MakeHuman one, so the floating sunglasses and the bald patch seen in the editor never existed in the game. The editor now uses the same avatar as the game, so what you design is what you play. Checked in desktop Godot, NOT TESTED ON AN ANDROID DEVICE.",
+  "versionName": "0.9.46",
   "sizeBytes": 161862300,
   "releasedAt": "2026-12-17",
   "notes_ar": [
-    "تعديل على شكل الشخصية عشان تبقى بنفس أسلوب الأوضة: اتشالت الأسنان واللسان (٧٥٦٨ مثلث مش باينين من مسافة اللعب وكانوا بيخلّوا الوش واقعي جوه أوضة كرتونية).",
-    "كل مواد الشخصية بقت تظليل كرتوني متدرّج مع حد خفيف، من غير لمعان، وبنفس ألوان الأوضة — من غير أي لمس للهيكل أو الأنيميشن.",
-    "مثلثات الشخصية نزلت من ٣٩٠٨٨ لـ٣١٥٢٠، والأوضة زي ما هي ٣٧٧٧٠.",
+    "شاشة اختيار الشخصية كانت بتبني أفاتار مختلف عن اللي بتلعب بيه: المحرر كان بيستخدم موديل تاني مبني بالكود، والبيت والعالم بيستخدموا موديل MakeHuman. عشان كده النضارة الطايرة والفراغ في قمة الراس كانوا في المحرر بس ومكانوش موجودين في اللعبة.",
+    "المحرر بقى بيستخدم نفس الأفاتار اللي في اللعبة — يعني اللي بتصممه هو اللي بتلعب بيه.",
     "اتجرّبت في Godot على الكمبيوتر، لسه ما اتعملهاش تجربة على جهاز أندرويد."
   ]
 }
