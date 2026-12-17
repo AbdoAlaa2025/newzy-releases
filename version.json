@@ -1,16 +1,17 @@
 {
-  "version": "0.9.47",
-  "versionCode": 91,
-  "url": "https://github.com/AbdoAlaa2025/newzy-releases/releases/download/v0.9.47/newzy-life-0.9.47.apk",
-  "sha256": "c6ca27ba24178b25355c9608aad6241bd6043405e79021e51d0d17f90fa98416",
-  "size": 161862300,
-  "notes": "The sunglasses are real glasses now: one small lens per eye with a thin gold frame, a bridge and arms, sized inside the width of the face instead of one wide black bar across it. Checked in desktop Godot at play distance and close up, NOT TESTED ON AN ANDROID DEVICE.",
-  "versionName": "0.9.47",
-  "sizeBytes": 161862300,
+  "version": "0.9.48",
+  "versionCode": 92,
+  "url": "https://github.com/AbdoAlaa2025/newzy-releases/releases/download/v0.9.48/newzy-life-0.9.48.apk",
+  "sha256": "e3b54efe4161657e352b0632990492d956545b4a36d7c83d9d5a516d81a54dbb",
+  "size": 161866396,
+  "notes": "Cartoon proportions on the character: the head is 15 percent bigger and the body slightly shorter, with the sunglasses and hair scaled in the same pass so nothing detaches or mushrooms. Eyebrows are lighter and softer so the default face reads neutral instead of scowling. Checked inside the game at play distance and close up, NOT TESTED ON AN ANDROID DEVICE.",
+  "versionName": "0.9.48",
+  "sizeBytes": 161866396,
   "releasedAt": "2026-12-17",
   "notes_ar": [
-    "النضارة بقت نضارة حقيقية: عدسة صغيرة على كل عين بإطار رفيع وجسر ودراعات، وعرضها جوه حدود الوش — بدل الشريط الأسود العريض اللي كان قاطع الوش.",
-    "اتأكدت منها من مسافة اللعب ومن قريب جوه اللعبة (مش من المحرر).",
+    "نسب كرتونية للشخصية: الراس أكبر ١٥٪ والجسم أقصر شوية، والنضارة والشعر اتكبّروا في نفس التعديل عشان مفيش حاجة تطفو أو تطلع مشروم.",
+    "الحواجب بقت أفتح وأنعم، فالوش الافتراضي بقى محايد مش متجهّم.",
+    "اتأكدت من جوه اللعبة: من مسافة اللعب ومن قريب.",
     "اتجرّبت في Godot على الكمبيوتر، لسه ما اتعملهاش تجربة على جهاز أندرويد."
   ]
 }
