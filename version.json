@@ -1,19 +1,18 @@
 {
-  "version": "0.9.53",
-  "versionCode": 97,
-  "url": "https://github.com/AbdoAlaa2025/newzy-releases/releases/download/v0.9.53/newzy-life-0.9.53.apk",
-  "sha256": "5e2aa6b6252534a6f3b23649eb9b17e4e2b18c1e7c13ec8982a4857e079ceaef",
+  "version": "0.9.54",
+  "versionCode": 98,
+  "url": "https://github.com/AbdoAlaa2025/newzy-releases/releases/download/v0.9.54/newzy-life-0.9.54.apk",
+  "sha256": "193a83ae197d3be3abec39514885ec8023dcff09f75ed1f0063f84376b654f8b",
   "size": 161961177,
-  "notes": "Arabic shop signs are readable now: every souq stall sign sits on a lit cream board with dark text, so it no longer disappears under the awning shadow, and the text fills the board. The standing pose is rebuilt from the skeleton instead of an animation clip, so the avatar stands still with arms at the sides. The camera sits closer so less empty floor shows, the cafe opens with the shop in frame and the door ajar. The mail panel now builds its list once instead of twice: 2.22s down to 1.16s to open on a single-core dev box with no GPU. Checked inside the game and with the automated panel and save checks. NOT TESTED ON AN ANDROID DEVICE - touch controls and real phone performance are still unmeasured.",
-  "versionName": "0.9.53",
+  "notes": "Fixes the standing pose shipped in 0.9.53: the legs were spread too far apart. The idle stance now opens about 5 cm with a slight asymmetry, checked in a screenshot with the feet visible. Shop signs: the Arabic text on every souq stall now fills its lit cream board. The mail panel builds its list once instead of twice (2.22s down to 1.16s to open on a single-core dev box with no GPU); the rest of that cost is Arabic text shaping, measured by swapping in short Latin text (290ms). Automated checks green: shell smoke, save round-trip (26 groups), content counts, home and world panel loops, both crash-recovery loops. NOT TESTED ON AN ANDROID DEVICE - touch controls and real phone performance are still unmeasured.",
+  "versionName": "0.9.54",
   "sizeBytes": 161961177,
   "releasedAt": "2026-12-17",
   "notes_ar": [
-    "لافتات المحلات العربي بقت تتقري: كل لافتة كشك في السوق على لوحة كريمي مضيئة والنص غامق عليها، فمابقتش تغمق تحت ظل المظلة، والنص بقى مالَي اللوحة.",
-    "الوقفة من غير أنيميشن: الشخصية بقت واقفة من الهيكل نفسه بإيديها جنب جسمها بدل ما تاخد حركة جاهزة.",
-    "الكاميرا أقرب شوية فالأرضية الفاضية قلت، والكافيه بيفتح والمحل في الكادر والباب مفتوح.",
-    "لوحة البريد بتتبني مرة واحدة بدل مرتين: ٢٫٢٢ ثانية بقت ١٫١٦ ثانية على جهاز تطوير من غير كارت شاشة.",
-    "اتأكدت من جوه اللعبة وباختبارات اللوحات والحفظ الآلية.",
+    "إصلاح وقفة 0.9.53: الرجلين كانوا متباعدين زيادة. الوقفة بقت ~٥ سم بتباعد بسيط غير متماثل، واتأكدت بلقطة القدّام باينة.",
+    "لافتات السوق: النص العربي على كل كشك بقى مالَي اللوحة الكريمي المضيئة.",
+    "لوحة البريد بتتبني مرة واحدة بدل مرتين: ٢٫٢٢ ثانية بقت ١٫١٦ ثانية على جهاز تطوير من غير كارت شاشة، والباقي تشكيل نص عربي.",
+    "الاختبارات الآلية خضرا: فحص الواجهة، والحفظ (٢٦ مجموعة)، وأعداد المحتوى، وحلقات اللوحات، وحلقات الاستعادة بعد القفل.",
     "لسه ما اتعملهاش تجربة على جهاز أندرويد — اللمس وأداء الموبايل الحقيقي مش مقيسين."
   ]
 }
