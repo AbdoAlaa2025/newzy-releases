@@ -1,17 +1,19 @@
 {
-  "version": "0.9.50",
-  "versionCode": 94,
-  "url": "https://github.com/AbdoAlaa2025/newzy-releases/releases/download/v0.9.50/newzy-life-0.9.50.apk",
-  "sha256": "6ce65555ca92f73c431bec602222ae2dc30bc75b18377f3c8ce54191eb7ff1b6",
-  "size": 161866396,
-  "notes": "Hair now covers the crown and the hairline: a cap over the skull plus a curved arc of small pieces along the forehead, with every size read from one HEAD_SCALE number. Attached pieces no longer multiply by that number twice, which is what turned the first attempt into a giant helmet. Checked inside the game close up, NOT TESTED ON AN ANDROID DEVICE.",
-  "versionName": "0.9.50",
-  "sizeBytes": 161866396,
+  "version": "0.9.53",
+  "versionCode": 97,
+  "url": "https://github.com/AbdoAlaa2025/newzy-releases/releases/download/v0.9.53/newzy-life-0.9.53.apk",
+  "sha256": "5e2aa6b6252534a6f3b23649eb9b17e4e2b18c1e7c13ec8982a4857e079ceaef",
+  "size": 161961177,
+  "notes": "Arabic shop signs are readable now: every souq stall sign sits on a lit cream board with dark text, so it no longer disappears under the awning shadow, and the text fills the board. The standing pose is rebuilt from the skeleton instead of an animation clip, so the avatar stands still with arms at the sides. The camera sits closer so less empty floor shows, the cafe opens with the shop in frame and the door ajar. The mail panel now builds its list once instead of twice: 2.22s down to 1.16s to open on a single-core dev box with no GPU. Checked inside the game and with the automated panel and save checks. NOT TESTED ON AN ANDROID DEVICE - touch controls and real phone performance are still unmeasured.",
+  "versionName": "0.9.53",
+  "sizeBytes": 161961177,
   "releasedAt": "2026-12-17",
   "notes_ar": [
-    "الشعر بقى يغطي القمة وخط الشعر: قبة فوق الجمجمة + قوس منحني من قطع صغيرة على خط الجبهة، وكل المقاسات بتتقرا من رقم واحد HEAD_SCALE.",
-    "أي حاجة معلّقة على العظمة مابقتش تتضرب في الرقم مرتين — ده اللي كان بيعمل خوذة عملاقة في أول محاولة.",
-    "اتأكدت من جوه اللعبة من قريب.",
-    "اتجرّبت في Godot على الكمبيوتر، لسه ما اتعملهاش تجربة على جهاز أندرويد."
+    "لافتات المحلات العربي بقت تتقري: كل لافتة كشك في السوق على لوحة كريمي مضيئة والنص غامق عليها، فمابقتش تغمق تحت ظل المظلة، والنص بقى مالَي اللوحة.",
+    "الوقفة من غير أنيميشن: الشخصية بقت واقفة من الهيكل نفسه بإيديها جنب جسمها بدل ما تاخد حركة جاهزة.",
+    "الكاميرا أقرب شوية فالأرضية الفاضية قلت، والكافيه بيفتح والمحل في الكادر والباب مفتوح.",
+    "لوحة البريد بتتبني مرة واحدة بدل مرتين: ٢٫٢٢ ثانية بقت ١٫١٦ ثانية على جهاز تطوير من غير كارت شاشة.",
+    "اتأكدت من جوه اللعبة وباختبارات اللوحات والحفظ الآلية.",
+    "لسه ما اتعملهاش تجربة على جهاز أندرويد — اللمس وأداء الموبايل الحقيقي مش مقيسين."
   ]
 }
