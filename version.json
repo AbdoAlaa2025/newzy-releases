@@ -1,16 +1,16 @@
 {
-  "version": "0.9.49",
-  "versionCode": 93,
-  "url": "https://github.com/AbdoAlaa2025/newzy-releases/releases/download/v0.9.49/newzy-life-0.9.49.apk",
-  "sha256": "bfb798e5a757ad8bdbdc4b8f40bc7c44e1e918d1aa60cd0abf465b0c54da88b2",
+  "version": "0.9.50",
+  "versionCode": 94,
+  "url": "https://github.com/AbdoAlaa2025/newzy-releases/releases/download/v0.9.50/newzy-life-0.9.50.apk",
+  "sha256": "6ce65555ca92f73c431bec602222ae2dc30bc75b18377f3c8ce54191eb7ff1b6",
   "size": 161866396,
-  "notes": "Sunglasses are back on the eyes after the cartoon proportion change: the accessory was being scaled twice (its own 1.15 on top of the head bone scale that already applied), which pushed each lens outward past the eye. The accessory is no longer scaled from the origin; the glasses geometry is sized for the bigger head instead. A fringe piece lowers the hairline for the bigger head. Checked inside the game close up, NOT TESTED ON AN ANDROID DEVICE.",
-  "versionName": "0.9.49",
+  "notes": "Hair now covers the crown and the hairline: a cap over the skull plus a curved arc of small pieces along the forehead, with every size read from one HEAD_SCALE number. Attached pieces no longer multiply by that number twice, which is what turned the first attempt into a giant helmet. Checked inside the game close up, NOT TESTED ON AN ANDROID DEVICE.",
+  "versionName": "0.9.50",
   "sizeBytes": 161866396,
   "releasedAt": "2026-12-17",
   "notes_ar": [
-    "النضارة رجعت على العين بعد تكبير الراس: الإكسسوار كان بيتكبّر مرتين (١٫١٥ بتاعته فوق مقياس عظمة الراس اللي كان شغال عليه أصلاً = ١٫٣٢)، فكل عدسة اتبعدت برة العين. شلت التكبير من نقطة الأصل وعملت مقاس النضارة نفسها للراس الكبيرة.",
-    "نزلة شعر بتنزّل خط الشعر عشان الراس بقت أكبر.",
+    "الشعر بقى يغطي القمة وخط الشعر: قبة فوق الجمجمة + قوس منحني من قطع صغيرة على خط الجبهة، وكل المقاسات بتتقرا من رقم واحد HEAD_SCALE.",
+    "أي حاجة معلّقة على العظمة مابقتش تتضرب في الرقم مرتين — ده اللي كان بيعمل خوذة عملاقة في أول محاولة.",
     "اتأكدت من جوه اللعبة من قريب.",
     "اتجرّبت في Godot على الكمبيوتر، لسه ما اتعملهاش تجربة على جهاز أندرويد."
   ]
