@@ -1,17 +1,17 @@
 {
-  "version": "0.9.43",
-  "versionCode": 87,
-  "url": "https://github.com/AbdoAlaa2025/newzy-releases/releases/download/v0.9.43/newzy-life-0.9.43.apk",
-  "sha256": "f27ef119d6f014e13a8be3d9b6007dffaa34d4fc93cd477c1c03f886bfef892d",
-  "size": 161858204,
-  "notes": "Fixed screens leaving the game with no controls. Four screens closed without restoring the HUD, the joystick or the action button: NPC dialogue (hid the joystick and never brought it back), the souq, the prizes screen and the shooting game (left the talk button hidden). A safety net now restores the HUD and the controls by itself within half a second whenever no screen is open, so a panel that fails to build can never lock the player in a dead screen. The updater also no longer retries its manifest and API calls forever on a blocked network. Checked in desktop Godot, NOT TESTED ON AN ANDROID DEVICE.",
-  "versionName": "0.9.43",
-  "sizeBytes": 161858204,
+  "version": "0.9.44",
+  "versionCode": 88,
+  "url": "https://github.com/AbdoAlaa2025/newzy-releases/releases/download/v0.9.44/newzy-life-0.9.44.apk",
+  "sha256": "2246e125cd187d2ae45633d1dc61a787010ca870572a3c8fb910c7cd7a8b5eae",
+  "size": 161862300,
+  "notes": "Item shapes now come from the data file. A furniture item can be built from box, cylinder and sphere parts listed in data/catalog.json, with its collision box and seat point also in the data, so a new item needs no code at all. Three items were added this way as proof: a wooden chest, a standing lamp and a round pouf. The content check now allows the data file to hold more items than the code, as long as every code item is still present with the same price. Checked in desktop Godot, NOT TESTED ON AN ANDROID DEVICE.",
+  "versionName": "0.9.44",
+  "sizeBytes": 161862300,
   "releasedAt": "2026-12-17",
   "notes_ar": [
-    "إصلاح مشكلة الشاشات اللي بتسيب اللعبة من غير تحكم: أربع شاشات كانت بتتقفل من غير ما ترجّع الشريط العلوي أو العصا أو زرار التفاعل — الكلام مع الشخصيات (كان بيخفي العصا ومبيرجّعهاش)، السوق، الجوايز، ولعبة التصويب (كانت بتسيب زرار «اتكلم» مخفي).",
-    "شبكة أمان جديدة بترجّع الشريط والتحكم لوحدها في نص ثانية لو مفيش أي شاشة مفتوحة، فمستحيل اللاعب يتقفل عليه في شاشة ميتة حتى لو شاشة انهارت وهي بتتبني.",
-    "التحديث بقى مايلفّش على الشبكة للأبد لو النت محجوب.",
+    "أشكال الأثاث بقت من ملف البيانات: أي قطعة بتتبني من أجزاء (مكعب، أسطوانة، كورة) مكتوبة في data/catalog.json، ومعاها صندوق التصادم ونقطة القعود — يعني إضافة قطعة جديدة مابتحتاجش أي كود.",
+    "اتضافت ٣ قطع كده كإثبات: صندوق خشب، أباجورة قايمة، وبوف دائري.",
+    "فحص المحتوى بقى بيسمح إن الملف يبقى فيه عناصر أكتر من الكود، بشرط إن كل عنصر في الكود موجود بنفس السعر.",
     "اتجرّبت في Godot على الكمبيوتر، لسه ما اتعملهاش تجربة على جهاز أندرويد."
   ]
 }
