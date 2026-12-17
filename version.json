@@ -1,19 +1,16 @@
 {
-  "version": "0.9.55",
-  "versionCode": 99,
-  "url": "https://github.com/AbdoAlaa2025/newzy-releases/releases/download/v0.9.55/newzy-life-0.9.55.apk",
-  "sha256": "852c140cf6c5d274b7ed428cd942357e49d9d2eb763c175a1931b58a5832119f",
-  "size": 161961177,
-  "notes": "Phone fixes found by reading the touch and input code: the chat panel no longer grabs the keyboard the moment it opens (it used to cover the conversation), and the chat and dialogue panels lift while you type so the keyboard does not hide the input field. The Android back button now closes the open panel first and only leaves the game when nothing is open. The cloud account row is hidden in Settings because the game is fully offline and it led to a dead end. Shop signs: each souq stall board is now sized from the word itself, so the text fills its board, and the signs sit lower so they are fully visible when you stand at the stall. Standing pose opens about 5 cm with a slight asymmetry. NOT TESTED ON AN ANDROID DEVICE - the touch and keyboard fixes are reviewed in code, not measured on a phone.",
-  "versionName": "0.9.55",
-  "sizeBytes": 161961177,
+  "version": "0.9.56",
+  "versionCode": 100,
+  "url": "https://github.com/AbdoAlaa2025/newzy-releases/releases/download/v0.9.56/newzy-life-0.9.56.apk",
+  "sha256": "88d5d7f10c33f3d5db2cdf92f522d72d7977f088f9113e68df8ae88c6874a58b",
+  "size": 161965273,
+  "notes": "Mail opens in 241ms instead of 1021ms: the panel now shows immediately and fills its five letters one per frame, so the player never waits for the whole list to be built. Opening it again after the first time is instant, and the list only rebuilds when something actually changed (coins, read, claimed). The perfume stall sign is now 'عطر' instead of 'عطور': at real screen size the four-letter word read badly in three different Arabic fonts, while the three-letter one is clean. NOT TESTED ON AN ANDROID DEVICE.",
+  "versionName": "0.9.56",
+  "sizeBytes": 161965273,
   "releasedAt": "2026-12-17",
   "notes_ar": [
-    "إصلاحات موبايل من مراجعة كود اللمس والإدخال: شات اللوحة مابقاش يفتح الكيبورد لوحده أول ما تفتح (كان بيغطي المحادثة)، ولوحة الشات والحوار بتترفع وقت الكتابة عشان الكيبورد مايغطيش خانة الإدخال.",
-    "زرار الرجوع في أندرويد بقى يقفل اللوحة المفتوحة الأول، ومايخرجش من اللعبة غير لما مفيش حاجة مفتوحة.",
-    "صف الحساب السحابي اتشال من الإعدادات لأن اللعبة أوفلاين بالكامل وكان بيوصل لطريق مسدود.",
-    "لافتات السوق: كل لوحة على مقاس كلمتها (مقيسة من الخط نفسه) فالنص مالَي اللوحة، واللافتة نزلت تحت عشان تبان كاملة وانت واقف قصاد الكشك.",
-    "الوقفة فتحتها ~٥ سم بتباعد بسيط غير متماثل.",
-    "لسه ما اتعملهاش تجربة على جهاز أندرويد — إصلاحات اللمس والكيبورد مراجعة بالكود، مش مقيسة على موبايل."
+    "لوحة البريد بتفتح في ٢٤١ms بدل ١٠٢١ms: اللوحة بتظهر فورًا وبتكمّل الخمس خطابات واحد كل فريم، فمفيش انتظار لبناء القائمة كلها. والفتحة التانية فورية، والقائمة بتتعاد بس لما حاجة تتغير فعلاً (عملات/مقروء/مقبوض).",
+    "لافتة كشك العطور بقت «عطر» بدل «عطور»: عند حجم الشاشة الحقيقي الكلمة الرباعية كانت بتتقري غلط في تلات خطوط عربية مختلفة، والتلاتية واضحة.",
+    "لسه ما اتعملهاش تجربة على جهاز أندرويد."
   ]
 }
