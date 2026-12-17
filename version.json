@@ -1,16 +1,16 @@
 {
-  "version": "0.9.56",
-  "versionCode": 100,
-  "url": "https://github.com/AbdoAlaa2025/newzy-releases/releases/download/v0.9.56/newzy-life-0.9.56.apk",
-  "sha256": "88d5d7f10c33f3d5db2cdf92f522d72d7977f088f9113e68df8ae88c6874a58b",
+  "version": "0.9.57",
+  "versionCode": 101,
+  "url": "https://github.com/AbdoAlaa2025/newzy-releases/releases/download/v0.9.57/newzy-life-0.9.57.apk",
+  "sha256": "3aeef9495e3643094d4284252383afbe3581075a54084b3c50be146977af3543",
   "size": 161965273,
-  "notes": "Mail opens in 241ms instead of 1021ms: the panel now shows immediately and fills its five letters one per frame, so the player never waits for the whole list to be built. Opening it again after the first time is instant, and the list only rebuilds when something actually changed (coins, read, claimed). The perfume stall sign is now 'عطر' instead of 'عطور': at real screen size the four-letter word read badly in three different Arabic fonts, while the three-letter one is clean. NOT TESTED ON AN ANDROID DEVICE.",
-  "versionName": "0.9.56",
+  "notes": "All three heavy panels now open fast: friends 2519ms -> 104ms, store 1325ms -> 193ms, mail 1021ms -> 247ms. Each panel shows immediately and fills its rows one per frame instead of building the whole list before it appears. NOT TESTED ON AN ANDROID DEVICE.",
+  "versionName": "0.9.57",
   "sizeBytes": 161965273,
   "releasedAt": "2026-12-17",
   "notes_ar": [
-    "لوحة البريد بتفتح في ٢٤١ms بدل ١٠٢١ms: اللوحة بتظهر فورًا وبتكمّل الخمس خطابات واحد كل فريم، فمفيش انتظار لبناء القائمة كلها. والفتحة التانية فورية، والقائمة بتتعاد بس لما حاجة تتغير فعلاً (عملات/مقروء/مقبوض).",
-    "لافتة كشك العطور بقت «عطر» بدل «عطور»: عند حجم الشاشة الحقيقي الكلمة الرباعية كانت بتتقري غلط في تلات خطوط عربية مختلفة، والتلاتية واضحة.",
+    "التلات لوحات التقيلة بقت تفتح بسرعة: friends من ٢٥١٩ms لـ١٠٤ms، وstore من ١٣٢٥ms لـ١٩٣ms، والبريد من ١٠٢١ms لـ٢٤٧ms.",
+    "كل لوحة بتظهر فورًا وبتكمّل صفوفها واحد كل فريم بدل ما تبني القائمة كلها قبل ما تبان.",
     "لسه ما اتعملهاش تجربة على جهاز أندرويد."
   ]
 }
