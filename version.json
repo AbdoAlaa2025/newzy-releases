@@ -1,16 +1,18 @@
 {
-  "version": "0.9.67",
-  "versionCode": 111,
-  "url": "https://github.com/AbdoAlaa2025/newzy-releases/releases/download/v0.9.67-vc111/newzy-life-0.9.67.apk",
-  "sha256": "f5eef58ab7796ace92417d6c435901507ada4838ba78e68d28b89a2ff5b453f1",
+  "version": "0.9.68",
+  "versionCode": 112,
+  "url": "https://github.com/AbdoAlaa2025/newzy-releases/releases/download/v0.9.68-vc112/newzy-life-0.9.68.apk",
+  "sha256": "018bc99d1586efeba1ae9095d750febbd6b9bfbfcd02f9e9a8a1494106e9d8ed",
   "size": 138862724,
-  "notes": "The light poles around the plaza now cast a soft ground shadow at every quality level. Fixed the starter home layout: three pieces of furniture started 10-15 cm outside the room bounds and shifted the first time the home opened; they now start exactly where they stay. All in-game numbers remain in Latin digits. Android touch has not been verified on a physical device.",
-  "versionName": "0.9.67",
+  "notes": "The skin colour picker now works: the six tones in the character editor actually change your avatar's skin (before, they only moved the selection). The start screen no longer prints the brand twice. The plaza light poles cast a ground shadow, and the starter home no longer shifts the first time it opens. All numbers stay in Latin digits. Android touch has not been verified on a physical device.",
+  "versionName": "0.9.68",
   "sizeBytes": 138862724,
   "releasedAt": "2026-12-18",
   "notes_ar": [
-    "أعمدة النور في الساحة بقى ليها ظل على الأرض في كل مستويات الجودة.",
-    "اتصلح فرش البيت الابتدائي: تلات قطع كانت برة حدود الأوضة بـ١٠–١٥ سم وبتتحرك أول مرة البيت يتفتح، بقت تبدأ في مكانها الصح.",
+    "لون البشرة بقى شغال: الست درجات في شاشة التصميم بقت تغيّر بشرة الأفاتار فعلاً (قبل كده كانت بتنقل التحديد وبس).",
+    "شاشة البداية مبقى فيها الاسم مكتوب مرتين.",
+    "أعمدة النور في الساحة بقى ليها ظل على الأرض، وفرش البيت مبقى بيتحرك أول مرة يتفتح.",
+    "الأرقام لاتينية في كل الشاشات.",
     "اللمس لسه ما اتجرّبش على جهاز أندرويد فعلي."
   ]
 }
