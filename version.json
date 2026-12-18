@@ -1,18 +1,17 @@
 {
-  "version": "0.9.65",
-  "versionCode": 109,
-  "url": "https://github.com/AbdoAlaa2025/newzy-releases/releases/download/v0.9.65-vc109/newzy-life-0.9.65.apk",
-  "sha256": "e61c3db5e63b176407682104a3f2e29b857cb5bb7fdf65f619c6bd6fe4aca3b0",
-  "size": 138862724,
-  "notes": "Adam is now a free starter. Six hairstyles and iris-only colors are available. A duplicate winter outfit is no longer sold, and existing ownership is kept. Adam’s jeans and shoes were fitted for standing, sitting and jogging. Creator controls now support both languages without changing the player name. Desktop-tested; physical Android touch testing is still pending.",
-  "versionName": "0.9.65",
-  "sizeBytes": 138862724,
+  "version": "0.9.66",
+  "versionCode": 110,
+  "url": "https://github.com/AbdoAlaa2025/newzy-releases/releases/download/v0.9.66-vc110/newzy-life-0.9.66.apk",
+  "sha256": "433cfff175fbed6a01ed7ac991f2e70e49d9a17891330faedf75b92496978767",
+  "size": 138858628,
+  "notes": "All in-game numbers now use Latin digits 0-9 in both Arabic and English: coin balance, shop prices, discounts, counters, timers and dates. This fixes the coin badge where the Arabic-Indic zero read as a dot and the amount looked cut off. Saved progress, items and player-written names are unchanged. Android touch has not been verified on a physical device.",
+  "versionName": "0.9.66",
+  "sizeBytes": 138858628,
   "releasedAt": "2026-12-18",
   "notes_ar": [
-    "آدم بقى اختيار بداية مجاني، واللوك الشتوي المكرر اتشال من البيع من غير ما يختفي من عند اللي كان اشتراه.",
-    "ست قصات شعر مختلفة وألوان دايرة بتغيّر لون القزحية بس.",
-    "ظبطنا الجينز والجزمة بتوع آدم في الوقفة والقعدة والجري.",
-    "شاشة اختيار الشخصية بقت متاحة بالمصري والإنجليزي، والاسم اللي كتبته بيفضل زي ما هو لما تبدّل اللغة.",
-    "اتختبرت على الكمبيوتر. اللمس لسه محتاج اختبار على موبايل أندرويد فعلي."
+    "كل الأرقام في اللعبة بقت لاتينية 0-9 في العربي والإنجليزي: الرصيد وأسعار المتجر والخصومات والعدادات والوقت.",
+    "اتصلح شريط الرصيد اللي كان صفر الرقم فيه بيبان كنقطة فالشكل يبان مقطوع.",
+    "التقدم المحفوظ والأغراض والأسماء اللي كتبها اللاعب ما اتغيرتش.",
+    "اللمس لسه ما اتجرّبش على جهاز أندرويد فعلي."
   ]
 }
