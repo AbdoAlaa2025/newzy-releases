@@ -1,17 +1,18 @@
 {
-  "version": "0.9.68",
-  "versionCode": 112,
-  "url": "https://github.com/AbdoAlaa2025/newzy-releases/releases/download/v0.9.68-vc112/newzy-life-0.9.68.apk",
-  "sha256": "018bc99d1586efeba1ae9095d750febbd6b9bfbfcd02f9e9a8a1494106e9d8ed",
+  "version": "0.9.69",
+  "versionCode": 113,
+  "url": "https://github.com/AbdoAlaa2025/newzy-releases/releases/download/v0.9.69-vc113/newzy-life-0.9.69.apk",
+  "sha256": "dcbb01375516f19119eda28caedb88440e81d50d696ad7cc5720761561de707c",
   "size": 138862724,
-  "notes": "The skin colour picker now works: the six tones in the character editor actually change your avatar's skin (before, they only moved the selection). The start screen no longer prints the brand twice. The plaza light poles cast a ground shadow, and the starter home no longer shifts the first time it opens. All numbers stay in Latin digits. Android touch has not been verified on a physical device.",
-  "versionName": "0.9.68",
+  "notes": "The skin colour picker now works: the six tones in the character editor actually change your avatar (before, they only moved the selection). The start screen no longer prints the brand twice. The plaza light poles cast a ground shadow, and the starter home no longer shifts the first time it opens. The VIP, craft and mail screens now describe exactly what they give: no coupon, badge or store discount that does not exist. All numbers stay in Latin digits. Android touch has not been verified on a physical device.",
+  "versionName": "0.9.69",
   "sizeBytes": 138862724,
   "releasedAt": "2026-12-18",
   "notes_ar": [
-    "لون البشرة بقى شغال: الست درجات في شاشة التصميم بقت تغيّر بشرة الأفاتار فعلاً (قبل كده كانت بتنقل التحديد وبس).",
+    "لون البشرة بقى شغال: الست درجات بقت تغيّر بشرة الأفاتار فعلًا.",
     "شاشة البداية مبقى فيها الاسم مكتوب مرتين.",
     "أعمدة النور في الساحة بقى ليها ظل على الأرض، وفرش البيت مبقى بيتحرك أول مرة يتفتح.",
+    "شاشات VIP والتصنيع والبريد بقت بتقول اللي بتديه بالظبط: مفيش كوبون ولا شارة ولا خصم مش موجودين.",
     "الأرقام لاتينية في كل الشاشات.",
     "اللمس لسه ما اتجرّبش على جهاز أندرويد فعلي."
   ]
