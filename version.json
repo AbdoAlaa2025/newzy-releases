@@ -1,11 +1,11 @@
 {
-  "version": "0.9.69",
-  "versionCode": 113,
-  "url": "https://github.com/AbdoAlaa2025/newzy-releases/releases/download/v0.9.69-vc113/newzy-life-0.9.69.apk",
-  "sha256": "dcbb01375516f19119eda28caedb88440e81d50d696ad7cc5720761561de707c",
+  "version": "0.9.70",
+  "versionCode": 114,
+  "url": "https://github.com/AbdoAlaa2025/newzy-releases/releases/download/v0.9.70-vc114/newzy-life-0.9.70.apk",
+  "sha256": "2fc94e2b931fa15ed17997388da1184c1e1f54b8412167b131fdf4d5b5630841",
   "size": 138862724,
   "notes": "The skin colour picker now works: the six tones in the character editor actually change your avatar (before, they only moved the selection). The start screen no longer prints the brand twice. The plaza light poles cast a ground shadow, and the starter home no longer shifts the first time it opens. The VIP, craft and mail screens now describe exactly what they give: no coupon, badge or store discount that does not exist. All numbers stay in Latin digits. Android touch has not been verified on a physical device.",
-  "versionName": "0.9.69",
+  "versionName": "0.9.70",
   "sizeBytes": 138862724,
   "releasedAt": "2026-12-18",
   "notes_ar": [
