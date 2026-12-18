@@ -1,17 +1,16 @@
 {
-  "version": "0.9.66",
-  "versionCode": 110,
-  "url": "https://github.com/AbdoAlaa2025/newzy-releases/releases/download/v0.9.66-vc110/newzy-life-0.9.66.apk",
-  "sha256": "433cfff175fbed6a01ed7ac991f2e70e49d9a17891330faedf75b92496978767",
-  "size": 138858628,
-  "notes": "All in-game numbers now use Latin digits 0-9 in both Arabic and English: coin balance, shop prices, discounts, counters, timers and dates. This fixes the coin badge where the Arabic-Indic zero read as a dot and the amount looked cut off. Saved progress, items and player-written names are unchanged. Android touch has not been verified on a physical device.",
-  "versionName": "0.9.66",
-  "sizeBytes": 138858628,
+  "version": "0.9.67",
+  "versionCode": 111,
+  "url": "https://github.com/AbdoAlaa2025/newzy-releases/releases/download/v0.9.67-vc111/newzy-life-0.9.67.apk",
+  "sha256": "f5eef58ab7796ace92417d6c435901507ada4838ba78e68d28b89a2ff5b453f1",
+  "size": 138862724,
+  "notes": "The light poles around the plaza now cast a soft ground shadow at every quality level. Fixed the starter home layout: three pieces of furniture started 10-15 cm outside the room bounds and shifted the first time the home opened; they now start exactly where they stay. All in-game numbers remain in Latin digits. Android touch has not been verified on a physical device.",
+  "versionName": "0.9.67",
+  "sizeBytes": 138862724,
   "releasedAt": "2026-12-18",
   "notes_ar": [
-    "كل الأرقام في اللعبة بقت لاتينية 0-9 في العربي والإنجليزي: الرصيد وأسعار المتجر والخصومات والعدادات والوقت.",
-    "اتصلح شريط الرصيد اللي كان صفر الرقم فيه بيبان كنقطة فالشكل يبان مقطوع.",
-    "التقدم المحفوظ والأغراض والأسماء اللي كتبها اللاعب ما اتغيرتش.",
+    "أعمدة النور في الساحة بقى ليها ظل على الأرض في كل مستويات الجودة.",
+    "اتصلح فرش البيت الابتدائي: تلات قطع كانت برة حدود الأوضة بـ١٠–١٥ سم وبتتحرك أول مرة البيت يتفتح، بقت تبدأ في مكانها الصح.",
     "اللمس لسه ما اتجرّبش على جهاز أندرويد فعلي."
   ]
 }
