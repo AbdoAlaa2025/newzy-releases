@@ -1,16 +1,19 @@
 {
-  "version": "0.9.58",
-  "versionCode": 102,
-  "url": "https://github.com/AbdoAlaa2025/newzy-releases/releases/download/v0.9.58/newzy-life-0.9.58.apk",
-  "sha256": "d7a89dad52dfa4d0c9336b4d807c5ed196d237158c1d88b30afbd1e62a1d8b44",
-  "size": 161965273,
-  "notes": "Fixes a real bug in the world chat: it set its room label before the panel was built, so the label was empty and the room name never appeared. The in-game touch self-test is now fully green: the joystick moves the character while a second finger rotates the camera, the chat does not steal focus when it opens (it takes focus only when the field is tapped), and the back button closes the open panel instead of leaving the game. NOT TESTED ON AN ANDROID DEVICE - the system keyboard and the OS back button still need a real phone.",
-  "versionName": "0.9.58",
-  "sizeBytes": 161965273,
-  "releasedAt": "2026-12-17",
+  "version": "0.9.59",
+  "versionCode": 103,
+  "url": "https://github.com/AbdoAlaa2025/newzy-releases/releases/download/v0.9.59-vc103/newzy-life-0.9.59.apk",
+  "sha256": "a0cee8b6ec277e18f43535394cd49f5edfac647bbcaac29927ca869e43b4fa58",
+  "size": 137455782,
+  "notes": "Avatar fixes. The character now stands correctly instead of lying down while standing: the pose routine was calling a Mixamo bone naming that the MH rigs do not have, so it now returns the model's own idle. The male avatar no longer falls back to a female catalogue entry (the look index was clamped to 0..5 while the male is 6). Faces use the model's own skin texture per surface instead of one flat colour forced across all of them, so no orange or white face. The generated helmet-like hair cap is gone; both avatars show their own modelled hair. Neutral studio lighting on the avatar screen. NOT TESTED ON AN ANDROID DEVICE - touch, the system keyboard and the OS back button still need a real phone.",
+  "versionName": "0.9.59",
+  "sizeBytes": 137455782,
+  "releasedAt": "2026-12-18",
   "notes_ar": [
-    "إصلاح باگ حقيقي في شات العالم: كان بيحط اسم الغرفة قبل ما اللوحة تتبني، فالليبل كان فاضي واسم الغرفة مكانش بيظهر أبداً.",
-    "اختبار اللمس الآلي بقى أخضر بالكامل: الجويستيك بيحرّك الشخصية وإصبع تاني بيلف الكاميرا، والشات مابيسرقش الفوكس لما يفتح (بياخده بس لما تتلمس الخانة)، وزرار الرجوع بيقفل اللوحة المفتوحة بدل ما يخرج من اللعبة.",
-    "لسه ما اتعملهاش تجربة على جهاز أندرويد — كيبورد النظام وزرار الرجوع بتاع الجهاز محتاجين موبايل حقيقي."
+    "الأفاتار بقى واقف صح بدل ما كان نايم وهو واقف: دالة الوقوف كانت بتنادي أسماء عظام Mixamo مش موجودة في موديلات MH، فبقت ترجع idle الموديل نفسه.",
+    "الأفاتار الرجالي مابقاش بيرجع لستايل أنثوي (الفهرس كان مقفول من ٠ لـ٥ والرجالي رقم ٦).",
+    "الوش بياخد تكستشر بشرة الموديل نفسه لكل سطح بدل لون واحد مسطح كان بيتفرض على كل الأسطح — فمفيش وش برتقالي ولا أبيض.",
+    "شال كاب الشعر المولّد اللي كان عامل زي الخوذة؛ الأفاتارين بقى ليهم شعرهم الموديل الحقيقي.",
+    "نور استوديو محايد في شاشة الأفاتار.",
+    "لسه ما اتعملهاش تجربة على جهاز أندرويد — اللمس وكيبورد النظام وزرار الرجوع محتاجين موبايل حقيقي."
   ]
 }
