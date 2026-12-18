@@ -1,16 +1,16 @@
 {
-  "version": "0.9.62",
-  "versionCode": 106,
-  "url": "https://github.com/AbdoAlaa2025/newzy-releases/releases/download/v0.9.62-vc106/newzy-life-0.9.62.apk",
-  "sha256": "a0b7692904f34b55eb7370532c2672b54d1c0e3e7eea813650f2d3286d308f62",
+  "version": "0.9.63",
+  "versionCode": 107,
+  "url": "https://github.com/AbdoAlaa2025/newzy-releases/releases/download/v0.9.63-vc107/newzy-life-0.9.63.apk",
+  "sha256": "e33971739ce23851777d0f1e60328d7b1701d6ad2c37096fa3009afaa2fa2bfd",
   "size": 137460043,
-  "notes": "NPCs now keep about a metre between each other while walking, so two of them no longer stand inside each other near the cafe. Everything else is the same as 0.9.61. NOT TESTED ON AN ANDROID DEVICE - touch gestures still need a real phone.",
-  "versionName": "0.9.62",
+  "notes": "Update check fixed. The app used to trust GitHub's releases/latest, which can lag behind and leave a new version invisible. It now reads the releases list, ignores drafts and pre-releases, and picks the highest published version itself; if the check fails it reports a failed check instead of 'no update'. Same as 0.9.62 otherwise. NOT TESTED ON AN ANDROID DEVICE - touch gestures still need a real phone.",
+  "versionName": "0.9.63",
   "sizeBytes": 137460043,
   "releasedAt": "2026-12-18",
   "notes_ar": [
-    "الـNPCs بقى بينهم مسافة حوالي متر وهم ماشيين، فمابقوش يقفوا جوّه بعض عند الكافيه.",
-    "الباقي زي ٠٫٩٫٦١.",
+    "فحص التحديثات اتصلح. التطبيق كان بيعتمد على releases/latest بتاع جيت هاب، وده بيتأخر أحياناً فالنسخة الجديدة متوصلش. بقى يقرا قايمة الإصدارات، بيتجاهل المسودات والتجريبي، ويختار أعلى نسخة منشورة بنفسه، ولو الفحص فشل بيقول «تعذر الفحص» مش «مفيش تحديث».",
+    "الباقي زي ٠٫٩٫٦٢.",
     "لسه ما اتعملهاش تجربة على جهاز أندرويد — اللمس محتاج موبايل حقيقي."
   ]
 }
