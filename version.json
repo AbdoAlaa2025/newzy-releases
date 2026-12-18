@@ -1,16 +1,16 @@
 {
-  "version": "0.9.61",
-  "versionCode": 105,
-  "url": "https://github.com/AbdoAlaa2025/newzy-releases/releases/download/v0.9.61-vc105/newzy-life-0.9.61.apk",
-  "sha256": "f913adf4f3a22169a7b625a91bd7cbfcfbf54bf5c2969078a9e937b5093f6b68",
+  "version": "0.9.62",
+  "versionCode": 106,
+  "url": "https://github.com/AbdoAlaa2025/newzy-releases/releases/download/v0.9.62-vc106/newzy-life-0.9.62.apk",
+  "sha256": "a0b7692904f34b55eb7370532c2672b54d1c0e3e7eea813650f2d3286d308f62",
   "size": 137460043,
-  "notes": "The Dance button moved to the bottom-right corner, clear of the joystick thumb area (it was sitting under the left thumb next to the joystick). Everything else is the same as 0.9.60: fixed idle stance, double-tap jog, dance emote, two-metre clear ring around your spawn, arm64 only. NOT TESTED ON AN ANDROID DEVICE - touch gestures still need a real phone.",
-  "versionName": "0.9.61",
+  "notes": "NPCs now keep about a metre between each other while walking, so two of them no longer stand inside each other near the cafe. Everything else is the same as 0.9.61. NOT TESTED ON AN ANDROID DEVICE - touch gestures still need a real phone.",
+  "versionName": "0.9.62",
   "sizeBytes": 137460043,
   "releasedAt": "2026-12-18",
   "notes_ar": [
-    "زرار «ارقص» اتنقل للركن اليمين تحت، بعيد عن الجويستيك (كان تحت الإبهام الشمال جنب الجويستيك).",
-    "الباقي زي ٠٫٩٫٦٠: وقفة مصلّحة، دبل-تاتش للجري، زرار رقص، دايرة ٢ متر حوالين ظهورك، نسخة ٦٤-بت بس.",
+    "الـNPCs بقى بينهم مسافة حوالي متر وهم ماشيين، فمابقوش يقفوا جوّه بعض عند الكافيه.",
+    "الباقي زي ٠٫٩٫٦١.",
     "لسه ما اتعملهاش تجربة على جهاز أندرويد — اللمس محتاج موبايل حقيقي."
   ]
 }
