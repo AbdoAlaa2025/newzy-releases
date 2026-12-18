@@ -1,18 +1,18 @@
 {
-  "version": "0.9.64",
-  "versionCode": 108,
-  "url": "https://github.com/AbdoAlaa2025/newzy-releases/releases/download/v0.9.64-vc108/newzy-life-0.9.64.apk",
-  "sha256": "92930ee51e1f772ed0a88fca2d8d7baf3444da464a60e00aee310c57f5cb2df2",
-  "size": 137521683,
-  "notes": "Update checks recognize release tags with Android version codes. Six chairs at Nile Cafe now support sitting and standing. Fixed the jog animation, return to idle after dancing or sitting, and trouser cuffs on the male casual outfit while seated. The avatar picker uses the right portrait for Adam, keeps Save on screen, and hides two duplicate prototype cards without changing saved outfits. Android touch has not been verified on a physical device.",
-  "versionName": "0.9.64",
-  "sizeBytes": 137521683,
+  "version": "0.9.65",
+  "versionCode": 109,
+  "url": "https://github.com/AbdoAlaa2025/newzy-releases/releases/download/v0.9.65-vc109/newzy-life-0.9.65.apk",
+  "sha256": "e61c3db5e63b176407682104a3f2e29b857cb5bb7fdf65f619c6bd6fe4aca3b0",
+  "size": 138862724,
+  "notes": "Adam is now a free starter. Six hairstyles and iris-only colors are available. A duplicate winter outfit is no longer sold, and existing ownership is kept. Adam’s jeans and shoes were fitted for standing, sitting and jogging. Creator controls now support both languages without changing the player name. Desktop-tested; physical Android touch testing is still pending.",
+  "versionName": "0.9.65",
+  "sizeBytes": 138862724,
   "releasedAt": "2026-12-18",
   "notes_ar": [
-    "فحص التحديثات بقى يقرا رقم نسخة أندرويد من التاج.",
-    "ست كراسي في قهوة النيل بقى ينفع تقعد عليها وتقوم منها.",
-    "اتصلّح كليب الجري والرجوع للوقفة بعد الرقص والقعدة. رجل بنطلون آدم بتبعد عن الجزمة وهو قاعد.",
-    "صورة آدم بقت صح وزر الحفظ ظاهر. شلنا بطاقتين مكررتين من الاختيار من غير ما نمسح الأشكال المحفوظة.",
-    "اللمس لسه ما اتجرّبش على جهاز أندرويد فعلي."
+    "آدم بقى اختيار بداية مجاني، واللوك الشتوي المكرر اتشال من البيع من غير ما يختفي من عند اللي كان اشتراه.",
+    "ست قصات شعر مختلفة وألوان دايرة بتغيّر لون القزحية بس.",
+    "ظبطنا الجينز والجزمة بتوع آدم في الوقفة والقعدة والجري.",
+    "شاشة اختيار الشخصية بقت متاحة بالمصري والإنجليزي، والاسم اللي كتبته بيفضل زي ما هو لما تبدّل اللغة.",
+    "اتختبرت على الكمبيوتر. اللمس لسه محتاج اختبار على موبايل أندرويد فعلي."
   ]
 }
