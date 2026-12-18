@@ -1,19 +1,19 @@
 {
-  "version": "0.9.59",
-  "versionCode": 103,
-  "url": "https://github.com/AbdoAlaa2025/newzy-releases/releases/download/v0.9.59-vc103/newzy-life-0.9.59.apk",
-  "sha256": "a0cee8b6ec277e18f43535394cd49f5edfac647bbcaac29927ca869e43b4fa58",
-  "size": 137455782,
-  "notes": "Avatar fixes. The character now stands correctly instead of lying down while standing: the pose routine was calling a Mixamo bone naming that the MH rigs do not have, so it now returns the model's own idle. The male avatar no longer falls back to a female catalogue entry (the look index was clamped to 0..5 while the male is 6). Faces use the model's own skin texture per surface instead of one flat colour forced across all of them, so no orange or white face. The generated helmet-like hair cap is gone; both avatars show their own modelled hair. Neutral studio lighting on the avatar screen. NOT TESTED ON AN ANDROID DEVICE - touch, the system keyboard and the OS back button still need a real phone.",
-  "versionName": "0.9.59",
-  "sizeBytes": 137455782,
+  "version": "0.9.60",
+  "versionCode": 104,
+  "url": "https://github.com/AbdoAlaa2025/newzy-releases/releases/download/v0.9.60-vc104/newzy-life-0.9.60.apk",
+  "sha256": "ba0646234c63dbbb21abd62bbf4e02d979198217a739a07967ddf5f6d995849b",
+  "size": 137460043,
+  "notes": "Movement update. The idle stance is fixed: a small post-animation correction brings the legs closer, relaxes the arms and lifts the head, so avatars no longer stand with a wide ready-stance. New: double-tap the joystick to jog (faster run with its own clip). New: a Dance button on the HUD - your avatar dances for eight seconds and stops when you move. NPCs keep a two-metre clear ring around where you spawn, so nobody stands inside you. 32-bit builds are gone: arm64 only, smaller download. NOT TESTED ON AN ANDROID DEVICE - touch gestures still need a real phone.",
+  "versionName": "0.9.60",
+  "sizeBytes": 137460043,
   "releasedAt": "2026-12-18",
   "notes_ar": [
-    "الأفاتار بقى واقف صح بدل ما كان نايم وهو واقف: دالة الوقوف كانت بتنادي أسماء عظام Mixamo مش موجودة في موديلات MH، فبقت ترجع idle الموديل نفسه.",
-    "الأفاتار الرجالي مابقاش بيرجع لستايل أنثوي (الفهرس كان مقفول من ٠ لـ٥ والرجالي رقم ٦).",
-    "الوش بياخد تكستشر بشرة الموديل نفسه لكل سطح بدل لون واحد مسطح كان بيتفرض على كل الأسطح — فمفيش وش برتقالي ولا أبيض.",
-    "شال كاب الشعر المولّد اللي كان عامل زي الخوذة؛ الأفاتارين بقى ليهم شعرهم الموديل الحقيقي.",
-    "نور استوديو محايد في شاشة الأفاتار.",
-    "لسه ما اتعملهاش تجربة على جهاز أندرويد — اللمس وكيبورد النظام وزرار الرجوع محتاجين موبايل حقيقي."
+    "تحديث الحركة. الوقفة الافتراضية اتصلحت: تصحيح صغير بعد الأنيميشن بيقرّب الرجلين ويرخي الإيدين ويرفع الراس، فالأفاتار مابقاش واقف وقفة استعداد.",
+    "جديد: دبل-تاتش على الجويستيك = جري (سرعة أعلى وكليب جري لوحده).",
+    "جديد: زرار «ارقص» في الشاشة — الأفاتار بيرقص ٨ ثواني وبيقف أول ما تتحرك.",
+    "الـNPCs بيسيبوا دايرة ٢ متر حوالين مكان ظهورك، فمفيش حد بيقف جوّهك.",
+    "نسخة ٦٤-بت بس (arm64) — التحميل أصغر.",
+    "لسه ما اتعملهاش تجربة على جهاز أندرويد — اللمس محتاج موبايل حقيقي."
   ]
 }
