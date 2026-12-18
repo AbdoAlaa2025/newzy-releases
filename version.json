@@ -1,19 +1,17 @@
 {
-  "version": "0.9.70",
-  "versionCode": 114,
-  "url": "https://github.com/AbdoAlaa2025/newzy-releases/releases/download/v0.9.70-vc114/newzy-life-0.9.70.apk",
-  "sha256": "2fc94e2b931fa15ed17997388da1184c1e1f54b8412167b131fdf4d5b5630841",
+  "version": "0.9.71",
+  "versionCode": 115,
+  "url": "https://github.com/AbdoAlaa2025/newzy-releases/releases/download/v0.9.71-vc115/newzy-life-0.9.71.apk",
+  "sha256": "607dabda496d5366df74ee3e615a35fbf161b25a2d8a2b702fc112120933bb07",
   "size": 138862724,
-  "notes": "The skin colour picker now works: the six tones in the character editor actually change your avatar (before, they only moved the selection). The start screen no longer prints the brand twice. The plaza light poles cast a ground shadow, and the starter home no longer shifts the first time it opens. The VIP, craft and mail screens now describe exactly what they give: no coupon, badge or store discount that does not exist. All numbers stay in Latin digits. Android touch has not been verified on a physical device.",
-  "versionName": "0.9.70",
+  "notes": "The game no longer opens any network connection when you enter the plaza. The chat and presence layer that used to connect to a public server in the background is fully off in this offline build, and a new test fails if it ever comes back. The account screen now says in Arabic that cloud accounts are off in this offline build, instead of showing an English error code. Also included: Egyptian Arabic wording in the update prompt and the look screen, and a corrected internal test. Android touch has not been verified on a physical device.",
+  "versionName": "0.9.71",
   "sizeBytes": 138862724,
   "releasedAt": "2026-12-18",
   "notes_ar": [
-    "لون البشرة بقى شغال: الست درجات بقت تغيّر بشرة الأفاتار فعلًا.",
-    "شاشة البداية مبقى فيها الاسم مكتوب مرتين.",
-    "أعمدة النور في الساحة بقى ليها ظل على الأرض، وفرش البيت مبقى بيتحرك أول مرة يتفتح.",
-    "شاشات VIP والتصنيع والبريد بقت بتقول اللي بتديه بالظبط: مفيش كوبون ولا شارة ولا خصم مش موجودين.",
-    "الأرقام لاتينية في كل الشاشات.",
+    "اللعبة مبقى بتفتح أي اتصال شبكي عند الدخول للساحة — طبقة الشات والحضور مقفولة خالص في النسخة الأوفلاين.",
+    "شاشة الحساب بقت تقول بالعربي إن الحساب السحابي مقفول في النسخة دي، بدل ما تطلع كود إنجليزي.",
+    "صياغة مصرية في شاشة التحديث وشاشة «اختار شكلك».",
     "اللمس لسه ما اتجرّبش على جهاز أندرويد فعلي."
   ]
 }
