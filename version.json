@@ -1,16 +1,17 @@
 {
-  "version": "0.9.71",
-  "versionCode": 115,
-  "url": "https://github.com/AbdoAlaa2025/newzy-releases/releases/download/v0.9.71-vc115/newzy-life-0.9.71.apk",
-  "sha256": "607dabda496d5366df74ee3e615a35fbf161b25a2d8a2b702fc112120933bb07",
-  "size": 138862724,
-  "notes": "The game no longer opens any network connection when you enter the plaza. The chat and presence layer that used to connect to a public server in the background is fully off in this offline build, and a new test fails if it ever comes back. The account screen now says in Arabic that cloud accounts are off in this offline build, instead of showing an English error code. Also included: Egyptian Arabic wording in the update prompt and the look screen, and a corrected internal test. Android touch has not been verified on a physical device.",
-  "versionName": "0.9.71",
-  "sizeBytes": 138862724,
-  "releasedAt": "2026-12-18",
+  "version": "0.9.72",
+  "versionCode": 116,
+  "url": "https://github.com/AbdoAlaa2025/newzy-releases/releases/download/v0.9.72-vc116/newzy-life-0.9.72.apk",
+  "sha256": "c7a8e861559cc18fbc0f0166bc5fc72265a5eb4139afa5a8467d2950c81aebbd",
+  "size": 134802843,
+  "notes": "The update now installs from inside the game. Before, the update button only opened a browser link: the app had no permission to install anything and no installer code, so nothing ever installed. Now the game downloads the new version itself and opens the Android install screen; if the phone has not allowed this app to install, the game opens that permission screen first. Android still shows its own install confirmation once per update; no app can skip that. Also: Egyptian Arabic wording in the update prompt and the look screen, and a corrected internal test. Android touch has not been verified on a physical device.",
+  "versionName": "0.9.72",
+  "sizeBytes": 134802843,
+  "releasedAt": "2026-12-19",
   "notes_ar": [
-    "اللعبة مبقى بتفتح أي اتصال شبكي عند الدخول للساحة — طبقة الشات والحضور مقفولة خالص في النسخة الأوفلاين.",
-    "شاشة الحساب بقت تقول بالعربي إن الحساب السحابي مقفول في النسخة دي، بدل ما تطلع كود إنجليزي.",
+    "التحديث بقى يتثبت من جوه اللعبة: قبل كده الزرار كان بيفتح لينك في المتصفح بس، والتطبيق مكانش قادر يثبّت أي حاجة أصلًا.",
+    "دلوقتي اللعبة بتنزّل النسخة الجديدة بنفسها وتفتح شاشة التثبيت؛ ولو الموبايل مش سامح للتطبيق، بتفتح شاشة السماح الأول.",
+    "أندرويد لسه بيعرض شاشة تأكيد التثبيت مرة واحدة لكل تحديث — مفيش تطبيق يقدر يعديها.",
     "صياغة مصرية في شاشة التحديث وشاشة «اختار شكلك».",
     "اللمس لسه ما اتجرّبش على جهاز أندرويد فعلي."
   ]
