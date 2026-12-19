@@ -1,19 +1,19 @@
 {
-  "version": "0.9.93",
-  "versionCode": 137,
-  "url": "https://github.com/AbdoAlaa2025/newzy-releases/releases/download/v0.9.93-vc137/newzy-life-0.9.93.apk",
-  "sha256": "d80d300f3077879075c946707de530a1fed4d872e6963e87f9a019357a443a1e",
+  "version": "0.9.94",
+  "versionCode": 138,
+  "url": "https://github.com/AbdoAlaa2025/newzy-releases/releases/download/v0.9.94-vc138/newzy-life-0.9.94.apk",
+  "sha256": "8f88f951b7c7fd303016e515a98b26e78bbe05a083b16157009cc103fc7d1706",
   "size": 203160216,
-  "notes": "Furniture store expanded: 41 new items (kitchen appliances and cabinets, bathroom fixtures, bedroom pieces, living-room seats and tables, decor and lighting), all on the same Kenney low-poly models with code tinting so the whole store looks like one set. Store now has 91 items across five categories, every card with photo, name, price, owned count and buy button. The white wardrobe now renders as a proper tall cabinet, same model as the brown one. Local render on a GPU-less box, not a phone.",
-  "versionName": "0.9.93",
+  "notes": "Store naming fix: the double bed is now labelled \"Double bed\" (سرير مزدوج) so it is not confused with the single bed. The bottom spacer that used to sit inside the furniture grid was moved out of it, so the grid no longer carries one extra empty cell. Nothing else changed. Local render on a GPU-less box, not a phone.",
+  "versionName": "0.9.94",
   "sizeBytes": 203160216,
   "releasedAt": "2026-12-19",
   "notes_ar": [
-    "المتجر: ٤١ قطعة أثاث جديدة (مطبخ كامل بأجهزته، حمام بأطقمه، أوضة نوم، صالة، وديكور وإضاءة)، كلها على نفس موديلات كينيث بنفس التلوين فالمتجر بقى شكله طقم واحد.",
-    "المتجر بقى ٩١ قطعة على ٥ أقسام، وكل كارت فيه صورة واسم وسعر وعدد اللي عندك وزرار الشرا.",
-    "«دولاب أبيض» بقى دولاب قايم حقيقي بنفس شكل البني، الفرق لون بس.",
+    "«سرير» بقى «سرير مزدوج» عشان مايتلخبطش مع «سرير فردي».",
+    "الفراغ اللي تحت آخر صف كان جوه الشبكة كعنصر زيادة — طلع بره الشبكة، فمفيش خانة فاضية في آخر صف.",
+    "مفيش أي تغيير تاني في المتجر.",
     "أرقام الأداء من رندر محلي على جهاز من غير كارت شاشة، مش من موبايل."
   ],
-  "apkUrl": "https://github.com/AbdoAlaa2025/newzy-releases/releases/download/v0.9.93-vc137/newzy-life-0.9.93.apk",
-  "publishedAt": "2026-12-19T22:41:29.838683+00:00"
+  "apkUrl": "https://github.com/AbdoAlaa2025/newzy-releases/releases/download/v0.9.94-vc138/newzy-life-0.9.94.apk",
+  "publishedAt": "2026-12-19T22:49:00.424246+00:00"
 }
