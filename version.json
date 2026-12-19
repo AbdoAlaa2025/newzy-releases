@@ -1,19 +1,19 @@
 {
-  "version": "0.9.82",
-  "versionCode": 126,
-  "url": "https://github.com/AbdoAlaa2025/newzy-releases/releases/download/v0.9.82-vc126/newzy-life-0.9.82.apk",
-  "sha256": "cbbf27c738e6d67907a6a02048f8c0ecd89130ee80c62fca68e0201ace3412fe",
+  "version": "0.9.83",
+  "versionCode": 127,
+  "url": "https://github.com/AbdoAlaa2025/newzy-releases/releases/download/v0.9.83-vc127/newzy-life-0.9.83.apk",
+  "sha256": "91e51dbf15223ff8be4eeb5b717fe3b6d70273cb06ba8f6353b564bd4ca318bd",
   "size": 125132107,
-  "notes": "Claim all header text is bigger so the letter qaf reads correctly. The Free gift panel now uses the same styled panel as Mail: rounded card, same header, and its height fits its rows instead of stretching. Settings no longer says the last session closed abruptly after a clean close. Android touch has not been verified on a physical device.",
-  "versionName": "0.9.82",
+  "notes": "Small panels now size themselves to their rows: the Free gift panel has no empty space under its single row, the Friends panel shows no scrollbar when one row fits, and the panel header puts the coin count next to the title like Mail does. Mail row buttons are bigger so the letter qaf reads correctly there too. Android touch has not been verified on a physical device.",
+  "versionName": "0.9.83",
   "sizeBytes": 125132107,
   "releasedAt": "2026-12-19",
   "notes_ar": [
-    "عنوان زرار «اقبض الكل» بقى أكبر عشان حرف القاف يبان بنقطتين مش نقطة.",
-    "بانل «مجاني» بقى بنفس ستايل بانل البريد بالظبط: كارت مدوّر، نفس الهيدر، وطوله على قد الصفوف اللي جواه.",
-    "بعد ما تقفل اللعبة بشكل طبيعي، الإعدادات مش هتقول إن آخر جلسة انقطعت فجأة.",
+    "البانلات الصغيرة بقت على قد صفوفها: بانل «مجاني» مفيش تحته فراغ، وبانل «أصدقاء» مفيش فيه بار سكرول وهو صف واحد.",
+    "هيدر البانل بقى يحط عدد العملات جنب العنوان زي البريد بالظبط.",
+    "أزرار «اقبض» جوه صفوف البريد بقت أكبر شوية عشان حرف القاف يبان.",
     "اللمس لسه ما اتجرّبش على جهاز أندرويد فعلي."
   ],
-  "apkUrl": "https://github.com/AbdoAlaa2025/newzy-releases/releases/download/v0.9.82-vc126/newzy-life-0.9.82.apk",
-  "publishedAt": "2026-12-19T14:39:11.069411+00:00"
+  "apkUrl": "https://github.com/AbdoAlaa2025/newzy-releases/releases/download/v0.9.83-vc127/newzy-life-0.9.83.apk",
+  "publishedAt": "2026-12-19T14:43:26.274584+00:00"
 }
