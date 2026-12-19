@@ -1,22 +1,20 @@
 {
-  "version": "0.9.88",
-  "versionCode": 132,
-  "url": "https://github.com/AbdoAlaa2025/newzy-releases/releases/download/v0.9.88-vc132/newzy-life-0.9.88.apk",
-  "sha256": "4d4413b9c18ab7fe526b8a7a349632a8928998748ca95a9b561c6fbc12dddbcc",
+  "version": "0.9.89",
+  "versionCode": 133,
+  "url": "https://github.com/AbdoAlaa2025/newzy-releases/releases/download/v0.9.89-vc133/newzy-life-0.9.89.apk",
+  "sha256": "9f43f65bbf58423fab2e61cc30ad00789f1a8904022b17419386954e4cd42f8a",
   "size": 202162089,
-  "notes": "Store: price line is now the coin icon plus the number only (no word to reorder), every card shows the same lines in the same order (level requirement, then owned), the empty search result is centered with a «ارجع لكل الأثاث» button under it, the system scrollbar is hidden, there is a gap under the last row, disabled buy buttons are readable, the search box has a magnifier icon, and the store panel fills the screen.",
-  "versionName": "0.9.88",
+  "notes": "Store cards rebuilt: the furniture photo is now the top of the card with the name, price (number then coin icon), owned count and buy button under it; text hugs the right in Arabic; the season line and the page title are aligned; the grid fills the panel and drops to two columns on narrow screens. 720x1600 portrait render checked: every card complete, nothing clipped. Local render on a GPU-less box, not a phone.",
+  "versionName": "0.9.89",
   "sizeBytes": 202162089,
   "releasedAt": "2026-12-19",
   "notes_ar": [
-    "المتجر: السعر بقى أيقونة العملة + الرقم بس، من غير كلمة تتقلب.",
-    "كل كارت بيقول نفس المعلومات بنفس الترتيب: شرط المستوى، وبعده «عندك».",
-    "«مفيش نتائج» في نص الشاشة وتحتها زرار «ارجع لكل الأثاث».",
-    "شريط تمرير النظام اتشال، وفي مساحة تحت آخر صف.",
-    "زرار «اشتري» المعطّل بقى يتقري، وخانة البحث ليها أيقونة.",
-    "لوحة المتجر بقت بارتفاع الشاشة كلها.",
+    "المتجر: «مستوى 10» بقت منفصلة عن «عندك 1»، والسعر بقى «640 عملة» بالأرقام الأول.",
+    "البحث: «مفيش نتائج» في النص وتحتها زرار «ارجع لكل الأثاث».",
+    "الرئيسية: شريط التنقل مبقاش مزدحم، «إعدادات» اتشالت منه.",
+    "الإعدادات و«حول التطبيق»: اللوحة بارتفاع محتواها وخلفية معتمة كاملة.",
     "أرقام الأداء من رندر محلي على جهاز من غير كارت شاشة، مش من موبايل."
   ],
-  "apkUrl": "https://github.com/AbdoAlaa2025/newzy-releases/releases/download/v0.9.88-vc132/newzy-life-0.9.88.apk",
-  "publishedAt": "2026-12-19T21:56:28.901221+00:00"
+  "apkUrl": "https://github.com/AbdoAlaa2025/newzy-releases/releases/download/v0.9.89-vc133/newzy-life-0.9.89.apk",
+  "publishedAt": "2026-12-19T22:04:28.575433+00:00"
 }
