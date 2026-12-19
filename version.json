@@ -1,20 +1,19 @@
 {
-  "version": "0.9.92",
-  "versionCode": 136,
-  "url": "https://github.com/AbdoAlaa2025/newzy-releases/releases/download/v0.9.92-vc136/newzy-life-0.9.92.apk",
-  "sha256": "b9041e74225da936e69140ab3f93f1f8fde37ca99ca5892bde264a41cfbb2264",
-  "size": 202166185,
-  "notes": "0.9.92 fixes the Android package name back to com.abdoalaa.newzylife so this installs as an update, not as a second app. Store: \"All\" tab with every piece, big furniture photo on each card, thin centred buy button, slimmer header, rugs with border/pattern/fringes. Local render on a GPU-less box, not a phone.",
-  "versionName": "0.9.92",
-  "sizeBytes": 202166185,
+  "version": "0.9.93",
+  "versionCode": 137,
+  "url": "https://github.com/AbdoAlaa2025/newzy-releases/releases/download/v0.9.93-vc137/newzy-life-0.9.93.apk",
+  "sha256": "d80d300f3077879075c946707de530a1fed4d872e6963e87f9a019357a443a1e",
+  "size": 203160216,
+  "notes": "Furniture store expanded: 41 new items (kitchen appliances and cabinets, bathroom fixtures, bedroom pieces, living-room seats and tables, decor and lighting), all on the same Kenney low-poly models with code tinting so the whole store looks like one set. Store now has 91 items across five categories, every card with photo, name, price, owned count and buy button. The white wardrobe now renders as a proper tall cabinet, same model as the brown one. Local render on a GPU-less box, not a phone.",
+  "versionName": "0.9.93",
+  "sizeBytes": 203160216,
   "releasedAt": "2026-12-19",
   "notes_ar": [
-    "اسم الحزمة رجع صح: com.abdoalaa.newzylife — التحديث بيتثبت فوق القديم مش جنبه.",
-    "تاب «الكل» بيعرض كل القطع، والكارت بقى بصورة كبيرة وزرار «اشتري» رفيع في النص.",
-    "الهيدر بقى أقصر (سطر العروض جوّه صف العنوان).",
-    "السجاد بقى له إطار ونقشة وشرابة.",
-    "الرندر محلي على جهاز من غير كارت شاشة، مش من موبايل."
+    "المتجر: ٤١ قطعة أثاث جديدة (مطبخ كامل بأجهزته، حمام بأطقمه، أوضة نوم، صالة، وديكور وإضاءة)، كلها على نفس موديلات كينيث بنفس التلوين فالمتجر بقى شكله طقم واحد.",
+    "المتجر بقى ٩١ قطعة على ٥ أقسام، وكل كارت فيه صورة واسم وسعر وعدد اللي عندك وزرار الشرا.",
+    "«دولاب أبيض» بقى دولاب قايم حقيقي بنفس شكل البني، الفرق لون بس.",
+    "أرقام الأداء من رندر محلي على جهاز من غير كارت شاشة، مش من موبايل."
   ],
-  "apkUrl": "https://github.com/AbdoAlaa2025/newzy-releases/releases/download/v0.9.92-vc136/newzy-life-0.9.92.apk",
-  "publishedAt": "2026-12-19T22:27:11.264478+00:00"
+  "apkUrl": "https://github.com/AbdoAlaa2025/newzy-releases/releases/download/v0.9.93-vc137/newzy-life-0.9.93.apk",
+  "publishedAt": "2026-12-19T22:41:29.838683+00:00"
 }
