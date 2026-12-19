@@ -4,16 +4,15 @@
   "url": "https://github.com/AbdoAlaa2025/newzy-releases/releases/download/v0.9.90-vc134/newzy-life-0.9.90.apk",
   "sha256": "75a35c2bab659c9efebde21241024b4655a49305021a89aba5bfc8154d10e031",
   "size": 202166185,
-  "notes": "Store cards rebuilt: the furniture photo is now the top of the card with the name, price (number then coin icon), owned count and buy button under it; text hugs the right in Arabic; the season line and the page title are aligned; the grid fills the panel and drops to two columns on narrow screens. 720x1600 portrait render checked: every card complete, nothing clipped. Local render on a GPU-less box, not a phone.",
+  "notes": "Store 0.9.90: rugs are now real rugs (dark border, coloured field, inner pattern, fringes at both ends) instead of flat ovals; every card line is on its own row (level requirement, then owned count); the card adapts - wide screens put the big furniture photo beside the text, narrow screens put it on top. Local render on a GPU-less box, not a phone.",
   "versionName": "0.9.90",
   "sizeBytes": 202166185,
   "releasedAt": "2026-12-19",
   "notes_ar": [
-    "المتجر: «مستوى 10» بقت منفصلة عن «عندك 1»، والسعر بقى «640 عملة» بالأرقام الأول.",
-    "البحث: «مفيش نتائج» في النص وتحتها زرار «ارجع لكل الأثاث».",
-    "الرئيسية: شريط التنقل مبقاش مزدحم، «إعدادات» اتشالت منه.",
-    "الإعدادات و«حول التطبيق»: اللوحة بارتفاع محتواها وخلفية معتمة كاملة.",
-    "أرقام الأداء من رندر محلي على جهاز من غير كارت شاشة، مش من موبايل."
+    "السجاد بقى سجاد حقيقي: إطار غامق، ميدان ملوّن، نقشة داخلية، وشرابة على الطرفين — مش شكل بيضاوي فاضي.",
+    "كل معلومة في الكارت على سطرها: «يفتح على مستوى N» لوحده، و«عندك N» لوحده.",
+    "الكارت بيتأقلم: على الشاشة العريضة الصورة الكبيرة جنب الكلام، وعلى الضيقة الصورة فوق والكلام تحتها.",
+    "الرندر محلي على جهاز من غير كارت شاشة، مش من موبايل."
   ],
   "apkUrl": "https://github.com/AbdoAlaa2025/newzy-releases/releases/download/v0.9.90-vc134/newzy-life-0.9.90.apk",
   "publishedAt": "2026-12-19T22:09:51.635953+00:00"
