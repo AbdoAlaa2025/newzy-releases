@@ -1,21 +1,20 @@
 {
-  "version": "0.9.86",
-  "versionCode": 130,
-  "url": "https://github.com/AbdoAlaa2025/newzy-releases/releases/download/v0.9.86-vc130/newzy-life-0.9.86.apk",
-  "sha256": "1b1194386a21c20fe5f593cc2893cfddbe754e3e087a861ecf6a378242b0c30a",
-  "size": 125152742,
-  "notes": "Settings reworked: rows wrap instead of clipping, panel 72% wide, thin scrollbar, «المساحة» with megabytes, clearer Export/Restore buttons, and About moved to its own sheet with an opaque background. Wardrobe tabs now use the display font so «أطقمي» reads clearly. Search shows a clear message when nothing matches. Streak strip no longer overlaps the mail card. Local render on a GPU-less box: low 2.6 fps, normal 0.5, high 0.4 - not phone numbers.",
-  "versionName": "0.9.86",
-  "sizeBytes": 125152742,
+  "version": "0.9.87",
+  "versionCode": 131,
+  "url": "https://github.com/AbdoAlaa2025/newzy-releases/releases/download/v0.9.87-vc131/newzy-life-0.9.87.apk",
+  "sha256": "cc2472afd7c2ec0137b5d8999ed8d978e1ac4c0c62fc6169850105427b5cd484",
+  "size": 202162089,
+  "notes": "Store wording and price order fixed: level requirement now reads separately from owned count, prices read «640 عملة» with the number first, the empty search result is centered with a «ارجع لكل الأثاث» button, the home top bar no longer crowds, and settings/About layout fixes. Local render numbers come from a GPU-less box, not a phone.",
+  "versionName": "0.9.87",
+  "sizeBytes": 202162089,
   "releasedAt": "2026-12-19",
   "notes_ar": [
-    "الإعدادات: الصفوف بتلف بدل ما تتقص، البانل ٧٢٪ من العرض، شريط تمرير رفيع، «المساحة» بالميجابايت، وأزرار النسخة الاحتياطية أوضح.",
-    "«حول التطبيق» بقت لوحة لوحدها بخلفية معتمة كاملة.",
-    "تابات الدولاب بخط أوضح: «أطقمي» و«جاهز» بقوا مقروئين.",
-    "البحث بيقول «مفيش نتائج» بدل شاشة فاضية.",
-    "شريط الدخول المتتالي مبقاش يركب فوق كارت البريد.",
+    "المتجر: «مستوى 10» بقت منفصلة عن «عندك 1»، والسعر بقى «640 عملة» بالأرقام الأول.",
+    "البحث: «مفيش نتائج» في النص وتحتها زرار «ارجع لكل الأثاث».",
+    "الرئيسية: شريط التنقل مبقاش مزدحم، «إعدادات» اتشالت منه.",
+    "الإعدادات و«حول التطبيق»: اللوحة بارتفاع محتواها وخلفية معتمة كاملة.",
     "أرقام الأداء من رندر محلي على جهاز من غير كارت شاشة، مش من موبايل."
   ],
-  "apkUrl": "https://github.com/AbdoAlaa2025/newzy-releases/releases/download/v0.9.86-vc130/newzy-life-0.9.86.apk",
-  "publishedAt": "2026-12-19T21:36:01.682056+00:00"
+  "apkUrl": "https://github.com/AbdoAlaa2025/newzy-releases/releases/download/v0.9.87-vc131/newzy-life-0.9.87.apk",
+  "publishedAt": "2026-12-19T21:48:50.497190+00:00"
 }
