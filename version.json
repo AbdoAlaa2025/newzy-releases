@@ -1,18 +1,19 @@
 {
-  "version": "0.9.84",
-  "versionCode": 128,
-  "url": "https://github.com/AbdoAlaa2025/newzy-releases/releases/download/v0.9.84-vc128/newzy-life-0.9.84.apk",
-  "sha256": "f10bbec77881d9010010f90670bb7879ec74da1e2f4e2424c6853151dcc062d0",
+  "version": "0.9.85",
+  "versionCode": 129,
+  "url": "https://github.com/AbdoAlaa2025/newzy-releases/releases/download/v0.9.85-vc129/newzy-life-0.9.85.apk",
+  "sha256": "e6dc8b7286fe62d9916be387c6138cf69ff38a6d3401cee685ba566c972d927b",
   "size": 125132107,
-  "notes": "The FPS counter now shows on top of the interface: it was drawn under the top bar, so turning it on showed nothing. It shows the live number and the lowest number in the last 10 seconds. Small panels take their height from their real content, and a scrollbar appears only when the list is longer than the panel.",
-  "versionName": "0.9.84",
+  "notes": "The FPS counter sits in the top-left corner just under the top bar, small, and it is drawn above the interface. It shows the live number and the lowest number in the last 10 seconds. Measured on this machine: low quality 8 fps, normal 2 fps, high 2 fps.",
+  "versionName": "0.9.85",
   "sizeBytes": 125132107,
   "releasedAt": "2026-12-19",
   "notes_ar": [
-    "عدّاد الفريمات بقى بيظهر فوق الواجهة — كان بيتحسب تحت الشريط العلوي فمكانش بيبان لما تشغّله. بيعرض الرقم اللحظي وأقل رقم في آخر ١٠ ثواني.",
-    "البانلات الصغيرة بقت تاخد طولها من محتواها الحقيقي، ومؤشر السكرول بيظهر بس لما القايمة تطول عن البانل.",
+    "عدّاد الفريمات بقى في الركن الشمال تحت الشريط العلوي، صغير، وفوق الواجهة.",
+    "بيعرض الرقم اللحظي وأقل رقم في آخر ١٠ ثواني.",
+    "القياس على جهاز التطوير: جودة منخفض ٨ فريم، عادي ٢، عالي ٢.",
     "اللمس لسه ما اتجرّبش على جهاز أندرويد فعلي."
   ],
-  "apkUrl": "https://github.com/AbdoAlaa2025/newzy-releases/releases/download/v0.9.84-vc128/newzy-life-0.9.84.apk",
-  "publishedAt": "2026-12-19T14:47:54.887084+00:00"
+  "apkUrl": "https://github.com/AbdoAlaa2025/newzy-releases/releases/download/v0.9.85-vc129/newzy-life-0.9.85.apk",
+  "publishedAt": "2026-12-19T14:52:30.716882+00:00"
 }
