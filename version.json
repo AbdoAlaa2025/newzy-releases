@@ -1,19 +1,20 @@
 {
-  "version": "0.9.78",
-  "versionCode": 122,
-  "url": "https://github.com/AbdoAlaa2025/newzy-releases/releases/download/v0.9.78-vc122/newzy-life-0.9.78.apk",
-  "sha256": "e02b392551fb6a43f2b2f64ccc8e5f7ede2426d5e0c0d59504d78a7d16ab0c61",
-  "size": 125123915,
-  "notes": "Hands for every character: full palm, four separate fingers and a thumb, with the same skin material as the body so the hand colour matches the arm on every look. The start screen now shows each character head to feet above the name row, with the two big buttons in one row underneath. Catalog thumbnails re-rendered. Android touch has not been verified on a physical device.",
-  "versionName": "0.9.78",
-  "sizeBytes": 125123915,
+  "version": "0.9.79",
+  "versionCode": 123,
+  "url": "https://github.com/AbdoAlaa2025/newzy-releases/releases/download/v0.9.79-vc123/newzy-life-0.9.79.apk",
+  "sha256": "d5683a59767651dbc7b284a3978d9607143b783d759cf8566fee0cab669027c9",
+  "size": 125128011,
+  "notes": "Home screen: a labelled Leave home button in the bottom bar, a first-run card that points to your mail, a gold dot on Mail while a letter is unclaimed, and the Friends and Free panels no longer end in dead buttons (Friends can take you to the world, Invite copies your code). Android touch has not been verified on a physical device.",
+  "versionName": "0.9.79",
+  "sizeBytes": 125128011,
   "releasedAt": "2026-12-19",
   "notes_ar": [
-    "الكف والصوابع لكل الشخصيات: راحة كاملة وأربع صوابع منفصلة وإبهام، وبنفس مادة جلد الجسم فدرجة الإيد بقت زي الدراع في كل لوك.",
-    "شاشة البداية: الشخصية كاملة من الراس للرجل فوق شرايط الأسماء، والزرارين الكبار في صف واحد تحتها.",
-    "صور الأطقم في الكتالوج اتعملت من جديد.",
+    "زرار «اخرج من البيت» واضح في الشريط السفلي بدل السهم الصغير.",
+    "كارت أول مرة في البيت بيقول افتح بريدك، ونقطة دهبي على «بريد» طالما فيه خطاب لسه ما اتقبضش.",
+    "«أصدقاء» مبقى فيها كود مش شغال ولا زرار مقفول — لو مفيش حد بتوديك العالم.",
+    "«دعوة صاحب» بقى فيها زرار «انسخ» بينسخ كودك.",
     "اللمس لسه ما اتجرّبش على جهاز أندرويد فعلي."
   ],
-  "apkUrl": "https://github.com/AbdoAlaa2025/newzy-releases/releases/download/v0.9.78-vc122/newzy-life-0.9.78.apk",
-  "publishedAt": "2026-12-19T14:06:41.947287+00:00"
+  "apkUrl": "https://github.com/AbdoAlaa2025/newzy-releases/releases/download/v0.9.79-vc123/newzy-life-0.9.79.apk",
+  "publishedAt": "2026-12-19T14:15:49.260599+00:00"
 }
