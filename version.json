@@ -1,11 +1,11 @@
 {
-  "version": "0.9.87",
-  "versionCode": 131,
-  "url": "https://github.com/AbdoAlaa2025/newzy-releases/releases/download/v0.9.87-vc131/newzy-life-0.9.87.apk",
-  "sha256": "cc2472afd7c2ec0137b5d8999ed8d978e1ac4c0c62fc6169850105427b5cd484",
+  "version": "0.9.88",
+  "versionCode": 132,
+  "url": "https://github.com/AbdoAlaa2025/newzy-releases/releases/download/v0.9.88-vc132/newzy-life-0.9.88.apk",
+  "sha256": "4d4413b9c18ab7fe526b8a7a349632a8928998748ca95a9b561c6fbc12dddbcc",
   "size": 202162089,
   "notes": "Store wording and price order fixed: level requirement now reads separately from owned count, prices read «640 عملة» with the number first, the empty search result is centered with a «ارجع لكل الأثاث» button, the home top bar no longer crowds, and settings/About layout fixes. Local render numbers come from a GPU-less box, not a phone.",
-  "versionName": "0.9.87",
+  "versionName": "0.9.88",
   "sizeBytes": 202162089,
   "releasedAt": "2026-12-19",
   "notes_ar": [
@@ -15,6 +15,6 @@
     "الإعدادات و«حول التطبيق»: اللوحة بارتفاع محتواها وخلفية معتمة كاملة.",
     "أرقام الأداء من رندر محلي على جهاز من غير كارت شاشة، مش من موبايل."
   ],
-  "apkUrl": "https://github.com/AbdoAlaa2025/newzy-releases/releases/download/v0.9.87-vc131/newzy-life-0.9.87.apk",
-  "publishedAt": "2026-12-19T21:48:50.497190+00:00"
+  "apkUrl": "https://github.com/AbdoAlaa2025/newzy-releases/releases/download/v0.9.88-vc132/newzy-life-0.9.88.apk",
+  "publishedAt": "2026-12-19T21:56:28.901221+00:00"
 }
