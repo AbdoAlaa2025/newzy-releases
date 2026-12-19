@@ -1,20 +1,21 @@
 {
-  "version": "0.9.79",
-  "versionCode": 123,
-  "url": "https://github.com/AbdoAlaa2025/newzy-releases/releases/download/v0.9.79-vc123/newzy-life-0.9.79.apk",
-  "sha256": "d5683a59767651dbc7b284a3978d9607143b783d759cf8566fee0cab669027c9",
+  "version": "0.9.80",
+  "versionCode": 124,
+  "url": "https://github.com/AbdoAlaa2025/newzy-releases/releases/download/v0.9.80-vc124/newzy-life-0.9.80.apk",
+  "sha256": "498c5fb5cbe43d54ae8b28c4b9d085476755a79649b95b42d5486c89e28b20f8",
   "size": 125128011,
-  "notes": "Home screen: a labelled Leave home button in the bottom bar, a first-run card that points to your mail, a gold dot on Mail while a letter is unclaimed, and the Friends and Free panels no longer end in dead buttons (Friends can take you to the world, Invite copies your code). Android touch has not been verified on a physical device.",
-  "versionName": "0.9.79",
+  "notes": "Settings are reachable from the home bar (sound, quality, language, update check). Mail shows how many letters are unclaimed in its title, and a mint dot appears on Diary when a quest reward is ready. Friends explains how to meet people, and the Free panel no longer offers a code that cannot be used offline. Android touch has not been verified on a physical device.",
+  "versionName": "0.9.80",
   "sizeBytes": 125128011,
   "releasedAt": "2026-12-19",
   "notes_ar": [
-    "زرار «اخرج من البيت» واضح في الشريط السفلي بدل السهم الصغير.",
-    "كارت أول مرة في البيت بيقول افتح بريدك، ونقطة دهبي على «بريد» طالما فيه خطاب لسه ما اتقبضش.",
-    "«أصدقاء» مبقى فيها كود مش شغال ولا زرار مقفول — لو مفيش حد بتوديك العالم.",
-    "«دعوة صاحب» بقى فيها زرار «انسخ» بينسخ كودك.",
+    "الإعدادات بقت متاحة من شريط البيت: الصوت والجودة واللغة وفحص التحديث.",
+    "عنوان البريد بيقول كام خطاب لسه ما اتقبضش.",
+    "نقطة خضرا على «المذكرات» لما تكون فيه مكافأة جاهزة للاستلام.",
+    "«أصدقاء» فيها سطر بيشرح إزاي تلاقي ناس.",
+    "شلت صف «دعوة صاحب» — الكود مش بيتفعّل في الوضع الأوفلاين، فمفيش وعد مش موجود.",
     "اللمس لسه ما اتجرّبش على جهاز أندرويد فعلي."
   ],
-  "apkUrl": "https://github.com/AbdoAlaa2025/newzy-releases/releases/download/v0.9.79-vc123/newzy-life-0.9.79.apk",
-  "publishedAt": "2026-12-19T14:15:49.260599+00:00"
+  "apkUrl": "https://github.com/AbdoAlaa2025/newzy-releases/releases/download/v0.9.80-vc124/newzy-life-0.9.80.apk",
+  "publishedAt": "2026-12-19T14:20:47.310682+00:00"
 }
