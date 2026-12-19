@@ -1,19 +1,21 @@
 {
-  "version": "0.9.85",
-  "versionCode": 129,
-  "url": "https://github.com/AbdoAlaa2025/newzy-releases/releases/download/v0.9.85-vc129/newzy-life-0.9.85.apk",
-  "sha256": "e6dc8b7286fe62d9916be387c6138cf69ff38a6d3401cee685ba566c972d927b",
-  "size": 125132107,
-  "notes": "The FPS counter sits in the top-left corner just under the top bar, small, and it is drawn above the interface. It shows the live number and the lowest number in the last 10 seconds. Measured on this machine: low quality 8 fps, normal 2 fps, high 2 fps.",
-  "versionName": "0.9.85",
-  "sizeBytes": 125132107,
+  "version": "0.9.86",
+  "versionCode": 130,
+  "url": "https://github.com/AbdoAlaa2025/newzy-releases/releases/download/v0.9.86-vc130/newzy-life-0.9.86.apk",
+  "sha256": "1b1194386a21c20fe5f593cc2893cfddbe754e3e087a861ecf6a378242b0c30a",
+  "size": 125152742,
+  "notes": "Settings reworked: rows wrap instead of clipping, panel 72% wide, thin scrollbar, «المساحة» with megabytes, clearer Export/Restore buttons, and About moved to its own sheet with an opaque background. Wardrobe tabs now use the display font so «أطقمي» reads clearly. Search shows a clear message when nothing matches. Streak strip no longer overlaps the mail card. Local render on a GPU-less box: low 2.6 fps, normal 0.5, high 0.4 - not phone numbers.",
+  "versionName": "0.9.86",
+  "sizeBytes": 125152742,
   "releasedAt": "2026-12-19",
   "notes_ar": [
-    "عدّاد الفريمات بقى في الركن الشمال تحت الشريط العلوي، صغير، وفوق الواجهة.",
-    "بيعرض الرقم اللحظي وأقل رقم في آخر ١٠ ثواني.",
-    "القياس على جهاز التطوير: جودة منخفض ٨ فريم، عادي ٢، عالي ٢.",
-    "اللمس لسه ما اتجرّبش على جهاز أندرويد فعلي."
+    "الإعدادات: الصفوف بتلف بدل ما تتقص، البانل ٧٢٪ من العرض، شريط تمرير رفيع، «المساحة» بالميجابايت، وأزرار النسخة الاحتياطية أوضح.",
+    "«حول التطبيق» بقت لوحة لوحدها بخلفية معتمة كاملة.",
+    "تابات الدولاب بخط أوضح: «أطقمي» و«جاهز» بقوا مقروئين.",
+    "البحث بيقول «مفيش نتائج» بدل شاشة فاضية.",
+    "شريط الدخول المتتالي مبقاش يركب فوق كارت البريد.",
+    "أرقام الأداء من رندر محلي على جهاز من غير كارت شاشة، مش من موبايل."
   ],
-  "apkUrl": "https://github.com/AbdoAlaa2025/newzy-releases/releases/download/v0.9.85-vc129/newzy-life-0.9.85.apk",
-  "publishedAt": "2026-12-19T14:52:30.716882+00:00"
+  "apkUrl": "https://github.com/AbdoAlaa2025/newzy-releases/releases/download/v0.9.86-vc130/newzy-life-0.9.86.apk",
+  "publishedAt": "2026-12-19T21:36:01.682056+00:00"
 }
