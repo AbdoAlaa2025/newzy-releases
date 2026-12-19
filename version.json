@@ -1,19 +1,19 @@
 {
-  "version": "0.9.81",
-  "versionCode": 125,
-  "url": "https://github.com/AbdoAlaa2025/newzy-releases/releases/download/v0.9.81-vc125/newzy-life-0.9.81.apk",
-  "sha256": "8f12bb5c76fc609954c098ba4b83ed37cada91aa8c3eacfc28654a12ca2ab4a1",
+  "version": "0.9.82",
+  "versionCode": 126,
+  "url": "https://github.com/AbdoAlaa2025/newzy-releases/releases/download/v0.9.82-vc126/newzy-life-0.9.82.apk",
+  "sha256": "cbbf27c738e6d67907a6a02048f8c0ecd89130ee80c62fca68e0201ace3412fe",
   "size": 125132107,
-  "notes": "Mail has a Claim all button that takes every unclaimed letter in one tap. After the welcome letter is claimed, a card on the home screen points to the barista shift at Nile Cafe. Settings and the running version number are now on the start screen. Android touch has not been verified on a physical device.",
-  "versionName": "0.9.81",
+  "notes": "Claim all header text is bigger so the letter qaf reads correctly. The Free gift panel now uses the same styled panel as Mail: rounded card, same header, and its height fits its rows instead of stretching. Settings no longer says the last session closed abruptly after a clean close. Android touch has not been verified on a physical device.",
+  "versionName": "0.9.82",
   "sizeBytes": 125132107,
   "releasedAt": "2026-12-19",
   "notes_ar": [
-    "البريد فيه زرار «اقبض الكل» بيقبض كل الخطابات اللي لسه ما اتقبضتش بضغطة.",
-    "بعد خطاب الترحيب، كارت في البيت بيقول فين يجيب فلوس ويوديك على شيفت الكافيه.",
-    "شاشة البداية فيها زرار «إعدادات» ورقم الإصدار اللي شغال.",
+    "عنوان زرار «اقبض الكل» بقى أكبر عشان حرف القاف يبان بنقطتين مش نقطة.",
+    "بانل «مجاني» بقى بنفس ستايل بانل البريد بالظبط: كارت مدوّر، نفس الهيدر، وطوله على قد الصفوف اللي جواه.",
+    "بعد ما تقفل اللعبة بشكل طبيعي، الإعدادات مش هتقول إن آخر جلسة انقطعت فجأة.",
     "اللمس لسه ما اتجرّبش على جهاز أندرويد فعلي."
   ],
-  "apkUrl": "https://github.com/AbdoAlaa2025/newzy-releases/releases/download/v0.9.81-vc125/newzy-life-0.9.81.apk",
-  "publishedAt": "2026-12-19T14:28:23.426540+00:00"
+  "apkUrl": "https://github.com/AbdoAlaa2025/newzy-releases/releases/download/v0.9.82-vc126/newzy-life-0.9.82.apk",
+  "publishedAt": "2026-12-19T14:39:11.069411+00:00"
 }
