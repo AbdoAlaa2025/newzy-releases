@@ -1,20 +1,20 @@
 {
-  "version": "0.9.91",
-  "versionCode": 135,
-  "url": "https://github.com/AbdoAlaa2025/newzy-releases/releases/download/v0.9.91-vc135/newzy-life-0.9.91.apk",
-  "sha256": "b9ca52fc33d43c5e95d2e6e723bd30ce526b7ec0876a9996921aa26f74b40dfc",
+  "version": "0.9.92",
+  "versionCode": 136,
+  "url": "https://github.com/AbdoAlaa2025/newzy-releases/releases/download/v0.9.92-vc136/newzy-life-0.9.92.apk",
+  "sha256": "b9041e74225da936e69140ab3f93f1f8fde37ca99ca5892bde264a41cfbb2264",
   "size": 202166185,
-  "notes": "Store 0.9.91: an \"All\" tab shows every piece at once, cards now lead with a large furniture photo, the buy button is thin and centred instead of spanning the card, and rugs look like rugs. Local render on a GPU-less box, not a phone.",
-  "versionName": "0.9.91",
+  "notes": "Store cards rebuilt: the furniture photo is now the top of the card with the name, price (number then coin icon), owned count and buy button under it; text hugs the right in Arabic; the season line and the page title are aligned; the grid fills the panel and drops to two columns on narrow screens. 720x1600 portrait render checked: every card complete, nothing clipped. Local render on a GPU-less box, not a phone.",
+  "versionName": "0.9.92",
   "sizeBytes": 202166185,
   "releasedAt": "2026-12-19",
   "notes_ar": [
-    "تاب «الكل» بيعرض كل القطع مرة واحدة (٥١ قطعة) بدل تصنيف واحد.",
-    "الكارت بقى بيعرض صورة القطعة كبيرة الأول، وتحتها الاسم والسعر و«عندك».",
-    "زرار «اشتري» بقى رفيع وفي النص، مش بعرض الكارت كله.",
-    "السجاد بقى له إطار ونقشة وشرابة.",
-    "الرندر محلي على جهاز من غير كارت شاشة، مش من موبايل."
+    "المتجر: «مستوى 10» بقت منفصلة عن «عندك 1»، والسعر بقى «640 عملة» بالأرقام الأول.",
+    "البحث: «مفيش نتائج» في النص وتحتها زرار «ارجع لكل الأثاث».",
+    "الرئيسية: شريط التنقل مبقاش مزدحم، «إعدادات» اتشالت منه.",
+    "الإعدادات و«حول التطبيق»: اللوحة بارتفاع محتواها وخلفية معتمة كاملة.",
+    "أرقام الأداء من رندر محلي على جهاز من غير كارت شاشة، مش من موبايل."
   ],
-  "apkUrl": "https://github.com/AbdoAlaa2025/newzy-releases/releases/download/v0.9.91-vc135/newzy-life-0.9.91.apk",
-  "publishedAt": "2026-12-19T22:22:20.142384+00:00"
+  "apkUrl": "https://github.com/AbdoAlaa2025/newzy-releases/releases/download/v0.9.92-vc136/newzy-life-0.9.92.apk",
+  "publishedAt": "2026-12-19T22:27:11.264478+00:00"
 }
