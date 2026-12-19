@@ -4,16 +4,16 @@
   "url": "https://github.com/AbdoAlaa2025/newzy-releases/releases/download/v0.9.89-vc133/newzy-life-0.9.89.apk",
   "sha256": "9f43f65bbf58423fab2e61cc30ad00789f1a8904022b17419386954e4cd42f8a",
   "size": 202162089,
-  "notes": "Store cards rebuilt: the furniture photo is now the top of the card with the name, price (number then coin icon), owned count and buy button under it; text hugs the right in Arabic; the season line and the page title are aligned; the grid fills the panel and drops to two columns on narrow screens. 720x1600 portrait render checked: every card complete, nothing clipped. Local render on a GPU-less box, not a phone.",
+  "notes": "Store cards rebuilt: the furniture photo is the top of the card, with the name, the price (number then coin icon), the owned count and the buy button under it. Text sits on the right in Arabic, the season line and the page title are aligned, and the grid fills the panel (two columns on narrow screens). Checked in a 720x1600 portrait render: every card complete, nothing clipped. Local render on a GPU-less box, not a phone.",
   "versionName": "0.9.89",
   "sizeBytes": 202162089,
   "releasedAt": "2026-12-19",
   "notes_ar": [
-    "المتجر: «مستوى 10» بقت منفصلة عن «عندك 1»، والسعر بقى «640 عملة» بالأرقام الأول.",
-    "البحث: «مفيش نتائج» في النص وتحتها زرار «ارجع لكل الأثاث».",
-    "الرئيسية: شريط التنقل مبقاش مزدحم، «إعدادات» اتشالت منه.",
-    "الإعدادات و«حول التطبيق»: اللوحة بارتفاع محتواها وخلفية معتمة كاملة.",
-    "أرقام الأداء من رندر محلي على جهاز من غير كارت شاشة، مش من موبايل."
+    "كروت المتجر اتبنت من جديد: صورة الأثاث بقت هي البطل فوق، وتحتها الاسم والسعر (الرقم الأول وبعده أيقونة العملة) و«عندك» وزرار «اشتري».",
+    "الكلام بيتلزق على اليمين في الواجهة العربي، وسطر العروض وعنوان الصفحة اتظبطوا.",
+    "الشبكة بتاخد عرض اللوحة، وبتبقى عمودين على الشاشات الضيقة.",
+    "اتفحص برندر ٧٢٠×١٦٠٠ طولي: كل الكروت كاملة ومفيش أي قطع.",
+    "الرندر محلي على جهاز من غير كارت شاشة، مش من موبايل."
   ],
   "apkUrl": "https://github.com/AbdoAlaa2025/newzy-releases/releases/download/v0.9.89-vc133/newzy-life-0.9.89.apk",
   "publishedAt": "2026-12-19T22:04:28.575433+00:00"
