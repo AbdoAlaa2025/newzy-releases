@@ -4,16 +4,16 @@
   "url": "https://github.com/AbdoAlaa2025/newzy-releases/releases/download/v0.9.92-vc136/newzy-life-0.9.92.apk",
   "sha256": "b9041e74225da936e69140ab3f93f1f8fde37ca99ca5892bde264a41cfbb2264",
   "size": 202166185,
-  "notes": "Store cards rebuilt: the furniture photo is now the top of the card with the name, price (number then coin icon), owned count and buy button under it; text hugs the right in Arabic; the season line and the page title are aligned; the grid fills the panel and drops to two columns on narrow screens. 720x1600 portrait render checked: every card complete, nothing clipped. Local render on a GPU-less box, not a phone.",
+  "notes": "0.9.92 fixes the Android package name back to com.abdoalaa.newzylife so this installs as an update, not as a second app. Store: \"All\" tab with every piece, big furniture photo on each card, thin centred buy button, slimmer header, rugs with border/pattern/fringes. Local render on a GPU-less box, not a phone.",
   "versionName": "0.9.92",
   "sizeBytes": 202166185,
   "releasedAt": "2026-12-19",
   "notes_ar": [
-    "المتجر: «مستوى 10» بقت منفصلة عن «عندك 1»، والسعر بقى «640 عملة» بالأرقام الأول.",
-    "البحث: «مفيش نتائج» في النص وتحتها زرار «ارجع لكل الأثاث».",
-    "الرئيسية: شريط التنقل مبقاش مزدحم، «إعدادات» اتشالت منه.",
-    "الإعدادات و«حول التطبيق»: اللوحة بارتفاع محتواها وخلفية معتمة كاملة.",
-    "أرقام الأداء من رندر محلي على جهاز من غير كارت شاشة، مش من موبايل."
+    "اسم الحزمة رجع صح: com.abdoalaa.newzylife — التحديث بيتثبت فوق القديم مش جنبه.",
+    "تاب «الكل» بيعرض كل القطع، والكارت بقى بصورة كبيرة وزرار «اشتري» رفيع في النص.",
+    "الهيدر بقى أقصر (سطر العروض جوّه صف العنوان).",
+    "السجاد بقى له إطار ونقشة وشرابة.",
+    "الرندر محلي على جهاز من غير كارت شاشة، مش من موبايل."
   ],
   "apkUrl": "https://github.com/AbdoAlaa2025/newzy-releases/releases/download/v0.9.92-vc136/newzy-life-0.9.92.apk",
   "publishedAt": "2026-12-19T22:27:11.264478+00:00"
