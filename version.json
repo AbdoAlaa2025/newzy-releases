@@ -1,18 +1,18 @@
 {
-  "version": "0.9.73",
-  "versionCode": 117,
-  "url": "https://github.com/AbdoAlaa2025/newzy-releases/releases/download/v0.9.73-vc117/newzy-life-0.9.73.apk",
-  "sha256": "490ecbbabce269ad08d0121282d38f1bed76262bd8f356446f729bdb2f5734dc",
-  "size": 134802843,
-  "notes": "The update now installs from inside the game: it downloads the new version itself, checks the download is complete and byte-for-byte correct before installing, then opens the Android install screen (and the permission screen first if the phone has not allowed it). A progress percentage shows while it downloads, so a slow connection no longer looks like a dead button. Android still shows its own install confirmation once per update; no app can skip that. Also: Egyptian Arabic wording in the update prompt and the look screen. Android touch has not been verified on a physical device.",
-  "versionName": "0.9.73",
-  "sizeBytes": 134802843,
+  "version": "0.9.74",
+  "versionCode": 118,
+  "url": "https://github.com/AbdoAlaa2025/newzy-releases/releases/download/v0.9.74-vc118/newzy-life-0.9.74.apk",
+  "sha256": "53028c33f8c5fb98c1f94838714390f2bdbc9283db779f37e50e483eac14571a",
+  "size": 134806939,
+  "notes": "The update installs from inside the game: it downloads the new version, checks the download is complete and byte-for-byte correct, then opens the Android install screen (and the permission screen first if needed), with a download percentage while it works. The friends screen no longer shows placeholder names or duplicate people, the player code is now a real one, the settings screen says last saved instead of the ambiguous last updated, its Update button checks instead of opening the browser, and the world is called one name everywhere. Android touch has not been verified on a physical device.",
+  "versionName": "0.9.74",
+  "sizeBytes": 134806939,
   "releasedAt": "2026-12-19",
   "notes_ar": [
-    "التحديث بيتنزّل جوه اللعبة ويتثبت منها: اللعبة بتتأكد إن الملف كامل ومطابق قبل ما تفتح شاشة التثبيت، وبتفتح شاشة السماح الأول لو الموبايل مش سامح.",
-    "فيه نسبة تنزيل بتظهر، فالاتصال البطيء مبقى شكله زرار ميت.",
-    "أندرويد لسه بيعرض شاشة تأكيد التثبيت مرة واحدة لكل تحديث — مفيش تطبيق يقدر يعديها.",
-    "صياغة مصرية في شاشة التحديث وشاشة «اختار شكلك».",
+    "التحديث بيتنزّل ويتثبت من جوه اللعبة، مع فحص إن الملف كامل ومطابق ونسبة تنزيل ظاهرة.",
+    "شاشة الأصدقاء مبقى فيها أسماء وهمية ولا أشخاص مكررين، وكود اللاعب بقى كود حقيقي.",
+    "الإعدادات: «آخر حفظ» بدل «آخر تحديث»، وزرار التحديث بيعمل فحص بدل ما يفتح المتصفح.",
+    "اسم المكان بقى واحد في كل الشاشات: «الساحة».",
     "اللمس لسه ما اتجرّبش على جهاز أندرويد فعلي."
   ]
 }
