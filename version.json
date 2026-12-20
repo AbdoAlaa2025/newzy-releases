@@ -1,19 +1,20 @@
 {
-  "version": "0.9.94",
-  "versionCode": 138,
-  "url": "https://github.com/AbdoAlaa2025/newzy-releases/releases/download/v0.9.94-vc138/newzy-life-0.9.94.apk",
-  "sha256": "8f88f951b7c7fd303016e515a98b26e78bbe05a083b16157009cc103fc7d1706",
+  "version": "0.9.95",
+  "versionCode": 139,
+  "url": "https://github.com/AbdoAlaa2025/newzy-releases/releases/download/v0.9.95-vc139/newzy-life-0.9.95.apk",
+  "sha256": "742bd87dee6adfb98122e2f3bc1158835bfe7deed8aec6ba4512ab60aea2db2e",
   "size": 203160216,
-  "notes": "Store naming fix: the double bed is now labelled \"Double bed\" (سرير مزدوج) so it is not confused with the single bed. The bottom spacer that used to sit inside the furniture grid was moved out of it, so the grid no longer carries one extra empty cell. Nothing else changed. Local render on a GPU-less box, not a phone.",
-  "versionName": "0.9.94",
+  "notes": "Fix: restoring from a backup code could lose your progress. If the saved avatar data was malformed, the restore stopped halfway and brought back nothing else - coins, level, xp, owned furniture, settings and owned outfits stayed empty - while the screen still said it was restored. The restore now skips only the broken part and brings everything else back. If you are on an older build, update: this is the build that protects your progress. Also in this build: the double bed is labelled correctly, and the store grid no longer carries an empty cell at the end. Local render on a GPU-less box, not a phone.",
+  "versionName": "0.9.95",
   "sizeBytes": 203160216,
-  "releasedAt": "2026-12-19",
+  "releasedAt": "2026-12-20",
   "notes_ar": [
-    "«سرير» بقى «سرير مزدوج» عشان مايتلخبطش مع «سرير فردي».",
-    "الفراغ اللي تحت آخر صف كان جوه الشبكة كعنصر زيادة — طلع بره الشبكة، فمفيش خانة فاضية في آخر صف.",
-    "مفيش أي تغيير تاني في المتجر.",
+    "إصلاح مهم: الاستعادة من كود النسخة الاحتياطية كانت ممكن تضيّع تقدّمك. لو بيانات الأفاتار في الكود كانت تالفة، الاستعادة كانت بتقف في نصها ومترجّعش حاجة تانية — العملات والمستوى والخبرة والأثاث والإعدادات والأطقم كانت تفضل فاضية — والشاشة تقول «تم الاسترجاع».",
+    "دلوقتي الاستعادة بتتخطى الجزء التالف بس وبترجّع كل الباقي.",
+    "لو على نسخة قديمة، حدّث: النسخة دي هي اللي بتحمي تقدّمك.",
+    "كمان: «سرير مزدوج» بقى باسمه الصح، والشبكة مابقاش فيها خانة فاضية في آخر صف.",
     "أرقام الأداء من رندر محلي على جهاز من غير كارت شاشة، مش من موبايل."
   ],
-  "apkUrl": "https://github.com/AbdoAlaa2025/newzy-releases/releases/download/v0.9.94-vc138/newzy-life-0.9.94.apk",
-  "publishedAt": "2026-12-19T22:49:00.424246+00:00"
+  "apkUrl": "https://github.com/AbdoAlaa2025/newzy-releases/releases/download/v0.9.95-vc139/newzy-life-0.9.95.apk",
+  "publishedAt": "2026-12-20T00:03:36.301627+00:00"
 }
