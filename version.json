@@ -1,20 +1,19 @@
 {
-  "version": "0.9.94",
-  "versionCode": 138,
-  "url": "https://github.com/AbdoAlaa2025/newzy-releases/releases/download/v0.9.94-vc138/newzy-life-0.9.94.apk",
-  "sha256": "8f88f951b7c7fd303016e515a98b26e78bbe05a083b16157009cc103fc7d1706",
+  "version": "0.9.95",
+  "versionCode": 139,
+  "url": "https://github.com/AbdoAlaa2025/newzy-releases/releases/download/v0.9.95-vc139/newzy-life-0.9.95.apk",
+  "sha256": "619f1ef5b9cbcc8468aff974001e4c1b5349b39dd84785ef03f13eb0cfd7eb3e",
   "size": 203160216,
-  "notes": "Rolled back from 0.9.95: that release's download link returned 404, so the manifest now advertises the last version whose APK is verified downloadable (HTTP 200, size and sha256 checked).",
-  "versionName": "0.9.94",
+  "notes": "Fix: restoring from a backup code could lose progress when the saved avatar data was malformed; the restore stopped halfway and brought back nothing else. It now skips only the broken part. Also: the updater verifies the download link before announcing an update, retries a fallback source, and shows a clear message instead of failing silently. Store: 91 items, double bed labelled correctly.",
+  "versionName": "0.9.95",
   "sizeBytes": 203160216,
   "releasedAt": "2026-12-20",
   "notes_ar": [
-    "إصلاح مهم: الاستعادة من كود النسخة الاحتياطية كانت ممكن تضيّع تقدّمك. لو بيانات الأفاتار في الكود كانت تالفة، الاستعادة كانت بتقف في نصها ومترجّعش حاجة تانية — العملات والمستوى والخبرة والأثاث والإعدادات والأطقم كانت تفضل فاضية — والشاشة تقول «تم الاسترجاع».",
-    "دلوقتي الاستعادة بتتخطى الجزء التالف بس وبترجّع كل الباقي.",
-    "لو على نسخة قديمة، حدّث: النسخة دي هي اللي بتحمي تقدّمك.",
-    "كمان: «سرير مزدوج» بقى باسمه الصح، والشبكة مابقاش فيها خانة فاضية في آخر صف.",
-    "أرقام الأداء من رندر محلي على جهاز من غير كارت شاشة، مش من موبايل."
+    "إصلاح مهم: الاستعادة من كود النسخة الاحتياطية كانت ممكن تضيّع تقدّمك لو بيانات الأفاتار في الكود تالفة — كانت تقف في نصها ومترجّعش حاجة تانية. دلوقتي بتتخطى الجزء التالف بس وبترجّع كل الباقي.",
+    "التحديث: اللعبة بقت تتأكد إن لينك التحميل شغال قبل ما تقول «فيه تحديث»، وتجرّب مصدر بديل، وتوري رسالة واضحة بدل ما تفشل في صمت.",
+    "المتجر: ٩١ قطعة أثاث، و«سرير مزدوج» بقى باسمه الصح.",
+    "أرقام الأداء من رندر محلي، مش من موبايل."
   ],
-  "apkUrl": "https://github.com/AbdoAlaa2025/newzy-releases/releases/download/v0.9.94-vc138/newzy-life-0.9.94.apk",
+  "apkUrl": "https://github.com/AbdoAlaa2025/newzy-releases/releases/download/v0.9.95-vc139/newzy-life-0.9.95.apk",
   "publishedAt": "2026-12-20T00:03:36.301627+00:00"
 }
