@@ -1,11 +1,11 @@
 {
-  "version": "0.9.95",
-  "versionCode": 139,
-  "url": "https://github.com/AbdoAlaa2025/newzy-releases/releases/download/v0.9.95-vc139/newzy-life-0.9.95.apk",
-  "sha256": "742bd87dee6adfb98122e2f3bc1158835bfe7deed8aec6ba4512ab60aea2db2e",
+  "version": "0.9.94",
+  "versionCode": 138,
+  "url": "https://github.com/AbdoAlaa2025/newzy-releases/releases/download/v0.9.94-vc138/newzy-life-0.9.94.apk",
+  "sha256": "8f88f951b7c7fd303016e515a98b26e78bbe05a083b16157009cc103fc7d1706",
   "size": 203160216,
-  "notes": "Fix: restoring from a backup code could lose your progress. If the saved avatar data was malformed, the restore stopped halfway and brought back nothing else - coins, level, xp, owned furniture, settings and owned outfits stayed empty - while the screen still said it was restored. The restore now skips only the broken part and brings everything else back. If you are on an older build, update: this is the build that protects your progress. Also in this build: the double bed is labelled correctly, and the store grid no longer carries an empty cell at the end. Local render on a GPU-less box, not a phone.",
-  "versionName": "0.9.95",
+  "notes": "Rolled back from 0.9.95: that release's download link returned 404, so the manifest now advertises the last version whose APK is verified downloadable (HTTP 200, size and sha256 checked).",
+  "versionName": "0.9.94",
   "sizeBytes": 203160216,
   "releasedAt": "2026-12-20",
   "notes_ar": [
@@ -15,6 +15,6 @@
     "كمان: «سرير مزدوج» بقى باسمه الصح، والشبكة مابقاش فيها خانة فاضية في آخر صف.",
     "أرقام الأداء من رندر محلي على جهاز من غير كارت شاشة، مش من موبايل."
   ],
-  "apkUrl": "https://github.com/AbdoAlaa2025/newzy-releases/releases/download/v0.9.95-vc139/newzy-life-0.9.95.apk",
+  "apkUrl": "https://github.com/AbdoAlaa2025/newzy-releases/releases/download/v0.9.94-vc138/newzy-life-0.9.94.apk",
   "publishedAt": "2026-12-20T00:03:36.301627+00:00"
 }
