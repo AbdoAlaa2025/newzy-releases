@@ -34,3 +34,21 @@ grep -E 'BOOT_STEP|BOOT done|BOOT_UPDATE|FIRST_RUN' logcat.txt > boot-log.txt 2>
 cat boot-log.txt || true
 adb exec-out screencap -p > boot-final.png || true
 ls -l boot-*.png || true
+
+# — الخطوة الرابعة: شاشة التحميل التانية بعد ما اللاعب يختار
+if [ -n "${NEXT_APK_URL:-}" ]; then
+  echo "— تثبيت النسخة الجديدة فوق القديمة (الحفظ بيفضل)"
+  curl -sSL --retry 3 -o next.apk "$NEXT_APK_URL"
+  adb install -r next.apk
+  adb shell monkey -p "$PKG" -c android.intent.category.LAUNCHER 1 >/dev/null 2>&1 || true
+  sleep 14
+  adb exec-out screencap -p > start-continue.png || true
+  echo "— دوسة كمّل من حيث ما وقفت"
+  adb shell input tap 1536 870 || true
+  sleep 1
+  adb exec-out screencap -p > loading2-a.png || true
+  sleep 3
+  adb exec-out screencap -p > loading2-b.png || true
+  adb logcat -d 2>/dev/null | grep -E 'PLAY_STEP|PLAY done' > play-log.txt || true
+  cat play-log.txt || true
+fi
