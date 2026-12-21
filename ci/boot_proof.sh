@@ -43,9 +43,6 @@ if [ -n "${NEXT_APK_URL:-}" ]; then
   adb shell monkey -p "$PKG" -c android.intent.category.LAUNCHER 1 >/dev/null 2>&1 || true
   sleep 30
   adb exec-out screencap -p > start-continue.png || true
-  # اقفل أي ديالوج ANR (المحاكي بيهنج) قبل الدوسة
-  adb shell input keyevent 4 || true
-  sleep 1
   # منع اللانشر من إنه ياكل اللمس (ديالوج "Pixel Launcher isn't responding")
   LCH=$(adb shell pm list packages 2>/dev/null | grep -i launcher | head -1 | sed 's/package://' | tr -d '\r')
   echo "LAUNCHER=$LCH"
@@ -53,14 +50,13 @@ if [ -n "${NEXT_APK_URL:-}" ]; then
   adb shell settings put global window_animation_scale 0 || true
   adb shell settings put global transition_animation_scale 0 || true
   adb shell settings put global animator_duration_scale 0 || true
-  adb shell input keyevent 4 || true
   sleep 1
   FOCUS=$(adb shell dumpsys window 2>/dev/null | grep mCurrentFocus | tr -d '\r')
   echo "FOCUS=$FOCUS"
   adb exec-out screencap -p > pre-tap.png || true
   MD5A=$(md5sum pre-tap.png | cut -d' ' -f1)
   echo "— دوسة كمّل من حيث ما وقفت"
-  adb shell input tap 1450 830 || true
+  adb shell input tap 1535 876 || true
   sleep 1
   adb exec-out screencap -p > loading2-a.png || true
   MD5B=$(md5sum loading2-a.png | cut -d' ' -f1)
@@ -69,9 +65,8 @@ if [ -n "${NEXT_APK_URL:-}" ]; then
   if [ "$MD5A" = "$MD5B" ]; then echo "TAP_LOST"; fi
   sleep 4
   adb exec-out screencap -p > loading2-b.png || true
-  # محاولة تانية لو الديالوج لسه
-  adb shell input keyevent 4 || true
-  adb shell input tap 1450 830 || true
+  # محاولة تانية لو الدوسة الأولى ضاعت
+  adb shell input tap 1535 876 || true
   sleep 6
   adb exec-out screencap -p > play-attempt2.png || true
   adb logcat -d 2>/dev/null | grep -E 'PLAY_STEP|PLAY done' > play-log.txt || true
