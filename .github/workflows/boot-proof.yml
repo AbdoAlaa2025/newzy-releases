@@ -1,0 +1,47 @@
+name: boot-proof
+# دليل شاشة البداية من الملف المنشور نفسه: محاكي أندرويد على Actions،
+# بنثبّت نسخة أقدم، التحديث الحقيقي بيظهر، وبنصوّر.
+on:
+  workflow_dispatch:
+    inputs:
+      apk_url: {description: 'النسخة الأقدم اللي هتتثبت', required: true, default: 'https://github.com/AbdoAlaa2025/newzy-releases/releases/download/v0.9.98-vc142/newzy-life-0.9.98.apk'}
+      pkg: {description: 'اسم الحزمة', required: true, default: 'com.abdoalaa.newzylife'}
+      api_level: {description: 'مستوى المحاكي', required: false, default: '34'}
+permissions:
+  contents: read
+jobs:
+  proof:
+    runs-on: ubuntu-latest
+    timeout-minutes: 40
+    steps:
+      - name: KVM
+        run: |
+          echo 'KERNEL=="kvm", GROUP="kvm", MODE="0666", OPTIONS+="static_node=kvm"' | sudo tee /etc/udev/rules.d/99-kvm4all.rules
+          sudo udevadm control --reload-rules
+          sudo udevadm trigger --name-match=kvm
+      - uses: actions/checkout@v4
+      - name: تنزيل الـAPK
+        run: |
+          curl -sSL --retry 3 -o app.apk "${{ inputs.apk_url }}"
+          ls -l app.apk; sha256sum app.apk
+      - name: محاكي + لقطة من الملف
+        uses: reactivecircus/android-emulator-runner@v2
+        with:
+          api-level: ${{ inputs.api_level }}
+          target: google_apis
+          arch: x86_64
+          profile: pixel_6
+          disable-animations: true
+          emulator-boot-timeout: 900
+          emulator-options: -no-window -no-audio -no-boot-anim -no-snapshot -gpu swiftshader_indirect
+          script: bash ci/boot_proof.sh
+        env:
+          PKG: ${{ inputs.pkg }}
+      - uses: actions/upload-artifact@v4
+        if: always()
+        with:
+          name: boot-proof
+          path: |
+            boot-*.png
+            boot-log.txt
+            logcat.txt
