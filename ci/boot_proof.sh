@@ -100,10 +100,24 @@ if [ "${UPDATE_CYCLE:-0}" = "1" ]; then
   echo "== دورة التحديث =="
   adb shell appops set "$PKG" REQUEST_INSTALL_PACKAGES allow || true
   adb shell settings put global hide_error_dialogs 1 || true
+  adb shell settings put secure anr_show_background 0 || true
+  adb shell settings put global window_animation_scale 0 || true
+  adb shell settings put global transition_animation_scale 0 || true
+  adb shell settings put global animator_duration_scale 0 || true
+  # ممنوع force-stop: بيسيب الشاشة على اللانشر، واللانشر بيرمي ANR وياكل الدوسة.
+  adb shell am broadcast -a android.intent.action.CLOSE_SYSTEM_DIALOGS >/dev/null 2>&1 || true
   adb logcat -c || true
-  adb shell am force-stop "$PKG" || true
-  sleep 2
   adb shell am start -n "$PKG/com.godot.game.GodotApp" >/dev/null 2>&1 || true
+  for i in $(seq 1 20); do
+    sleep 2
+    FOC=$(adb shell dumpsys window 2>/dev/null | grep mCurrentFocus | tr -d '\r')
+    case "$FOC" in *"$PKG"*) echo "UPD_FOCUS_OK after ${i}x2s"; break;; esac
+    if [ "$i" = "10" ]; then
+      adb shell am broadcast -a android.intent.action.CLOSE_SYSTEM_DIALOGS >/dev/null 2>&1 || true
+      adb shell am start -n "$PKG/com.godot.game.GodotApp" >/dev/null 2>&1 || true
+    fi
+  done
+  echo "UPD_FOCUS=$FOC"
   CARD=0
   for i in $(seq 1 18); do
     sleep 4
