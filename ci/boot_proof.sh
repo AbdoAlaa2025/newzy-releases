@@ -1,0 +1,31 @@
+#!/bin/bash
+# دليل من الملف نفسه: بنثبّت نسخة أقدم، بنفتح اللعبة، وبنسيب التحديث الحقيقي يظهر، وبعدين نصوّر.
+set -euo pipefail
+echo "— تثبيت النسخة القديمة"
+adb install -r app.apk
+adb shell pm list packages | grep -F "$PKG" || { echo "::error::الحزمة مش متسطبة"; exit 1; }
+
+echo "— فتح اللعبة"
+adb shell monkey -p "$PKG" -c android.intent.category.LAUNCHER 1 >/dev/null 2>&1 || true
+sleep 8
+adb shell pidof "$PKG" || { echo "::error::العملية مش شغالة"; exit 1; }
+
+echo "— سطر الإصدار اللي التطبيق شايفه"
+adb logcat -c || true
+sleep 2
+
+echo "— نستنى شاشة التحميل + فحص التحديث"
+for i in $(seq 1 12); do
+  sleep 5
+  adb exec-out screencap -p > "boot-$i.png" || true
+  if adb logcat -d 2>/dev/null | grep -q 'BOOT_UPDATE kind='; then
+    echo "ظهر كارت التحديث عند المحاولة $i"
+    break
+  fi
+done
+
+adb logcat -d > logcat.txt 2>/dev/null || true
+grep -E 'BOOT_STEP|BOOT done|BOOT_UPDATE|FIRST_RUN' logcat.txt > boot-log.txt 2>/dev/null || true
+cat boot-log.txt || true
+adb exec-out screencap -p > boot-final.png || true
+ls -l boot-*.png || true
