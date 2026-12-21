@@ -119,14 +119,23 @@ if [ "${UPDATE_CYCLE:-0}" = "1" ]; then
   # ممنوع force-stop: بيسيب الشاشة على اللانشر، واللانشر بيرمي ANR وياكل الدوسة.
   adb shell am broadcast -a android.intent.action.CLOSE_SYSTEM_DIALOGS >/dev/null 2>&1 || true
   adb logcat -c || true
-  adb shell am start -n "$PKG/com.godot.game.GodotApp" >/dev/null 2>&1 || true
+  open_app() { adb shell am start -n "$PKG/com.godot.game.GodotApp" >/dev/null 2>&1 || true; }
+  open_app
+  FOC=""
   for i in $(seq 1 20); do
     sleep 2
     FOC=$(adb shell dumpsys window 2>/dev/null | grep mCurrentFocus | tr -d '\r')
     case "$FOC" in *"$PKG"*) echo "UPD_FOCUS_OK after ${i}x2s"; break;; esac
+    if [ "$i" = "5" ]; then
+      echo "— am start مكفاش، بنجرّب monkey"
+      adb shell monkey -p "$PKG" -c android.intent.category.LAUNCHER 1 >/dev/null 2>&1 || true
+    fi
     if [ "$i" = "10" ]; then
+      echo "— لسه بره، force-stop + monkey"
       adb shell am broadcast -a android.intent.action.CLOSE_SYSTEM_DIALOGS >/dev/null 2>&1 || true
-      adb shell am start -n "$PKG/com.godot.game.GodotApp" >/dev/null 2>&1 || true
+      adb shell am force-stop "$PKG" || true
+      sleep 2
+      adb shell monkey -p "$PKG" -c android.intent.category.LAUNCHER 1 >/dev/null 2>&1 || true
     fi
   done
   echo "UPD_FOCUS=$FOC"
@@ -149,7 +158,8 @@ if [ "${UPDATE_CYCLE:-0}" = "1" ]; then
   for i in $(seq 1 18); do
     sleep 4
     adb exec-out screencap -p > "upd-$i.png" || true
-    COORD=$(python3 ci/find_pink.py "upd-$i.png" 2>/dev/null || echo "0 0")
+    COORD=$(python3 ci/find_pink.py "upd-$i.png" 2>/dev/null | head -1)
+    [ -z "$COORD" ] && COORD="0 0"
     if [ "$COORD" != "0 0" ]; then
       echo "الكارت ظهر عند المحاولة $i — الزرار الوردي في $COORD"
       CARD=1
