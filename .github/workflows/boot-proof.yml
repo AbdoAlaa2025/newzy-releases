@@ -8,6 +8,7 @@ on:
       pkg: {description: 'اسم الحزمة', required: true, default: 'com.abdoalaa.newzylife'}
       api_level: {description: 'مستوى المحاكي', required: false, default: '34'}
       next_apk_url: {description: 'النسخة الجديدة (لإثبات شاشة التحميل التانية)', required: false, default: ''}
+      update_cycle: {description: '1 = إثبات دورة التحديث من جوه اللعبة', required: false, default: '0'}
 permissions:
   contents: read
 jobs:
@@ -21,6 +22,8 @@ jobs:
           sudo udevadm control --reload-rules
           sudo udevadm trigger --name-match=kvm
       - uses: actions/checkout@v4
+      - name: أدوات الصور
+        run: pip install --quiet pillow || sudo apt-get install -y python3-pil
       - name: تنزيل الـAPK
         run: |
           curl -sSL --retry 3 -o app.apk "${{ inputs.apk_url }}"
@@ -39,6 +42,7 @@ jobs:
         env:
           PKG: ${{ inputs.pkg }}
           NEXT_APK_URL: ${{ inputs.next_apk_url }}
+          UPDATE_CYCLE: ${{ inputs.update_cycle }}
       - uses: actions/upload-artifact@v4
         if: always()
         with:
@@ -51,4 +55,11 @@ jobs:
             loading2-*.png
             play-*.png
             pre-tap.png
+            upd-*.png
+            upd-card.png
+            upd-log*.txt
+            dl-*.png
+            ui.xml
+            upd-after-install.png
+            upd-new-version.png
             play-log.txt

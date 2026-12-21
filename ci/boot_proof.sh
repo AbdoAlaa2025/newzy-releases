@@ -94,3 +94,60 @@ if [ -n "${NEXT_APK_URL:-}" ]; then
   echo "PLAY_LOG_LINES=$(wc -l < play-log.txt)"
   cat play-log.txt || true
 fi
+
+# — دورة التحديث من جوه اللعبة: كارت → تنزيل → شاشة تثبيت النظام → النسخة الجديدة
+if [ "${UPDATE_CYCLE:-0}" = "1" ]; then
+  echo "== دورة التحديث =="
+  adb shell appops set "$PKG" REQUEST_INSTALL_PACKAGES allow || true
+  adb shell settings put global hide_error_dialogs 1 || true
+  adb logcat -c || true
+  adb shell am force-stop "$PKG" || true
+  sleep 2
+  adb shell am start -n "$PKG/com.godot.game.GodotApp" >/dev/null 2>&1 || true
+  CARD=0
+  for i in $(seq 1 18); do
+    sleep 4
+    adb exec-out screencap -p > "upd-$i.png" || true
+    if adb logcat -d 2>/dev/null | grep -q 'BOOT_UPDATE kind='; then
+      echo "الكارت ظهر عند المحاولة $i"
+      CARD=1
+      cp "upd-$i.png" upd-card.png || true
+      break
+    fi
+  done
+  if [ "$CARD" = "0" ]; then echo "::warning::مفيش كارت تحديث ظهر"; fi
+  adb logcat -d 2>/dev/null | grep -E 'BOOT_UPDATE|UPD_' > upd-log.txt || true
+  cat upd-log.txt || true
+  if [ "$CARD" = "1" ]; then
+    # الزرار الأساسي الوردي — بنلاقيه بالبكسل مش بالإحداثيات
+    COORD=$(python3 ci/find_pink.py upd-card.png || echo "0 0")
+    echo "PINK_BUTTON=$COORD"
+    if [ "$COORD" != "0 0" ]; then
+      adb shell input tap $COORD || true
+      for i in $(seq 1 24); do
+        sleep 5
+        adb exec-out screencap -p > "dl-$i.png" || true
+        FOC=$(adb shell dumpsys window 2>/dev/null | grep mCurrentFocus | tr -d '\r')
+        echo "dl-$i focus=$FOC"
+        case "$FOC" in *packageinstaller*|*PackageInstaller*) echo "شاشة تثبيت النظام ظهرت"; break;; esac
+      done
+      # تثبيت من شاشة النظام عبر uiautomator (دي views حقيقية، مش سطح Godot)
+      adb shell uiautomator dump /sdcard/ui.xml >/dev/null 2>&1 || true
+      adb pull /sdcard/ui.xml ui.xml >/dev/null 2>&1 || true
+      INSTALL=$(python3 ci/find_install_btn.py ui.xml || echo "")
+      echo "INSTALL_BTN=$INSTALL"
+      if [ -n "$INSTALL" ]; then
+        adb shell input tap $INSTALL || true
+        sleep 20
+        adb exec-out screencap -p > upd-after-install.png || true
+      fi
+      VC=$(adb shell dumpsys package "$PKG" 2>/dev/null | grep -m1 versionCode | tr -d '\r' || true)
+      echo "INSTALLED_$VC"
+      adb shell am start -n "$PKG/com.godot.game.GodotApp" >/dev/null 2>&1 || true
+      sleep 25
+      adb exec-out screencap -p > upd-new-version.png || true
+      adb logcat -d 2>/dev/null | grep -E 'BOOT_STEP|BOOT done|BOOT_UPDATE|VER' > upd-log2.txt || true
+      cat upd-log2.txt || true
+    fi
+  fi
+fi
