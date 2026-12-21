@@ -1,17 +1,18 @@
 {
-  "version": "0.9.96",
-  "versionCode": 140,
-  "url": "https://github.com/AbdoAlaa2025/newzy-releases/releases/download/v0.9.96-vc140/newzy-life-0.9.96.apk",
-  "sha256": "09647460648b1711ae6550ffc6ee654a333a55071124a8b4cca88d08aa736a42",
-  "size": 203168559,
-  "notes": "Loading screen rebuilt: the bar now fills from real work (space cleanup, content load, game prep) with a line naming the current step, and the screen closes when the work is done - no fixed timer and no bar parked at 100%. Also fixes the in-app version: builds shipped 0.9.92-0.9.95 reported themselves as 0.9.86, so they always offered an update that was already installed.",
-  "versionName": "0.9.96",
-  "sizeBytes": 203168559,
+  "version": "0.9.97",
+  "versionCode": 141,
+  "url": "https://github.com/AbdoAlaa2025/newzy-releases/releases/download/v0.9.97-vc141/newzy-life-0.9.97.apk",
+  "sha256": "4b0658ade554391c07e756abb0edc849ee54fcd1511c727115c30154610533a8",
+  "size": 203176751,
+  "notes": "Updates now happen on the loading screen: it shows the new version and size, downloads in place with real progress, and on mobile data a big update waits for your tap (default is wait for Wi-Fi). No connection just carries on into the game, and Later never blocks play.",
+  "versionName": "0.9.97",
+  "sizeBytes": 203176751,
   "releasedAt": "2026-12-20",
   "notes_ar": [
-    "شاشة التحميل اتبنت من جديد: الشريط بيتحرك من شغل حقيقي (تجهيز المساحة · قراءة المحتوى · تجهيز اللعبة) وفي سطر بيقول إحنا في أي خطوة، والشاشة بتتحول لما الشغل يخلص — مفيش مؤقت ثابت ومفيش شريط واقف على ١٠٠٪.",
-    "إصلاح مهم: النسخ 0.9.92 → 0.9.95 كانت بتقول إنها 0.9.86 من جوه، فكانت بتقول «فيه تحديث» وهي محدّثة خلاص. اتصلح."
+    "التحديث بقى جوه شاشة التحميل: بتقول رقم النسخة وحجمها، وبتنزّل من جواها بشريط تقدّم حقيقي.",
+    "لو التحديث كبير وانت على بيانات: مش بينزّل لوحده، وبيقول «التحديث ٢٠٣ ميجا وانت على بيانات. نكمل ولا نستنى واي فاي؟» والافتراضي الانتظار.",
+    "لو مفيش نت: بتقول كده وبتكمّل للعب عادي. وزرار «بعدين» مابيمنعش اللعب."
   ],
-  "apkUrl": "https://github.com/AbdoAlaa2025/newzy-releases/releases/download/v0.9.96-vc140/newzy-life-0.9.96.apk",
+  "apkUrl": "https://github.com/AbdoAlaa2025/newzy-releases/releases/download/v0.9.97-vc141/newzy-life-0.9.97.apk",
   "publishedAt": "2026-12-20T00:03:36.301627+00:00"
 }
