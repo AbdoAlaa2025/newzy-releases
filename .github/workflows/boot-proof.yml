@@ -49,4 +49,6 @@ jobs:
             logcat.txt
             start-continue.png
             loading2-*.png
+            play-*.png
+            pre-tap.png
             play-log.txt
