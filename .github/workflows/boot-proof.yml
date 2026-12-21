@@ -63,3 +63,8 @@ jobs:
             upd-after-install.png
             upd-new-version.png
             play-log.txt
+            crash.txt
+            events.txt
+            meminfo.txt
+            procs.txt
+            ui2.xml

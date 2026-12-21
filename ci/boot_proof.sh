@@ -70,6 +70,8 @@ if [ -n "${NEXT_APK_URL:-}" ]; then
   sleep 3
   adb exec-out screencap -p > pre-tap.png || true
   MD5A=$(md5sum pre-tap.png | cut -d' ' -f1)
+  PID_BEFORE=$(adb shell pidof "$PKG" | tr -d '\r' || true)
+  echo "PID_BEFORE=$PID_BEFORE"
   echo "— دوسة كمّل من حيث ما وقفت"
   adb shell input tap 1535 876 || true
   sleep 2
@@ -90,6 +92,16 @@ if [ -n "${NEXT_APK_URL:-}" ]; then
   adb exec-out screencap -p > play-6s.png || true
   sleep 8
   adb exec-out screencap -p > play-attempt2.png || true
+  PID_AFTER=$(adb shell pidof "$PKG" | tr -d '\r' || true)
+  echo "PID_AFTER=$PID_AFTER"
+  if [ "$PID_BEFORE" != "$PID_AFTER" ]; then echo "PROCESS_RESTARTED — العملية اتغيّرت: قبل=$PID_BEFORE بعد=$PID_AFTER"; fi
+  adb logcat -d -b crash > crash.txt 2>/dev/null || true
+  adb logcat -d -b events 2>/dev/null | grep -E "am_crash|am_kill|am_proc_died|am_anr|am_low_memory" > events.txt || true
+  adb shell dumpsys meminfo "$PKG" > meminfo.txt 2>/dev/null || true
+  adb shell dumpsys activity processes 2>/dev/null | grep -iE "newzy|lowmem|kill" > procs.txt || true
+  echo "=== CRASH ==="; tail -25 crash.txt || true
+  echo "=== EVENTS ==="; cat events.txt || true
+  echo "=== MEM ==="; grep -iE "TOTAL|TOTAL PSS|Java Heap|Native Heap" meminfo.txt | head -5 || true
   adb logcat -d 2>/dev/null | grep -E 'PLAY_STEP|PLAY done|HOME|BOOT_STEP' > play-log.txt || true
   echo "PLAY_LOG_LINES=$(wc -l < play-log.txt)"
   cat play-log.txt || true
@@ -118,6 +130,20 @@ if [ "${UPDATE_CYCLE:-0}" = "1" ]; then
     fi
   done
   echo "UPD_FOCUS=$FOC"
+  case "$FOC" in
+    *"$PKG"*) ;;
+    *)
+      adb shell uiautomator dump /sdcard/ui2.xml >/dev/null 2>&1 || true
+      adb pull /sdcard/ui2.xml ui2.xml >/dev/null 2>&1 || true
+      WAITBTN=$(python3 ci/find_install_btn.py ui2.xml 2>/dev/null || echo "")
+      echo "ANR_WAIT_BTN=$WAITBTN"
+      if [ -n "$WAITBTN" ]; then adb shell input tap $WAITBTN || true; sleep 3; fi
+      adb shell am start -n "$PKG/com.godot.game.GodotApp" >/dev/null 2>&1 || true
+      sleep 8
+      FOC=$(adb shell dumpsys window 2>/dev/null | grep mCurrentFocus | tr -d '\r')
+      echo "UPD_FOCUS2=$FOC"
+      ;;
+  esac
   CARD=0
   for i in $(seq 1 18); do
     sleep 4
