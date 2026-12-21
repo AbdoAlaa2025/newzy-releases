@@ -60,7 +60,7 @@ if [ -n "${NEXT_APK_URL:-}" ]; then
   adb exec-out screencap -p > pre-tap.png || true
   MD5A=$(md5sum pre-tap.png | cut -d' ' -f1)
   echo "— دوسة كمّل من حيث ما وقفت"
-  adb shell input tap 1536 870 || true
+  adb shell input tap 1450 830 || true
   sleep 1
   adb exec-out screencap -p > loading2-a.png || true
   MD5B=$(md5sum loading2-a.png | cut -d' ' -f1)
@@ -71,7 +71,7 @@ if [ -n "${NEXT_APK_URL:-}" ]; then
   adb exec-out screencap -p > loading2-b.png || true
   # محاولة تانية لو الديالوج لسه
   adb shell input keyevent 4 || true
-  adb shell input tap 1536 870 || true
+  adb shell input tap 1450 830 || true
   sleep 6
   adb exec-out screencap -p > play-attempt2.png || true
   adb logcat -d 2>/dev/null | grep -E 'PLAY_STEP|PLAY done' > play-log.txt || true
