@@ -1,17 +1,17 @@
 {
-  "version": "0.9.100",
-  "versionCode": 144,
-  "url": "https://github.com/AbdoAlaa2025/newzy-releases/releases/download/v0.9.100-vc144/newzy-life-0.9.100.apk",
-  "sha256": "6129a8ad0b34578fea098de6bd1032ad4b54c39344e439b2c2e4fefe35c4de6a",
-  "size": 203176751,
-  "notes": "The update card now stays on screen until you choose; before this build it disappeared as soon as the loading screen finished, so on a real device you never got the choice. Found by running the published APK on an Android emulator in CI.",
-  "versionName": "0.9.100",
-  "sizeBytes": 203176751,
-  "releasedAt": "2026-12-20",
+  "version": "0.9.107",
+  "versionCode": 151,
+  "url": "https://github.com/AbdoAlaa2025/newzy-releases/releases/download/v0.9.107-vc151/newzy-life-0.9.107.apk",
+  "sha256": "e1de41f1256872858ffbf4c0e220ee37fedb185678b015900d594c20b532ec1b",
+  "size": 129443344,
+  "notes": "Newzy Life 0.9.107\n\nText fixes: \"أنت\" written with its hamza everywhere it appears, removed a duplicate line in character dialogue, Latin digits in the first-run hint, and the small delete button now uses × instead of a symbol the font can drop.\n\nSame furniture, clothing and avatar fixes as 0.9.106.",
+  "versionName": "0.9.107",
+  "sizeBytes": 129443344,
+  "releasedAt": "2026-12-21",
   "notes_ar": [
-    "إصلاح مهم: كارت التحديث بقى يفضل على الشاشة لحد ما تختار. قبل كده كان بيختفي أول ما شاشة التحميل تخلص، فمكانش بيتاح لك تختار على جهاز حقيقي.",
-    "العيب ده اتلقى بتشغيل الـAPK المنشور نفسه على محاكي أندرويد في CI."
+    "تصليح نصوص: «أنت» بهمزتها في كل مكان ظاهر، شيل تكرار في كلام الكراكترز، أرقام لاتينية في تلميح أول تشغيل، وزر المسح بقى × بدل رمز ممكن الخط ميرسمهوش.",
+    "نفس تصليحات العفش واللبس والأفاتار اللي في 0.9.106."
   ],
-  "apkUrl": "https://github.com/AbdoAlaa2025/newzy-releases/releases/download/v0.9.100-vc144/newzy-life-0.9.100.apk",
-  "publishedAt": "2026-12-20T00:03:36.301627+00:00"
+  "apkUrl": "https://github.com/AbdoAlaa2025/newzy-releases/releases/download/v0.9.107-vc151/newzy-life-0.9.107.apk",
+  "publishedAt": "2026-12-21T20:40:08.030432+00:00"
 }
