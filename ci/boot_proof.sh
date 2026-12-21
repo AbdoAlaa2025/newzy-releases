@@ -145,22 +145,22 @@ if [ "${UPDATE_CYCLE:-0}" = "1" ]; then
       ;;
   esac
   CARD=0
+  COORD="0 0"
   for i in $(seq 1 18); do
     sleep 4
     adb exec-out screencap -p > "upd-$i.png" || true
-    if adb logcat -d 2>/dev/null | grep -q 'BOOT_UPDATE kind='; then
-      echo "الكارت ظهر عند المحاولة $i"
+    COORD=$(python3 ci/find_pink.py "upd-$i.png" 2>/dev/null || echo "0 0")
+    if [ "$COORD" != "0 0" ]; then
+      echo "الكارت ظهر عند المحاولة $i — الزرار الوردي في $COORD"
       CARD=1
       cp "upd-$i.png" upd-card.png || true
       break
     fi
   done
-  if [ "$CARD" = "0" ]; then echo "::warning::مفيش كارت تحديث ظهر"; fi
   adb logcat -d 2>/dev/null | grep -E 'BOOT_UPDATE|UPD_' > upd-log.txt || true
   cat upd-log.txt || true
   if [ "$CARD" = "1" ]; then
     # الزرار الأساسي الوردي — بنلاقيه بالبكسل مش بالإحداثيات
-    COORD=$(python3 ci/find_pink.py upd-card.png || echo "0 0")
     echo "PINK_BUTTON=$COORD"
     if [ "$COORD" != "0 0" ]; then
       adb shell input tap $COORD || true
