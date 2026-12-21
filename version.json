@@ -1,17 +1,17 @@
 {
-  "version": "0.9.99",
-  "versionCode": 143,
-  "url": "https://github.com/AbdoAlaa2025/newzy-releases/releases/download/v0.9.99-vc143/newzy-life-0.9.99.apk",
-  "sha256": "0709802335d63b4b2622394f46e12b51e833517beb0a964c0ca789b72a0b2ebb",
+  "version": "0.9.100",
+  "versionCode": 144,
+  "url": "https://github.com/AbdoAlaa2025/newzy-releases/releases/download/v0.9.100-vc144/newzy-life-0.9.100.apk",
+  "sha256": "6129a8ad0b34578fea098de6bd1032ad4b54c39344e439b2c2e4fefe35c4de6a",
   "size": 203176751,
-  "notes": "Update card no longer covers the game title: it sits below NEWZY LIFE and the tagline. Dark card, right-aligned Arabic, two equal buttons with the recommended one on the right.",
-  "versionName": "0.9.99",
+  "notes": "The update card now stays on screen until you choose; before this build it disappeared as soon as the loading screen finished, so on a real device you never got the choice. Found by running the published APK on an Android emulator in CI.",
+  "versionName": "0.9.100",
   "sizeBytes": 203176751,
   "releasedAt": "2026-12-20",
   "notes_ar": [
-    "كارت التحديث بقى تحت عنوان اللعبة، فـ«NEWZY LIFE» والشعار بيفضلوا ظاهرين فوقه.",
-    "كارت معتم بحواف مدوّرة في نص الشاشة، نص عربي من اليمين، وزرارين بعرض واحد والأساسي على اليمين."
+    "إصلاح مهم: كارت التحديث بقى يفضل على الشاشة لحد ما تختار. قبل كده كان بيختفي أول ما شاشة التحميل تخلص، فمكانش بيتاح لك تختار على جهاز حقيقي.",
+    "العيب ده اتلقى بتشغيل الـAPK المنشور نفسه على محاكي أندرويد في CI."
   ],
-  "apkUrl": "https://github.com/AbdoAlaa2025/newzy-releases/releases/download/v0.9.99-vc143/newzy-life-0.9.99.apk",
+  "apkUrl": "https://github.com/AbdoAlaa2025/newzy-releases/releases/download/v0.9.100-vc144/newzy-life-0.9.100.apk",
   "publishedAt": "2026-12-20T00:03:36.301627+00:00"
 }
