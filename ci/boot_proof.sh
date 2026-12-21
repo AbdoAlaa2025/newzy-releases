@@ -5,6 +5,9 @@ echo "— تثبيت النسخة القديمة"
 adb install -r app.apk
 adb shell pm list packages | grep -F "$PKG" || { echo "::error::الحزمة مش متسطبة"; exit 1; }
 
+# منع رسالة «Viewing full screen» بتاعة أندرويد إنها تغطي الشاشة
+adb shell settings put secure immersive_mode_confirmations confirmed || true
+
 echo "— فتح اللعبة"
 adb shell monkey -p "$PKG" -c android.intent.category.LAUNCHER 1 >/dev/null 2>&1 || true
 sleep 8
@@ -20,6 +23,8 @@ for i in $(seq 1 12); do
   adb exec-out screencap -p > "boot-$i.png" || true
   if adb logcat -d 2>/dev/null | grep -q 'BOOT_UPDATE kind='; then
     echo "ظهر كارت التحديث عند المحاولة $i"
+    sleep 3
+    adb exec-out screencap -p > boot-card.png || true
     break
   fi
 done
