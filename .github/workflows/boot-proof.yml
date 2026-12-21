@@ -47,3 +47,6 @@ jobs:
             boot-*.png
             boot-log.txt
             logcat.txt
+            start-continue.png
+            loading2-*.png
+            play-log.txt
