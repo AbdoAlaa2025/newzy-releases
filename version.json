@@ -1,17 +1,17 @@
 {
-  "version": "0.9.98",
-  "versionCode": 142,
-  "url": "https://github.com/AbdoAlaa2025/newzy-releases/releases/download/v0.9.98-vc142/newzy-life-0.9.98.apk",
-  "sha256": "3f63d962f7c66677a51e7a8a5dea7df01fcad2ded760865b3d8e8419c3eefeb7",
+  "version": "0.9.99",
+  "versionCode": 143,
+  "url": "https://github.com/AbdoAlaa2025/newzy-releases/releases/download/v0.9.99-vc143/newzy-life-0.9.99.apk",
+  "sha256": "0709802335d63b4b2622394f46e12b51e833517beb0a964c0ca789b72a0b2ebb",
   "size": 203176751,
-  "notes": "Update prompt rebuilt as a real card: dark background, rounded, centred, right-aligned Arabic text, and two equal buttons with the recommended one on the right. On mobile data a big update waits for your tap.",
-  "versionName": "0.9.98",
+  "notes": "Update card no longer covers the game title: it sits below NEWZY LIFE and the tagline. Dark card, right-aligned Arabic, two equal buttons with the recommended one on the right.",
+  "versionName": "0.9.99",
   "sizeBytes": 203176751,
   "releasedAt": "2026-12-20",
   "notes_ar": [
-    "كارت التحديث بقى كارت حقيقي: خلفية معتمة وحواف مدوّرة في نص الشاشة، والنص من اليمين وبحجم واضح.",
-    "زرارين بعرض واحد، والأساسي على اليمين: «استنى واي فاي» على البيانات، و«نزّل التحديث» على واي فاي."
+    "كارت التحديث بقى تحت عنوان اللعبة، فـ«NEWZY LIFE» والشعار بيفضلوا ظاهرين فوقه.",
+    "كارت معتم بحواف مدوّرة في نص الشاشة، نص عربي من اليمين، وزرارين بعرض واحد والأساسي على اليمين."
   ],
-  "apkUrl": "https://github.com/AbdoAlaa2025/newzy-releases/releases/download/v0.9.98-vc142/newzy-life-0.9.98.apk",
+  "apkUrl": "https://github.com/AbdoAlaa2025/newzy-releases/releases/download/v0.9.99-vc143/newzy-life-0.9.99.apk",
   "publishedAt": "2026-12-20T00:03:36.301627+00:00"
 }
