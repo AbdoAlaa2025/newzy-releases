@@ -46,10 +46,27 @@ if [ -n "${NEXT_APK_URL:-}" ]; then
   # اقفل أي ديالوج ANR (المحاكي بيهنج) قبل الدوسة
   adb shell input keyevent 4 || true
   sleep 1
+  # منع اللانشر من إنه ياكل اللمس (ديالوج "Pixel Launcher isn't responding")
+  LCH=$(adb shell pm list packages 2>/dev/null | grep -i launcher | head -1 | sed 's/package://' | tr -d '\r')
+  echo "LAUNCHER=$LCH"
+  if [ -n "$LCH" ]; then adb shell pm disable-user --user 0 "$LCH" >/dev/null 2>&1 || true; fi
+  adb shell settings put global window_animation_scale 0 || true
+  adb shell settings put global transition_animation_scale 0 || true
+  adb shell settings put global animator_duration_scale 0 || true
+  adb shell input keyevent 4 || true
+  sleep 1
+  FOCUS=$(adb shell dumpsys window 2>/dev/null | grep mCurrentFocus | tr -d '\r')
+  echo "FOCUS=$FOCUS"
+  adb exec-out screencap -p > pre-tap.png || true
+  MD5A=$(md5sum pre-tap.png | cut -d' ' -f1)
   echo "— دوسة كمّل من حيث ما وقفت"
   adb shell input tap 1536 870 || true
   sleep 1
   adb exec-out screencap -p > loading2-a.png || true
+  MD5B=$(md5sum loading2-a.png | cut -d' ' -f1)
+  echo "TAP md5_before=$MD5A md5_after=$MD5B"
+  case "$FOCUS" in *com.abdoalaa.newzylife*) echo "FOCUS_OK";; *) echo "FOCUS_BAD";; esac
+  if [ "$MD5A" = "$MD5B" ]; then echo "TAP_LOST"; fi
   sleep 4
   adb exec-out screencap -p > loading2-b.png || true
   # محاولة تانية لو الديالوج لسه
