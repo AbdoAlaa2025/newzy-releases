@@ -1,19 +1,17 @@
 {
-  "version": "0.9.95",
-  "versionCode": 139,
-  "url": "https://github.com/AbdoAlaa2025/newzy-releases/releases/download/v0.9.95-vc139/newzy-life-0.9.95.apk",
-  "sha256": "619f1ef5b9cbcc8468aff974001e4c1b5349b39dd84785ef03f13eb0cfd7eb3e",
-  "size": 203160216,
-  "notes": "Fix: restoring from a backup code could lose progress when the saved avatar data was malformed; the restore stopped halfway and brought back nothing else. It now skips only the broken part. Also: the updater verifies the download link before announcing an update, retries a fallback source, and shows a clear message instead of failing silently. Store: 91 items, double bed labelled correctly.",
-  "versionName": "0.9.95",
-  "sizeBytes": 203160216,
+  "version": "0.9.96",
+  "versionCode": 140,
+  "url": "https://github.com/AbdoAlaa2025/newzy-releases/releases/download/v0.9.96-vc140/newzy-life-0.9.96.apk",
+  "sha256": "09647460648b1711ae6550ffc6ee654a333a55071124a8b4cca88d08aa736a42",
+  "size": 203168559,
+  "notes": "Loading screen rebuilt: the bar now fills from real work (space cleanup, content load, game prep) with a line naming the current step, and the screen closes when the work is done - no fixed timer and no bar parked at 100%. Also fixes the in-app version: builds shipped 0.9.92-0.9.95 reported themselves as 0.9.86, so they always offered an update that was already installed.",
+  "versionName": "0.9.96",
+  "sizeBytes": 203168559,
   "releasedAt": "2026-12-20",
   "notes_ar": [
-    "إصلاح مهم: الاستعادة من كود النسخة الاحتياطية كانت ممكن تضيّع تقدّمك لو بيانات الأفاتار في الكود تالفة — كانت تقف في نصها ومترجّعش حاجة تانية. دلوقتي بتتخطى الجزء التالف بس وبترجّع كل الباقي.",
-    "التحديث: اللعبة بقت تتأكد إن لينك التحميل شغال قبل ما تقول «فيه تحديث»، وتجرّب مصدر بديل، وتوري رسالة واضحة بدل ما تفشل في صمت.",
-    "المتجر: ٩١ قطعة أثاث، و«سرير مزدوج» بقى باسمه الصح.",
-    "أرقام الأداء من رندر محلي، مش من موبايل."
+    "شاشة التحميل اتبنت من جديد: الشريط بيتحرك من شغل حقيقي (تجهيز المساحة · قراءة المحتوى · تجهيز اللعبة) وفي سطر بيقول إحنا في أي خطوة، والشاشة بتتحول لما الشغل يخلص — مفيش مؤقت ثابت ومفيش شريط واقف على ١٠٠٪.",
+    "إصلاح مهم: النسخ 0.9.92 → 0.9.95 كانت بتقول إنها 0.9.86 من جوه، فكانت بتقول «فيه تحديث» وهي محدّثة خلاص. اتصلح."
   ],
-  "apkUrl": "https://github.com/AbdoAlaa2025/newzy-releases/releases/download/v0.9.95-vc139/newzy-life-0.9.95.apk",
+  "apkUrl": "https://github.com/AbdoAlaa2025/newzy-releases/releases/download/v0.9.96-vc140/newzy-life-0.9.96.apk",
   "publishedAt": "2026-12-20T00:03:36.301627+00:00"
 }
