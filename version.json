@@ -1,18 +1,17 @@
 {
-  "version": "0.9.97",
-  "versionCode": 141,
-  "url": "https://github.com/AbdoAlaa2025/newzy-releases/releases/download/v0.9.97-vc141/newzy-life-0.9.97.apk",
-  "sha256": "4b0658ade554391c07e756abb0edc849ee54fcd1511c727115c30154610533a8",
+  "version": "0.9.98",
+  "versionCode": 142,
+  "url": "https://github.com/AbdoAlaa2025/newzy-releases/releases/download/v0.9.98-vc142/newzy-life-0.9.98.apk",
+  "sha256": "3f63d962f7c66677a51e7a8a5dea7df01fcad2ded760865b3d8e8419c3eefeb7",
   "size": 203176751,
-  "notes": "Updates now happen on the loading screen: it shows the new version and size, downloads in place with real progress, and on mobile data a big update waits for your tap (default is wait for Wi-Fi). No connection just carries on into the game, and Later never blocks play.",
-  "versionName": "0.9.97",
+  "notes": "Update prompt rebuilt as a real card: dark background, rounded, centred, right-aligned Arabic text, and two equal buttons with the recommended one on the right. On mobile data a big update waits for your tap.",
+  "versionName": "0.9.98",
   "sizeBytes": 203176751,
   "releasedAt": "2026-12-20",
   "notes_ar": [
-    "التحديث بقى جوه شاشة التحميل: بتقول رقم النسخة وحجمها، وبتنزّل من جواها بشريط تقدّم حقيقي.",
-    "لو التحديث كبير وانت على بيانات: مش بينزّل لوحده، وبيقول «التحديث ٢٠٣ ميجا وانت على بيانات. نكمل ولا نستنى واي فاي؟» والافتراضي الانتظار.",
-    "لو مفيش نت: بتقول كده وبتكمّل للعب عادي. وزرار «بعدين» مابيمنعش اللعب."
+    "كارت التحديث بقى كارت حقيقي: خلفية معتمة وحواف مدوّرة في نص الشاشة، والنص من اليمين وبحجم واضح.",
+    "زرارين بعرض واحد، والأساسي على اليمين: «استنى واي فاي» على البيانات، و«نزّل التحديث» على واي فاي."
   ],
-  "apkUrl": "https://github.com/AbdoAlaa2025/newzy-releases/releases/download/v0.9.97-vc141/newzy-life-0.9.97.apk",
+  "apkUrl": "https://github.com/AbdoAlaa2025/newzy-releases/releases/download/v0.9.98-vc142/newzy-life-0.9.98.apk",
   "publishedAt": "2026-12-20T00:03:36.301627+00:00"
 }
