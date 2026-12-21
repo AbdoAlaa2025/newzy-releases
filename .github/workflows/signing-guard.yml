@@ -253,8 +253,46 @@ jobs:
           fi
           exit $rc
 
-      - name: إيقاف النشر لو الحارس رفض
+      - name: إيقاف النشر لو الحارس رفض + رجوع الفيد لآخر نسخة سليمة
         if: failure() && (github.event_name == 'release' || inputs.tag != '')
+        env:
+          REPO: ${{ github.repository }}
         run: |
+          set -uo pipefail
           gh release edit "${{ env.REL_TAG }}" --draft
           echo "::error::الإصدار ${{ env.REL_TAG }} رجع draft — مش منشور لحد ما يتصلح"
+          # ممنوع version.json يفضل بيعلن نسخة لينكها 404 — ده بيعمل «الحزمة خاطئة» عند المستخدم.
+          python3 - <<'PY'
+          import json, os, re, base64, urllib.request
+
+          repo = os.environ["REPO"]; tag = os.environ["REL_TAG"]; tok = os.environ["GH_TOKEN"]
+
+          def api(url, data=None, method=None):
+              req = urllib.request.Request(url, data=data, method=method,
+                                           headers={"Authorization": "Bearer " + tok,
+                                                    "Accept": "application/vnd.github+json",
+                                                    "Content-Type": "application/json"})
+              return json.load(urllib.request.urlopen(req))
+
+          rels = api("https://api.github.com/repos/%s/releases?per_page=40" % repo)
+          good = [r for r in rels if not r["draft"] and r["tag_name"] != tag
+                  and any(a["name"].endswith(".apk") and a["state"] == "uploaded" for a in r["assets"])]
+          if not good:
+              print("::error::مفيش إصدار منشور سليم نرجّع الفيد ليه")
+              raise SystemExit(1)
+          r = good[0]
+          apk = [a for a in r["assets"] if a["name"].endswith(".apk") and a["state"] == "uploaded"][0]
+          m = re.match(r"v(.+)-vc(\d+)$", r["tag_name"])
+          ver, code = (m.group(1), int(m.group(2))) if m else (r["tag_name"], 0)
+          cur = api("https://api.github.com/repos/%s/contents/version.json" % repo)
+          d = json.loads(base64.b64decode(cur["content"]))
+          sha = (apk.get("digest") or "").replace("sha256:", "") or d.get("sha256", "")
+          d.update({"version": ver, "versionCode": code, "versionName": ver,
+                    "url": apk["browser_download_url"], "apkUrl": apk["browser_download_url"],
+                    "size": apk["size"], "sizeBytes": apk["size"], "sha256": sha})
+          body = json.dumps({"message": "version.json -> %s (رجوع بعد رفض %s)" % (ver, tag),
+                             "content": base64.b64encode(json.dumps(d, ensure_ascii=False, indent=2).encode()).decode(),
+                             "sha": cur["sha"]}).encode()
+          out = api("https://api.github.com/repos/%s/contents/version.json" % repo, data=body, method="PUT")
+          print("::error::الفيد رجع لـ%s — commit %s" % (ver, out["commit"]["sha"]))
+          PY
