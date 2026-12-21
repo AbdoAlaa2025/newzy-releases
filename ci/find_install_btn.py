@@ -2,7 +2,7 @@
 """يلاقي زرار التثبيت في XML بتاع uiautomator ويطبع مركزه 'x y'."""
 import re, sys, xml.etree.ElementTree as ET
 
-WANT = ('تثبيت', 'تحديث', 'install', 'update', 'تم')
+WANT = ('تثبيت', 'تحديث', 'install', 'update', 'انتظار', 'wait')
 
 def main(path):
     try:
