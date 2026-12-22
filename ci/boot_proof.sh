@@ -32,6 +32,16 @@ net_probe() {
   adb shell "timeout 25 toybox wget -O /dev/null '$PROBE_URL' 2>&1 | tail -3" 2>&1 | tail -4 || true
 }
 
+
+# — لوج النظام الكامل: قتل العملية / نفاد ذاكرة / ANR
+sys_probe() {
+  adb logcat -d > syslog.txt 2>/dev/null || true
+  echo "SYS_FATAL=$(grep -c 'FATAL EXCEPTION' syslog.txt 2>/dev/null || echo 0)"
+  echo "SYS_LMK=$(grep -c 'lowmemorykiller\|lmkd' syslog.txt 2>/dev/null || echo 0)"
+  echo "SYS_ANR=$(grep -c 'ANR in' syslog.txt 2>/dev/null || echo 0)"
+  grep -E 'FATAL EXCEPTION|lowmemorykiller|lmkd|ANR in' syslog.txt 2>/dev/null | tail -12 || true
+}
+
 echo "— فتح اللعبة"
 adb shell monkey -p "$PKG" -c android.intent.category.LAUNCHER 1 >/dev/null 2>&1 || true
 sleep 8
@@ -56,6 +66,7 @@ for i in $(seq 1 12); do
 done
 
 adb logcat -d > logcat.txt 2>/dev/null || true
+sys_probe
 grep -E 'BOOT_STEP|BOOT done|BOOT_UPDATE|FIRST_RUN' logcat.txt > boot-log.txt 2>/dev/null || true
 cat boot-log.txt || true
 adb exec-out screencap -p > boot-final.png || true
