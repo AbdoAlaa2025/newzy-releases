@@ -1,22 +1,24 @@
 {
-  "version": "0.9.124",
-  "versionCode": 168,
-  "url": "https://github.com/AbdoAlaa2025/newzy-releases/releases/download/v0.9.124-vc168/newzy-life-0.9.124.apk",
-  "sha256": "2b2a717df44f2bd54245e34089352d185beb8765d9117c011c16fdf016d1088a",
-  "size": 133549933,
+  "version": "0.9.125",
+  "versionCode": 169,
+  "url": "https://github.com/AbdoAlaa2025/newzy-releases/releases/download/v0.9.125-vc169/newzy-life-0.9.125.apk",
+  "sha256": "17d0d208d892730e025d9dfb05e2a07802b136fe672415387691ce82a444fec2",
+  "size": 133551225,
   "notes": "ar",
-  "versionName": "0.9.124",
-  "sizeBytes": 133549933,
+  "versionName": "0.9.125",
+  "sizeBytes": 133551225,
   "releasedAt": "2026-12-22",
   "notes_ar": {
     "ar": [
-      "0.9.124 — سطر الإصدار بقى 36 فعلًا",
-      "«الإصدار 0.9.124» مقاسه 36px مقاس على الرندر (كان 26)، وأبيض أوضح، وبينه وبين اللودر 42px",
-      "ده تصحيح لـ0.9.123 اللي التغيير ما اتطبّقش فيه على الملف المبني",
-      "الباقي زي ما هو: طبق 2400×1080 والنص في مستطيلات المالك"
+      "0.9.125 — سبيك v4 مطبّق على شاشة 2027",
+      "«2027» بقى بتدرّج السبيك #FFFFFF → #FFE27A → #FF9A3D",
+      "تراك اللودر #3B1173، الشريط 6px (مكافئ 5px على 1920)، وشريحة لمّاعة 1.6s مربوطة بالتحميل الحقيقي",
+      "البلاطة هي ملف Drive الرسمي 15-newzy-2400x1080.png (البصمة متطابقة)",
+      "التباين مقاس على الرندر: الاسم 5.69:1 · التحية 7.28:1 · 2027 8.84:1 على حده الغامق",
+      "مراكز الحبر على 2400×1080: الاسم -2px · 2027 0 · التحية -2.5 · اللودر 0"
     ]
   },
-  "apkUrl": "https://github.com/AbdoAlaa2025/newzy-releases/releases/download/v0.9.124-vc168/newzy-life-0.9.124.apk",
-  "publishedAt": "2026-12-22T12:43:32.714462+00:00",
-  "notes_en": "0.9.124 — version line is really 36px now\n- \"الإصدار 0.9.124\" font 26 -> 36 (measured 36px tall on the 2400x1080 render), brighter, sits 42px below the loader\n- Corrects 0.9.123, where the size change had not applied to the built file\n- Everything else unchanged: 2400x1080 plate, text in the owner's pixel rectangles"
+  "apkUrl": "https://github.com/AbdoAlaa2025/newzy-releases/releases/download/v0.9.125-vc169/newzy-life-0.9.125.apk",
+  "publishedAt": "2026-12-22T13:04:23.770600+00:00",
+  "notes_en": "0.9.125 — spec v4 applied to the 2027 boot screen\n- \"2027\" now uses the spec gradient #FFFFFF -> #FFE27A -> #FF9A3D (was a single colour)\n- Loader track #3B1173, 6px bar (5px at 1920), with a 1.6s shine tied to real progress\n- Plate is the official Drive file 15-newzy-2400x1080.png (sha256 verified)\n- Contrast measured on the render: name 5.69:1, greeting 7.28:1, 2027 8.84:1 against its dark edge\n- Ink centres on the 2400x1080 frame: name -2px, 2027 0px, greeting -2.5px, loader 0px"
 }
