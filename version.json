@@ -1,18 +1,18 @@
 {
-  "version": "0.9.118",
-  "versionCode": 162,
-  "url": "https://github.com/AbdoAlaa2025/newzy-releases/releases/download/v0.9.118-vc162/newzy-life-0.9.118.apk",
-  "sha256": "62cfb05c1e8bccd19c586b2626457d2b5d0ea0307cba5caf172c27281eafc966",
-  "size": 129436239,
-  "notes": "شاشة الدخول بثيم 2027: «نيو زي» و«2027» و«سنة جديدة سعيدة» بلون ذهبي على خلفية بنفسجية غامقة، وشريط التحميل بقى سماوي.\nمفيش تغيير في اللعب ولا في وقت فتح التطبيق.",
-  "versionName": "0.9.118",
-  "sizeBytes": 129436239,
+  "version": "0.9.119",
+  "versionCode": 163,
+  "url": "https://github.com/AbdoAlaa2025/newzy-releases/releases/download/v0.9.119-vc163/newzy-life-0.9.119.apk",
+  "sha256": "ebc2c523557761b8e26216a2b4cb80f446f6703822b6ae13717cc25f44f47ec5",
+  "size": 129437119,
+  "notes": "شاشة الدخول بثيم 2027: «نيو زي» و«2027» و«سنة جديدة سعيدة» بمقاسات الموك-أب المعتمد، وتغميق ناعم ورا النص عشان يتقرأ.\nشريط التحميل بقى خط رفيع سماوي، ومفيش تغيير في اللعب ولا في وقت الفتح.",
+  "versionName": "0.9.119",
+  "sizeBytes": 129437119,
   "releasedAt": "2026-12-22",
   "notes_ar": [
-    "شاشة الدخول بثيم 2027: «نيو زي» و«2027» و«سنة جديدة سعيدة» بلون ذهبي على خلفية بنفسجية غامقة، وشريط التحميل بقى سماوي.",
-    "مفيش تغيير في اللعب ولا في وقت فتح التطبيق."
+    "شاشة الدخول بثيم 2027: «نيو زي» و«2027» و«سنة جديدة سعيدة» بمقاسات الموك-أب المعتمد، وتغميق ناعم ورا النص عشان يتقرأ.",
+    "شريط التحميل بقى خط رفيع سماوي، ومفيش تغيير في اللعب ولا في وقت الفتح."
   ],
-  "apkUrl": "https://github.com/AbdoAlaa2025/newzy-releases/releases/download/v0.9.118-vc162/newzy-life-0.9.118.apk",
-  "publishedAt": "2026-12-22T11:58:20.728829+00:00",
-  "notes_en": "Newzy Life 0.9.118\n\n2027 theme on the boot screen: name, 2027 and the greeting in the approved palette, cyan loading bar. No gameplay change, no extra startup time."
+  "apkUrl": "https://github.com/AbdoAlaa2025/newzy-releases/releases/download/v0.9.119-vc163/newzy-life-0.9.119.apk",
+  "publishedAt": "2026-12-22T12:04:59.308548+00:00",
+  "notes_en": "Newzy Life 0.9.119\n\n2027 boot screen at the approved mockup sizes, with a soft scrim behind the text for contrast and a thin cyan loading line."
 }
