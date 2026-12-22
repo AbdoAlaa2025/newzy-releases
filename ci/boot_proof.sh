@@ -178,7 +178,7 @@ if [ "${UPDATE_CYCLE:-0}" = "1" ]; then
       sleep 3
       echo "=== بعد الدوسة ==="
       adb logcat -d 2>/dev/null | grep -E "UPD_PATH|UPD_SAY|NewzyInstall" | tail -10 || true
-      for i in $(seq 1 72); do
+      for i in $(seq 1 150); do
         sleep 5
         adb exec-out screencap -p > "dl-$i.png" || true
         FOC=$(adb shell dumpsys window 2>/dev/null | grep mCurrentFocus | tr -d '\r')
