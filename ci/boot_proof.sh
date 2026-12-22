@@ -173,7 +173,11 @@ if [ "${UPDATE_CYCLE:-0}" = "1" ]; then
     # الزرار الأساسي الوردي — بنلاقيه بالبكسل مش بالإحداثيات
     echo "PINK_BUTTON=$COORD"
     if [ "$COORD" != "0 0" ]; then
+      adb logcat -c || true
       adb shell input tap $COORD || true
+      sleep 3
+      echo "=== بعد الدوسة ==="
+      adb logcat -d 2>/dev/null | grep -E "UPD_PATH|UPD_SAY|NewzyInstall" | tail -10 || true
       for i in $(seq 1 24); do
         sleep 5
         adb exec-out screencap -p > "dl-$i.png" || true
