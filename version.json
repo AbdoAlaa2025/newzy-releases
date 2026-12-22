@@ -1,24 +1,23 @@
 {
-  "version": "0.9.126",
-  "versionCode": 170,
-  "url": "https://github.com/AbdoAlaa2025/newzy-releases/releases/download/v0.9.126-vc170/newzy-life-0.9.126.apk",
-  "sha256": "457506c25027a39b77c20ee3ed22cc278a6e2b23fb4221100e717f27b4f648e0",
-  "size": 133556649,
+  "version": "0.9.127",
+  "versionCode": 171,
+  "url": "https://github.com/AbdoAlaa2025/newzy-releases/releases/download/v0.9.127-vc171/newzy-life-0.9.127.apk",
+  "sha256": "b8d6021d289b92b9776ca1b9009853ba8eba130f872374545069336fe09766c8",
+  "size": 133557421,
   "notes": "ar",
-  "versionName": "0.9.126",
-  "sizeBytes": 133556649,
+  "versionName": "0.9.127",
+  "sizeBytes": 133557421,
   "releasedAt": "2026-12-22",
   "notes_ar": {
     "ar": [
-      "0.9.126 — تنزيل التحديث جوه اللعبة اتكتب من الأول (بيفصل عطل الـ0%)",
-      "السبب المقاس على الجهاز: download_file بيقف على 0 بايت وstatus=BODY لمدة 18 دقيقة، مفيش كولباك ومفيش تايم أوت",
-      "التنزيل بقى بـHTTPClient وكتابة كل شريحة على الملف: بيتابع 302 redirect، بيقرا الهيدرز، وبيكتب كل شريحة",
-      "اتأكد محليًا: 12 ميجا في 1.8 ثانية، redirect لـrelease-assets.githubusercontent.com، HTTP 200، والطول صح",
-      "جديد: نبضة كل 5 ثواني (got/total/status) وحارس توقف دقيقتين بيرجّع اللاعب بدل ما يعلّق",
-      "كمان: تعديل 2px لمركز الاسم والتحية في شاشة البداية"
+      "0.9.127 — التنزيل بيكمّل من مكانه بدل ما يبدأ من الصفر",
+      "لو فيه ملف ناقص على الجهاز، التنزيل بيكمل منه بـRange request (HTTP 206) بدل ما يبدأ من أول وجديد",
+      "اتأكد إن السيرفر بيدعم الاستكمال على رابط الإصدار: 206 و128,551,225 بايت من عند 5,000,000",
+      "لو السيرفر تجاهل الطلب (200)، الملف بيتفرّغ والتنزيل يبدأ من الأول بنضافة",
+      "البصمة SHA-256 لسه بتتفحص قبل التثبيت، فاستكمال غلط مستحيل يتثبت"
     ]
   },
-  "apkUrl": "https://github.com/AbdoAlaa2025/newzy-releases/releases/download/v0.9.126-vc170/newzy-life-0.9.126.apk",
-  "publishedAt": "2026-12-22T14:31:01.426262+00:00",
-  "notes_en": "0.9.126 — in-app update download rewritten (fixes the 0% stall)\n- Root cause measured on device: HTTPRequest.download_file sits at 0 bytes with status=BODY for 18 minutes, no callback, no timeout\n- Download now uses HTTPClient with manual chunked writes: 302 redirect followed, headers read, each chunk written to disk\n- Verified locally: 12 MB in 1.8s, redirect to release-assets.githubusercontent.com handled, HTTP 200, correct length\n- New: heartbeat log every 5s (got/total/status) and a 2-minute stall guard that recovers instead of hanging\n- Also: 2px ink-centre nudge for the boot screen name and greeting"
+  "apkUrl": "https://github.com/AbdoAlaa2025/newzy-releases/releases/download/v0.9.127-vc171/newzy-life-0.9.127.apk",
+  "publishedAt": "2026-12-22T14:34:49.574081+00:00",
+  "notes_en": "0.9.127 — update download now resumes instead of restarting\n- If a partial APK is already on disk, the download continues from that byte (Range request, HTTP 206) instead of starting over\n- Server verified to honour Range on the release URL: 206, 128,551,225 bytes from offset 5,000,000\n- If the server ignores the range (200), the file is truncated and the download restarts cleanly\n- SHA-256 is still checked before install, so a bad resume can never install"
 }
