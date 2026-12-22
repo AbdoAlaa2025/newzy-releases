@@ -1,18 +1,18 @@
 {
-  "version": "0.9.114",
-  "versionCode": 158,
-  "url": "https://github.com/AbdoAlaa2025/newzy-releases/releases/download/v0.9.114-vc158/newzy-life-0.9.114.apk",
-  "sha256": "5ffe56c97cbd5dd7093446ba0436f80de930ea213960dbc6e0da4a116d897212",
-  "size": 129334751,
-  "notes": "مفيش تغيير في اللعب — نفس 0.9.113.\nالنسخة دي عشان نجرّب دورة التحديث من 0.9.113 اللي فيها تسجيل كل خطوة.",
-  "versionName": "0.9.114",
-  "sizeBytes": 129334751,
+  "version": "0.9.115",
+  "versionCode": 159,
+  "url": "https://github.com/AbdoAlaa2025/newzy-releases/releases/download/v0.9.115-vc159/newzy-life-0.9.115.apk",
+  "sha256": "fab33f6b47d9e74cd3715d3e4e2a6ea6d8f88252cb79ea603148576dfdce8801",
+  "size": 129336939,
+  "notes": "شريط تنزيل ثابت على شاشة البداية: بيكتب الميجا اللي نزلت من الإجمالي، وزرار «كمّل» بيقفل ويقول «بيتنزّل التحديث» لحد ما يخلص.\nولو التنزيل وقف، بيظهر «كمّل» مكان ما بدل ما يبدأ من الصفر.",
+  "versionName": "0.9.115",
+  "sizeBytes": 129336939,
   "releasedAt": "2026-12-22",
   "notes_ar": [
-    "مفيش تغيير في اللعب — نفس 0.9.113.",
-    "النسخة دي عشان نجرّب دورة التحديث من 0.9.113 اللي فيها تسجيل كل خطوة."
+    "شريط تنزيل ثابت على شاشة البداية: بيكتب الميجا اللي نزلت من الإجمالي، وزرار «كمّل» بيقفل ويقول «بيتنزّل التحديث» لحد ما يخلص.",
+    "ولو التنزيل وقف، بيظهر «كمّل» مكان ما بدل ما يبدأ من الصفر."
   ],
-  "apkUrl": "https://github.com/AbdoAlaa2025/newzy-releases/releases/download/v0.9.114-vc158/newzy-life-0.9.114.apk",
-  "publishedAt": "2026-12-22T10:39:56.360014+00:00",
-  "notes_en": "Newzy Life 0.9.114\n\nNo gameplay change: identical to 0.9.113. Released to exercise the in-app update cycle from a build that logs every step."
+  "apkUrl": "https://github.com/AbdoAlaa2025/newzy-releases/releases/download/v0.9.115-vc159/newzy-life-0.9.115.apk",
+  "publishedAt": "2026-12-22T10:58:13.554885+00:00",
+  "notes_en": "Newzy Life 0.9.115\n\nA fixed download bar on the start screen: shows MB downloaded out of total, Continue is locked and says \"Downloading update\" until it finishes, and a \"Continue\" button appears if the download stops."
 }
