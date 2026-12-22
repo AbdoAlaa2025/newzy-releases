@@ -1,24 +1,24 @@
 {
-  "version": "0.9.120",
-  "versionCode": 164,
-  "url": "https://github.com/AbdoAlaa2025/newzy-releases/releases/download/v0.9.120-vc164/newzy-life-0.9.120.apk",
-  "sha256": "d0db7f01f49654ea5bde50b0d630984c03b5d265de3dde2cc4e578dda1eb3a24",
-  "size": 129438859,
+  "version": "0.9.121",
+  "versionCode": 165,
+  "url": "https://github.com/AbdoAlaa2025/newzy-releases/releases/download/v0.9.121-vc165/newzy-life-0.9.121.apk",
+  "sha256": "caf6d0bd470dbd70e87174e317c68ac43100e4e4f2e7f04a5c670f691af46812",
+  "size": 131284441,
   "notes": "ar",
-  "versionName": "0.9.120",
-  "sizeBytes": 129438859,
+  "versionName": "0.9.121",
+  "sizeBytes": 131284441,
   "releasedAt": "2026-12-22",
   "notes_ar": {
     "ar": [
-      "0.9.120 — شاشة البداية 2027 بقت زي الموكاب بالظبط",
-      "«2027» واخد 48.7% من عرض الشاشة على 1920×1080 (كان 36.7%)، ونفس النسبة على 2400×1080",
-      "الاسم والتحية مقاسهم نسبة من ارتفاع الشاشة، فالشكل واحد على 16:9 و20:9",
-      "مفيش تراكب خلاص: الاسم و2027 والتحية واللودر كل واحد في نطاقه على المقاسين",
-      "اللودر بقى خط رفيع 3px سماوي #22D3EE (كان شريط تخين 18px رمادي-بنفسجي)",
-      "سطر الإصدار موجود، تباينه أعلى، وبعيد عن اللودر"
+      "0.9.121 — طبق ثيم 2027 الرسمي بقى خلفية شاشة البداية",
+      "الخلفية هي الطبق المعتمد (cover) — مفيش خلفية مرسومة",
+      "النص جوه مستطيلات المالك بالبكسل: الاسم 567px (المقاس 566)، «2027» 938px (938)، التحية 651px (652)",
+      "الارتفاع مش ممدود: الاسم +3.3% و2027 +1.8% والتحية +1.2% من ارتفاع المستطيل — كله جوه الـ5%",
+      "اللودر خط 3px سماوي #22D3EE من x806 لـ1113 على y988، وسطر الإصدار تحته",
+      "المسرح بيتكبّر كوحدة واحدة، فـ1920×1080 و2400×1080 نفس التركيب"
     ]
   },
-  "apkUrl": "https://github.com/AbdoAlaa2025/newzy-releases/releases/download/v0.9.120-vc164/newzy-life-0.9.120.apk",
-  "publishedAt": "2026-12-22T12:22:36.513530+00:00",
-  "notes_en": "0.9.120 — 2027 boot screen fixed to match the approved mockup\n- Year \"2027\" now 48.7% of frame width at 1920x1080 (was 36.7%), same proportions on 20:9\n- Name and greeting sized from screen height, so 2400x1080 and 1920x1080 render identically\n- No more overlap: name / 2027 / greeting / loader each own their band at both aspect ratios\n- Loader rebuilt as a true 3px cyan #22D3EE line (was an 18px grey-violet ProgressBar track)\n- Version line kept, higher contrast, clear of the loader"
+  "apkUrl": "https://github.com/AbdoAlaa2025/newzy-releases/releases/download/v0.9.121-vc165/newzy-life-0.9.121.apk",
+  "publishedAt": "2026-12-22T12:30:04.605665+00:00",
+  "notes_en": "0.9.121 — official 2027 plate is now the boot background\n- Boot screen uses the approved 2027 background plate (cover), no drawn background\n- Text placed inside the owner's exact pixel rectangles on a 1920x1080 stage:\n  name 567px wide (measured 566), \"2027\" 938px (measured 938), greeting 651px (measured 652)\n- Heights follow the same font, no stretching: name +3.3%, year +1.8%, greeting +1.2% of the target box\n- Loader: 3px cyan #22D3EE line at x806-1113, y988, with the version line below it\n- Stage scales as one unit, so 1920x1080 and 2400x1080 keep the same composition"
 }
