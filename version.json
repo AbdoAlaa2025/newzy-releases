@@ -1,17 +1,18 @@
 {
-  "version": "0.9.108",
-  "versionCode": 152,
-  "url": "https://github.com/AbdoAlaa2025/newzy-releases/releases/download/v0.9.108-vc152/newzy-life-0.9.108.apk",
-  "sha256": "8ea3d8e9f212d960d68ae68e4ed330f8769c540522c11e7265af3547811c040a",
+  "version": "0.9.109",
+  "versionCode": 153,
+  "url": "https://github.com/AbdoAlaa2025/newzy-releases/releases/download/v0.9.109-vc153/newzy-life-0.9.109.apk",
+  "sha256": "5d86ee08f6762de81295a8a1afe88d33737b9642e7c1b8e69d1863721ec1d16e",
   "size": 129462849,
-  "notes": "التحديث بقى يقولك هو واقف فين: «بينزّل» أو «محتاج تسمح للتطبيق إنه يثبّت التحديث» بزرار «افتح الصلاحية»، بدل ما الشاشة تقفل وتفضل تايه.\nولما التنزيل يخلص أو يفشل، بيعرض النتيجة والحجم بدل السكوت.",
-  "versionName": "0.9.108",
+  "notes": "مفيش تغيير في اللعب في النسخة دي — هي نفس 0.9.108 بالظبط.\nنزلناها عشان نتأكد إن دورة التحديث من جوه اللعبة بتكمل لشاشة تثبيت النظام، مش عشان نصلح حاجة.",
+  "versionName": "0.9.109",
   "sizeBytes": 129462849,
   "releasedAt": "2026-12-22",
   "notes_ar": [
-    "التحديث بقى يقولك هو واقف فين: «بينزّل» أو «محتاج تسمح للتطبيق إنه يثبّت التحديث» بزرار «افتح الصلاحية»، بدل ما الشاشة تقفل وتفضل تايه.",
-    "ولما التنزيل يخلص أو يفشل، بيعرض النتيجة والحجم بدل السكوت."
+    "مفيش تغيير في اللعب في النسخة دي — هي نفس 0.9.108 بالظبط.",
+    "نزلناها عشان نتأكد إن دورة التحديث من جوه اللعبة بتكمل لشاشة تثبيت النظام، مش عشان نصلح حاجة."
   ],
-  "apkUrl": "https://github.com/AbdoAlaa2025/newzy-releases/releases/download/v0.9.108-vc152/newzy-life-0.9.108.apk",
-  "publishedAt": "2026-12-22T08:28:33.743742+00:00"
+  "apkUrl": "https://github.com/AbdoAlaa2025/newzy-releases/releases/download/v0.9.109-vc153/newzy-life-0.9.109.apk",
+  "publishedAt": "2026-12-22T08:41:31.847599+00:00",
+  "notes_en": "Newzy Life 0.9.109\n\nNo gameplay change: identical to 0.9.108. Released to verify the in-app update cycle end to end."
 }
