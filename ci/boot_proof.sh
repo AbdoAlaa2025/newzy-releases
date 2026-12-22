@@ -277,7 +277,7 @@ if [ "${UPDATE_CYCLE:-0}" = "1" ]; then
       adb shell am start -n "$PKG/com.godot.game.GodotApp" >/dev/null 2>&1 || true
       sleep 25
       adb exec-out screencap -p > upd-new-version.png || true
-      adb logcat -d 2>/dev/null | grep -E 'BOOT_STEP|BOOT done|BOOT_UPDATE|VER' > upd-log2.txt || true
+      adb logcat -d 2>/dev/null | grep -E 'BOOT_STEP|BOOT done|BOOT_UPDATE|UPD_PATH|UPD_STREAM|UPD_SAY|install_called|UPD_DONE' > upd-log2.txt || true
       cat upd-log2.txt || true
     fi
   fi
