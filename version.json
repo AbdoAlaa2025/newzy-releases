@@ -1,18 +1,18 @@
 {
-  "version": "0.9.109",
-  "versionCode": 153,
-  "url": "https://github.com/AbdoAlaa2025/newzy-releases/releases/download/v0.9.109-vc153/newzy-life-0.9.109.apk",
-  "sha256": "5d86ee08f6762de81295a8a1afe88d33737b9642e7c1b8e69d1863721ec1d16e",
-  "size": 129462849,
-  "notes": "مفيش تغيير في اللعب في النسخة دي — هي نفس 0.9.108 بالظبط.\nنزلناها عشان نتأكد إن دورة التحديث من جوه اللعبة بتكمل لشاشة تثبيت النظام، مش عشان نصلح حاجة.",
-  "versionName": "0.9.109",
-  "sizeBytes": 129462849,
+  "version": "0.9.107",
+  "versionCode": 151,
+  "url": "https://github.com/AbdoAlaa2025/newzy-releases/releases/download/v0.9.107-vc151/newzy-life-0.9.107.apk",
+  "sha256": "e1de41f1256872858ffbf4c0e220ee37fedb185678b015900d594c20b532ec1b",
+  "size": 129443344,
+  "notes": "إصلاحات نصية: «أنت» بهمزتها في كل مواضعها، وشيلنا سطر مكرر من حوار الشخصيات، والأرقام اللاتينية في تلميح أول تشغيل، وزرار الحذف الصغير بقى × بدل رمز مش بيتعرض في الخط.\nونفس إصلاحات الأثاث والملابس والأفاتار بتاعة 0.9.106.",
+  "versionName": "0.9.107",
+  "sizeBytes": 129443344,
   "releasedAt": "2026-12-22",
   "notes_ar": [
-    "مفيش تغيير في اللعب في النسخة دي — هي نفس 0.9.108 بالظبط.",
-    "نزلناها عشان نتأكد إن دورة التحديث من جوه اللعبة بتكمل لشاشة تثبيت النظام، مش عشان نصلح حاجة."
+    "إصلاحات نصية: «أنت» بهمزتها في كل مواضعها، وشيلنا سطر مكرر من حوار الشخصيات، والأرقام اللاتينية في تلميح أول تشغيل، وزرار الحذف الصغير بقى × بدل رمز مش بيتعرض في الخط.",
+    "ونفس إصلاحات الأثاث والملابس والأفاتار بتاعة 0.9.106."
   ],
-  "apkUrl": "https://github.com/AbdoAlaa2025/newzy-releases/releases/download/v0.9.109-vc153/newzy-life-0.9.109.apk",
-  "publishedAt": "2026-12-22T08:41:31.847599+00:00",
+  "apkUrl": "https://github.com/AbdoAlaa2025/newzy-releases/releases/download/v0.9.107-vc151/newzy-life-0.9.107.apk",
+  "publishedAt": "2026-12-22T08:46:31.388604+00:00",
   "notes_en": "Newzy Life 0.9.109\n\nNo gameplay change: identical to 0.9.108. Released to verify the in-app update cycle end to end."
 }
