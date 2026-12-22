@@ -259,12 +259,15 @@ if [ "${UPDATE_CYCLE:-0}" = "1" ]; then
         adb exec-out screencap -p > upd-after-install2.png || true
       fi
       # حجم ملف التحديث اللي اللعبة نزّلته على الجهاز (لو نزّلت)
+      set +e
       for d in /sdcard/Android/data/$PKG/files /sdcard/Android/data/$PKG/files/updates; do
-        adb shell "ls -l $d 2>/dev/null" | grep -i apk | while read -r line; do echo "APK_ON_DEVICE $line"; done
+        adb shell "ls -l $d 2>/dev/null" | grep -i apk || true
       done
-      adb shell "du -a /sdcard/Android/data/$PKG 2>/dev/null | grep -i apk" | head -5
-      VC=$(adb shell dumpsys package "$PKG" 2>/dev/null | grep -m1 versionCode | tr -d '\r' || true)
-      echo "INSTALLED_$VC"
+      adb shell "du -a /sdcard/Android/data/$PKG 2>/dev/null" | grep -i apk | head -5 || true
+      VC=$(adb shell dumpsys package "$PKG" 2>/dev/null | grep -m1 versionCode | tr -d '\r')
+      echo "INSTALLED_VERSION_CODE=$VC"
+      adb shell pm dump "$PKG" 2>/dev/null | grep -m1 versionName || true
+      set -e
       adb shell am start -n "$PKG/com.godot.game.GodotApp" >/dev/null 2>&1 || true
       sleep 25
       adb exec-out screencap -p > upd-new-version.png || true
