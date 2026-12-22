@@ -43,9 +43,20 @@ sys_probe() {
 }
 
 echo "— فتح اللعبة"
-adb shell monkey -p "$PKG" -c android.intent.category.LAUNCHER 1 >/dev/null 2>&1 || true
-sleep 8
-adb shell pidof "$PKG" || { echo "::error::العملية مش شغالة"; exit 1; }
+APP_UP=0
+for try in 1 2 3 4 5; do
+  adb shell monkey -p "$PKG" -c android.intent.category.LAUNCHER 1 >/dev/null 2>&1 || true
+  adb shell am start -n "$PKG/com.godot.game.GodotApp" >/dev/null 2>&1 || true
+  sleep 10
+  if adb shell pidof "$PKG" >/dev/null 2>&1; then
+    echo "APP_PID=$(adb shell pidof "$PKG" | tr -d '\r') after ${try}x10s"
+    APP_UP=1
+    break
+  fi
+  echo "app_start_try_${try}: مش شغالة لسه"
+  dismiss_anr
+done
+[ "$APP_UP" = "1" ] || { echo "::error::العملية مش شغالة"; exit 1; }
 
 echo "— سطر الإصدار اللي التطبيق شايفه"
 adb logcat -c || true
