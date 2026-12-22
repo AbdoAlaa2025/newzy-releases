@@ -1,18 +1,18 @@
 {
-  "version": "0.9.112",
-  "versionCode": 156,
-  "url": "https://github.com/AbdoAlaa2025/newzy-releases/releases/download/v0.9.112-vc156/newzy-life-0.9.112.apk",
-  "sha256": "65652423ac81588b984ed2e5ffbf9d47bc778035e7a8fe9a12cdd1feb96b77d9",
-  "size": 171984651,
-  "notes": "مفيش تغيير في اللعب.\nضفنا تسجيل لتشخيص التحديث: بيسجّل لما تدوس على زرار التحديث، وبعدها كل خطوة بتنزّل أو تثبّت.",
-  "versionName": "0.9.112",
-  "sizeBytes": 171984651,
+  "version": "0.9.113",
+  "versionCode": 157,
+  "url": "https://github.com/AbdoAlaa2025/newzy-releases/releases/download/v0.9.113-vc157/newzy-life-0.9.113.apk",
+  "sha256": "6e63f2cb59899771898d757e204d24d969db614541ef231851c212866278ca92",
+  "size": 129334751,
+  "notes": "حجم التحديث رجع 129 ميجا بدل 172 — عشان ينزّل على نت الموبايل.\nوزوّدنا وقت التنزيل لحد 10 دقايق، ولو فشل بيسجّل السبب بدل ما يسكت.",
+  "versionName": "0.9.113",
+  "sizeBytes": 129334751,
   "releasedAt": "2026-12-22",
   "notes_ar": [
-    "مفيش تغيير في اللعب.",
-    "ضفنا تسجيل لتشخيص التحديث: بيسجّل لما تدوس على زرار التحديث، وبعدها كل خطوة بتنزّل أو تثبّت."
+    "حجم التحديث رجع 129 ميجا بدل 172 — عشان ينزّل على نت الموبايل.",
+    "وزوّدنا وقت التنزيل لحد 10 دقايق، ولو فشل بيسجّل السبب بدل ما يسكت."
   ],
-  "apkUrl": "https://github.com/AbdoAlaa2025/newzy-releases/releases/download/v0.9.112-vc156/newzy-life-0.9.112.apk",
-  "publishedAt": "2026-12-22T09:32:55.660678+00:00",
-  "notes_en": "Newzy Life 0.9.112\n\nNo gameplay change. Adds update diagnostics: logs the button press and every step of download and install."
+  "apkUrl": "https://github.com/AbdoAlaa2025/newzy-releases/releases/download/v0.9.113-vc157/newzy-life-0.9.113.apk",
+  "publishedAt": "2026-12-22T10:23:15.245774+00:00",
+  "notes_en": "Newzy Life 0.9.113\n\nDownload size back to 129 MB (was 172). Download timeout raised to 10 minutes, and a failed download now logs its reason."
 }
