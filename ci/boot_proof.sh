@@ -245,8 +245,18 @@ if [ "${UPDATE_CYCLE:-0}" = "1" ]; then
       echo "INSTALL_BTN=$INSTALL"
       if [ -n "$INSTALL" ]; then
         adb shell input tap $INSTALL || true
-        sleep 20
+        sleep 8
         adb exec-out screencap -p > upd-after-install.png || true
+        # بعد الدوسة: نستنى التثبيت يخلص (الشاشة بتقفل) لحد 3 دقايق
+        for k in $(seq 1 36); do
+          FOC2=$(adb shell dumpsys window 2>/dev/null | grep mCurrentFocus | tr -d '\r' || true)
+          case "$FOC2" in
+            *packageinstaller*) sleep 5 ;;
+            *) echo "installer_closed after ${k}x5s: $FOC2"; break ;;
+          esac
+        done
+        sleep 5
+        adb exec-out screencap -p > upd-after-install2.png || true
       fi
       # حجم ملف التحديث اللي اللعبة نزّلته على الجهاز (لو نزّلت)
       for d in /sdcard/Android/data/$PKG/files /sdcard/Android/data/$PKG/files/updates; do
