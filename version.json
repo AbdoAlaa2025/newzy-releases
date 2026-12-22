@@ -1,24 +1,24 @@
 {
-  "version": "0.9.125",
-  "versionCode": 169,
-  "url": "https://github.com/AbdoAlaa2025/newzy-releases/releases/download/v0.9.125-vc169/newzy-life-0.9.125.apk",
-  "sha256": "17d0d208d892730e025d9dfb05e2a07802b136fe672415387691ce82a444fec2",
-  "size": 133551225,
+  "version": "0.9.126",
+  "versionCode": 170,
+  "url": "https://github.com/AbdoAlaa2025/newzy-releases/releases/download/v0.9.126-vc170/newzy-life-0.9.126.apk",
+  "sha256": "457506c25027a39b77c20ee3ed22cc278a6e2b23fb4221100e717f27b4f648e0",
+  "size": 133556649,
   "notes": "ar",
-  "versionName": "0.9.125",
-  "sizeBytes": 133551225,
+  "versionName": "0.9.126",
+  "sizeBytes": 133556649,
   "releasedAt": "2026-12-22",
   "notes_ar": {
     "ar": [
-      "0.9.125 — سبيك v4 مطبّق على شاشة 2027",
-      "«2027» بقى بتدرّج السبيك #FFFFFF → #FFE27A → #FF9A3D",
-      "تراك اللودر #3B1173، الشريط 6px (مكافئ 5px على 1920)، وشريحة لمّاعة 1.6s مربوطة بالتحميل الحقيقي",
-      "البلاطة هي ملف Drive الرسمي 15-newzy-2400x1080.png (البصمة متطابقة)",
-      "التباين مقاس على الرندر: الاسم 5.69:1 · التحية 7.28:1 · 2027 8.84:1 على حده الغامق",
-      "مراكز الحبر على 2400×1080: الاسم -2px · 2027 0 · التحية -2.5 · اللودر 0"
+      "0.9.126 — تنزيل التحديث جوه اللعبة اتكتب من الأول (بيفصل عطل الـ0%)",
+      "السبب المقاس على الجهاز: download_file بيقف على 0 بايت وstatus=BODY لمدة 18 دقيقة، مفيش كولباك ومفيش تايم أوت",
+      "التنزيل بقى بـHTTPClient وكتابة كل شريحة على الملف: بيتابع 302 redirect، بيقرا الهيدرز، وبيكتب كل شريحة",
+      "اتأكد محليًا: 12 ميجا في 1.8 ثانية، redirect لـrelease-assets.githubusercontent.com، HTTP 200، والطول صح",
+      "جديد: نبضة كل 5 ثواني (got/total/status) وحارس توقف دقيقتين بيرجّع اللاعب بدل ما يعلّق",
+      "كمان: تعديل 2px لمركز الاسم والتحية في شاشة البداية"
     ]
   },
-  "apkUrl": "https://github.com/AbdoAlaa2025/newzy-releases/releases/download/v0.9.125-vc169/newzy-life-0.9.125.apk",
-  "publishedAt": "2026-12-22T13:04:23.770600+00:00",
-  "notes_en": "0.9.125 — spec v4 applied to the 2027 boot screen\n- \"2027\" now uses the spec gradient #FFFFFF -> #FFE27A -> #FF9A3D (was a single colour)\n- Loader track #3B1173, 6px bar (5px at 1920), with a 1.6s shine tied to real progress\n- Plate is the official Drive file 15-newzy-2400x1080.png (sha256 verified)\n- Contrast measured on the render: name 5.69:1, greeting 7.28:1, 2027 8.84:1 against its dark edge\n- Ink centres on the 2400x1080 frame: name -2px, 2027 0px, greeting -2.5px, loader 0px"
+  "apkUrl": "https://github.com/AbdoAlaa2025/newzy-releases/releases/download/v0.9.126-vc170/newzy-life-0.9.126.apk",
+  "publishedAt": "2026-12-22T14:31:01.426262+00:00",
+  "notes_en": "0.9.126 — in-app update download rewritten (fixes the 0% stall)\n- Root cause measured on device: HTTPRequest.download_file sits at 0 bytes with status=BODY for 18 minutes, no callback, no timeout\n- Download now uses HTTPClient with manual chunked writes: 302 redirect followed, headers read, each chunk written to disk\n- Verified locally: 12 MB in 1.8s, redirect to release-assets.githubusercontent.com handled, HTTP 200, correct length\n- New: heartbeat log every 5s (got/total/status) and a 2-minute stall guard that recovers instead of hanging\n- Also: 2px ink-centre nudge for the boot screen name and greeting"
 }
