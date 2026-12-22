@@ -257,6 +257,12 @@ if [ "${UPDATE_CYCLE:-0}" = "1" ]; then
         done
         sleep 5
         adb exec-out screencap -p > upd-after-install2.png || true
+        # لو ظهر «App installed» فيه زرار Open — ندوسه عشان اللعبة تفتح بالإصدار الجديد
+        adb shell uiautomator dump /sdcard/ui3.xml >/dev/null 2>&1 || true
+        adb pull /sdcard/ui3.xml ui3.xml >/dev/null 2>&1 || true
+        OPEN=$(python3 ci/find_install_btn.py ui3.xml 2>/dev/null || echo "")
+        echo "OPEN_BTN=$OPEN"
+        if [ -n "$OPEN" ]; then adb shell input tap $OPEN || true; sleep 10; fi
       fi
       # حجم ملف التحديث اللي اللعبة نزّلته على الجهاز (لو نزّلت)
       set +e

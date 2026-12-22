@@ -8,7 +8,7 @@ import re
 import sys
 import xml.etree.ElementTree as ET
 
-WANT = ('تثبيت', 'تحديث', 'install', 'update')
+WANT = ('تثبيت', 'تحديث', 'install', 'update', 'open', 'فتح')
 SKIP = ('cancel', 'إلغاء', 'الغاء')
 
 
