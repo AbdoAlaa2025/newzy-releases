@@ -1,23 +1,21 @@
 {
-  "version": "0.9.128",
-  "versionCode": 172,
-  "url": "https://github.com/AbdoAlaa2025/newzy-releases/releases/download/v0.9.128-vc172/newzy-life-0.9.128.apk",
-  "sha256": "a6a9a69cb07de951cbde97ce25a2f5124f6b44a5dbf5d82261d37311cb23dced",
-  "size": 133558069,
+  "version": "0.9.129",
+  "versionCode": 173,
+  "url": "https://github.com/AbdoAlaa2025/newzy-releases/releases/download/v0.9.129-vc173/newzy-life-0.9.129.apk",
+  "sha256": "67f0791c3401cff186eaf436c80fc6fb48dbfe0fa58f053077073222da25370b",
+  "size": 133558233,
   "notes": "ar",
-  "versionName": "0.9.128",
-  "sizeBytes": 133558069,
+  "versionName": "0.9.129",
+  "sizeBytes": 133558233,
   "releasedAt": "2026-12-22",
   "notes_ar": {
     "ar": [
-      "0.9.128 — تنزيل التحديث بيكمل ويثبت",
-      "اتصلح اكتشاف الإتمام: الاتصال بيخلص على CONNECTED (5) مش DISCONNECTED، فتنزيل 133 ميجا كان بيتحسب «واقف» وهو خلص",
-      "الإتمام بقى بالبايتات (got >= total)، واتأكد على الملف الكامل: 133,557,421 بايت في 14.6 ثانية",
-      "دليل من المحاكي: النبضة اشتغلت من 6.5 ميجا لحد 133,557,421 من غير أي توقف",
-      "is_downloading/dl_got/dl_total بقوا شايفين التنزيل بالتقطير فصندوق التقدّم بيشتغل"
+      "0.9.129 — زرار «كمّل» مبقاش يعلّق بعد تنزيل التحديث",
+      "بعد ما التنزيل يخلص أو يقف، زرار «كمّل من حيث ما وقفت» بيرجع شغال بدل ما يفضل مكتوب «بيتنزّل التحديث…» للأبد",
+      "جواه إصلاح 0.9.128: التنزيل بيتقاس بالبايتات، فتنزيل 133 ميجا كامل بيتحسب خلص (مثبت على المحاكي مرتين: 133,557,421 و133,558,069 بايت)"
     ]
   },
-  "apkUrl": "https://github.com/AbdoAlaa2025/newzy-releases/releases/download/v0.9.128-vc172/newzy-life-0.9.128.apk",
-  "publishedAt": "2026-12-22T15:30:57.711082+00:00",
-  "notes_en": "0.9.128 — update download completes and installs\n- Fixed completion detection: the transfer ends in CONNECTED (5), not DISCONNECTED, so a finished 133 MB download was being reported as a stall\n- Completion is now measured by bytes (got >= total), verified on the full file: 133,557,421 bytes in 14.6s\n- Proof from the emulator run: heartbeats ran from 6.5 MB to 133,557,421 with no stall\n- is_downloading / dl_got / dl_total now report the streamed download so the progress box works"
+  "apkUrl": "https://github.com/AbdoAlaa2025/newzy-releases/releases/download/v0.9.129-vc173/newzy-life-0.9.129.apk",
+  "publishedAt": "2026-12-22T16:16:04.722115+00:00",
+  "notes_en": "0.9.129 — the continue button no longer stays stuck after an update download\n- After the download finishes or fails, \"Continue\" comes back enabled instead of showing \"Downloading update…\" forever\n- Includes the 0.9.128 fix: the update download is measured by bytes, so a finished 133 MB download counts as done (verified on the emulator twice: 133,557,421 and 133,558,069 bytes received)"
 }
