@@ -4,13 +4,13 @@
   "url": "https://github.com/AbdoAlaa2025/newzy-releases/releases/download/v0.9.107-vc151/newzy-life-0.9.107.apk",
   "sha256": "e1de41f1256872858ffbf4c0e220ee37fedb185678b015900d594c20b532ec1b",
   "size": 129443344,
-  "notes": "Newzy Life 0.9.107\n\nText fixes: \"أنت\" written with its hamza everywhere it appears, removed a duplicate line in character dialogue, Latin digits in the first-run hint, and the small delete button now uses × instead of a symbol the font can drop.\n\nSame furniture, clothing and avatar fixes as 0.9.106.",
+  "notes": "إصلاحات نصية: «أنت» بهمزتها في كل مواضعها، وشيلنا سطر مكرر من حوار الشخصيات، والأرقام اللاتينية في تلميح أول تشغيل، وزرار الحذف الصغير بقى × بدل رمز مش بيتعرض في الخط.\nونفس إصلاحات الأثاث والملابس والأفاتار بتاعة 0.9.106.",
   "versionName": "0.9.107",
   "sizeBytes": 129443344,
   "releasedAt": "2026-12-21",
   "notes_ar": [
-    "تصليح نصوص: «أنت» بهمزتها في كل مكان ظاهر، شيل تكرار في كلام الكراكترز، أرقام لاتينية في تلميح أول تشغيل، وزر المسح بقى × بدل رمز ممكن الخط ميرسمهوش.",
-    "نفس تصليحات العفش واللبس والأفاتار اللي في 0.9.106."
+    "إصلاحات نصية: «أنت» بهمزتها في كل مواضعها، وشيلنا سطر مكرر من حوار الشخصيات، والأرقام اللاتينية في تلميح أول تشغيل، وزرار الحذف الصغير بقى × بدل رمز مش بيتعرض في الخط.",
+    "ونفس إصلاحات الأثاث والملابس والأفاتار بتاعة 0.9.106."
   ],
   "apkUrl": "https://github.com/AbdoAlaa2025/newzy-releases/releases/download/v0.9.107-vc151/newzy-life-0.9.107.apk",
   "publishedAt": "2026-12-21T20:40:08.030432+00:00"
