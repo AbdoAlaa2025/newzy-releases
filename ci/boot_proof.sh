@@ -1,6 +1,7 @@
 #!/bin/bash
 # دليل من الملف نفسه: بنثبّت نسخة أقدم، بنفتح اللعبة، وبنسيب التحديث الحقيقي يظهر، وبعدين نصوّر.
 set -euo pipefail
+PROBE_URL="${PROBE_URL:-https://github.com/AbdoAlaa2025/newzy-releases/releases/download/v0.9.125-vc169/newzy-life-0.9.125.apk}"
 echo "— تثبيت النسخة القديمة"
 adb install -r app.apk
 adb shell pm list packages | grep -F "$PKG" || { echo "::error::الحزمة مش متسطبة"; exit 1; }
@@ -20,6 +21,17 @@ dismiss_anr() {
   fi
 }
 
+
+net_probe() {
+  echo "— فحص الشبكة للـCDN من جوه المحاكي"
+  adb shell 'ping -c1 -W2 github.com' 2>&1 | tail -2 || true
+  adb shell 'ping -c1 -W2 objects.githubusercontent.com' 2>&1 | tail -2 || true
+  echo "NET_HEAD_START"
+  adb shell "timeout 25 toybox wget -S -O /dev/null '$PROBE_URL' 2>&1 | head -14" 2>&1 | head -16 || true
+  echo "NET_HEAD_END"
+  adb shell "timeout 25 toybox wget -O /dev/null '$PROBE_URL' 2>&1 | tail -3" 2>&1 | tail -4 || true
+}
+
 echo "— فتح اللعبة"
 adb shell monkey -p "$PKG" -c android.intent.category.LAUNCHER 1 >/dev/null 2>&1 || true
 sleep 8
@@ -29,6 +41,7 @@ echo "— سطر الإصدار اللي التطبيق شايفه"
 adb logcat -c || true
 sleep 2
 
+if [ "${UPDATE_CYCLE:-0}" = "1" ]; then net_probe; fi
 echo "— نستنى شاشة التحميل + فحص التحديث"
 for i in $(seq 1 12); do
   sleep 5
