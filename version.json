@@ -1,18 +1,18 @@
 {
-  "version": "0.9.117",
-  "versionCode": 161,
-  "url": "https://github.com/AbdoAlaa2025/newzy-releases/releases/download/v0.9.117-vc161/newzy-life-0.9.117.apk",
-  "sha256": "81899a95551b86c49d2ed8257cccade371da4322f3ae5ad4b1d4dff32c293949",
-  "size": 129337227,
-  "notes": "شريط التنزيل على شاشة البداية بقى يطبع التقدّم في اللوج كل 10%، عشان نعرف التنزيل ماشي ولا واقف.\nمفيش تغيير في اللعب.",
-  "versionName": "0.9.117",
-  "sizeBytes": 129337227,
+  "version": "0.9.118",
+  "versionCode": 162,
+  "url": "https://github.com/AbdoAlaa2025/newzy-releases/releases/download/v0.9.118-vc162/newzy-life-0.9.118.apk",
+  "sha256": "62cfb05c1e8bccd19c586b2626457d2b5d0ea0307cba5caf172c27281eafc966",
+  "size": 129436239,
+  "notes": "شاشة الدخول بثيم 2027: «نيو زي» و«2027» و«سنة جديدة سعيدة» بلون ذهبي على خلفية بنفسجية غامقة، وشريط التحميل بقى سماوي.\nمفيش تغيير في اللعب ولا في وقت فتح التطبيق.",
+  "versionName": "0.9.118",
+  "sizeBytes": 129436239,
   "releasedAt": "2026-12-22",
   "notes_ar": [
-    "شريط التنزيل على شاشة البداية بقى يطبع التقدّم في اللوج كل 10%، عشان نعرف التنزيل ماشي ولا واقف.",
-    "مفيش تغيير في اللعب."
+    "شاشة الدخول بثيم 2027: «نيو زي» و«2027» و«سنة جديدة سعيدة» بلون ذهبي على خلفية بنفسجية غامقة، وشريط التحميل بقى سماوي.",
+    "مفيش تغيير في اللعب ولا في وقت فتح التطبيق."
   ],
-  "apkUrl": "https://github.com/AbdoAlaa2025/newzy-releases/releases/download/v0.9.117-vc161/newzy-life-0.9.117.apk",
-  "publishedAt": "2026-12-22T11:26:26.184444+00:00",
-  "notes_en": "Newzy Life 0.9.117\n\nDownload progress is now logged every 10% so a stalled download is visible. No gameplay change."
+  "apkUrl": "https://github.com/AbdoAlaa2025/newzy-releases/releases/download/v0.9.118-vc162/newzy-life-0.9.118.apk",
+  "publishedAt": "2026-12-22T11:58:20.728829+00:00",
+  "notes_en": "Newzy Life 0.9.118\n\n2027 theme on the boot screen: name, 2027 and the greeting in the approved palette, cyan loading bar. No gameplay change, no extra startup time."
 }
