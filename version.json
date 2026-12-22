@@ -1,18 +1,24 @@
 {
-  "version": "0.9.119",
-  "versionCode": 163,
-  "url": "https://github.com/AbdoAlaa2025/newzy-releases/releases/download/v0.9.119-vc163/newzy-life-0.9.119.apk",
-  "sha256": "ebc2c523557761b8e26216a2b4cb80f446f6703822b6ae13717cc25f44f47ec5",
-  "size": 129437119,
-  "notes": "شاشة الدخول بثيم 2027: «نيو زي» و«2027» و«سنة جديدة سعيدة» بمقاسات الموك-أب المعتمد، وتغميق ناعم ورا النص عشان يتقرأ.\nشريط التحميل بقى خط رفيع سماوي، ومفيش تغيير في اللعب ولا في وقت الفتح.",
-  "versionName": "0.9.119",
-  "sizeBytes": 129437119,
+  "version": "0.9.120",
+  "versionCode": 164,
+  "url": "https://github.com/AbdoAlaa2025/newzy-releases/releases/download/v0.9.120-vc164/newzy-life-0.9.120.apk",
+  "sha256": "d0db7f01f49654ea5bde50b0d630984c03b5d265de3dde2cc4e578dda1eb3a24",
+  "size": 129438859,
+  "notes": "ar",
+  "versionName": "0.9.120",
+  "sizeBytes": 129438859,
   "releasedAt": "2026-12-22",
-  "notes_ar": [
-    "شاشة الدخول بثيم 2027: «نيو زي» و«2027» و«سنة جديدة سعيدة» بمقاسات الموك-أب المعتمد، وتغميق ناعم ورا النص عشان يتقرأ.",
-    "شريط التحميل بقى خط رفيع سماوي، ومفيش تغيير في اللعب ولا في وقت الفتح."
-  ],
-  "apkUrl": "https://github.com/AbdoAlaa2025/newzy-releases/releases/download/v0.9.119-vc163/newzy-life-0.9.119.apk",
-  "publishedAt": "2026-12-22T12:04:59.308548+00:00",
-  "notes_en": "Newzy Life 0.9.119\n\n2027 boot screen at the approved mockup sizes, with a soft scrim behind the text for contrast and a thin cyan loading line."
+  "notes_ar": {
+    "ar": [
+      "0.9.120 — شاشة البداية 2027 بقت زي الموكاب بالظبط",
+      "«2027» واخد 48.7% من عرض الشاشة على 1920×1080 (كان 36.7%)، ونفس النسبة على 2400×1080",
+      "الاسم والتحية مقاسهم نسبة من ارتفاع الشاشة، فالشكل واحد على 16:9 و20:9",
+      "مفيش تراكب خلاص: الاسم و2027 والتحية واللودر كل واحد في نطاقه على المقاسين",
+      "اللودر بقى خط رفيع 3px سماوي #22D3EE (كان شريط تخين 18px رمادي-بنفسجي)",
+      "سطر الإصدار موجود، تباينه أعلى، وبعيد عن اللودر"
+    ]
+  },
+  "apkUrl": "https://github.com/AbdoAlaa2025/newzy-releases/releases/download/v0.9.120-vc164/newzy-life-0.9.120.apk",
+  "publishedAt": "2026-12-22T12:22:36.513530+00:00",
+  "notes_en": "0.9.120 — 2027 boot screen fixed to match the approved mockup\n- Year \"2027\" now 48.7% of frame width at 1920x1080 (was 36.7%), same proportions on 20:9\n- Name and greeting sized from screen height, so 2400x1080 and 1920x1080 render identically\n- No more overlap: name / 2027 / greeting / loader each own their band at both aspect ratios\n- Loader rebuilt as a true 3px cyan #22D3EE line (was an 18px grey-violet ProgressBar track)\n- Version line kept, higher contrast, clear of the loader"
 }
