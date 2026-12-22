@@ -1,21 +1,22 @@
 {
-  "version": "0.9.123",
-  "versionCode": 167,
-  "url": "https://github.com/AbdoAlaa2025/newzy-releases/releases/download/v0.9.123-vc167/newzy-life-0.9.123.apk",
-  "sha256": "494581479ec9f2341018d3330f03149d46bb8a9fa774f7f13a5a0945b3a58204",
-  "size": 133549729,
+  "version": "0.9.124",
+  "versionCode": 168,
+  "url": "https://github.com/AbdoAlaa2025/newzy-releases/releases/download/v0.9.124-vc168/newzy-life-0.9.124.apk",
+  "sha256": "2b2a717df44f2bd54245e34089352d185beb8765d9117c011c16fdf016d1088a",
+  "size": 133549933,
   "notes": "ar",
-  "versionName": "0.9.123",
-  "sizeBytes": 133549729,
+  "versionName": "0.9.124",
+  "sizeBytes": 133549933,
   "releasedAt": "2026-12-22",
   "notes_ar": {
     "ar": [
-      "0.9.123 — سطر الإصدار بقى أوضح",
-      "«الإصدار 0.9.123» مقاسه من 26 لـ36 وأبيض أوضح، وبعيد عن خط اللودر",
+      "0.9.124 — سطر الإصدار بقى 36 فعلًا",
+      "«الإصدار 0.9.124» مقاسه 36px مقاس على الرندر (كان 26)، وأبيض أوضح، وبينه وبين اللودر 42px",
+      "ده تصحيح لـ0.9.123 اللي التغيير ما اتطبّقش فيه على الملف المبني",
       "الباقي زي ما هو: طبق 2400×1080 والنص في مستطيلات المالك"
     ]
   },
-  "apkUrl": "https://github.com/AbdoAlaa2025/newzy-releases/releases/download/v0.9.123-vc167/newzy-life-0.9.123.apk",
-  "publishedAt": "2026-12-22T12:39:42.016822+00:00",
-  "notes_en": "0.9.123 — version line is bigger and easier to read\n- \"الإصدار 0.9.123\" font 26 -> 36, brighter (95% white), moved down clear of the loader line\n- Everything else unchanged: 2400x1080 plate, text in the owner's pixel rectangles"
+  "apkUrl": "https://github.com/AbdoAlaa2025/newzy-releases/releases/download/v0.9.124-vc168/newzy-life-0.9.124.apk",
+  "publishedAt": "2026-12-22T12:43:32.714462+00:00",
+  "notes_en": "0.9.124 — version line is really 36px now\n- \"الإصدار 0.9.124\" font 26 -> 36 (measured 36px tall on the 2400x1080 render), brighter, sits 42px below the loader\n- Corrects 0.9.123, where the size change had not applied to the built file\n- Everything else unchanged: 2400x1080 plate, text in the owner's pixel rectangles"
 }
