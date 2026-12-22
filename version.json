@@ -1,23 +1,23 @@
 {
-  "version": "0.9.127",
-  "versionCode": 171,
-  "url": "https://github.com/AbdoAlaa2025/newzy-releases/releases/download/v0.9.127-vc171/newzy-life-0.9.127.apk",
-  "sha256": "b8d6021d289b92b9776ca1b9009853ba8eba130f872374545069336fe09766c8",
-  "size": 133557421,
+  "version": "0.9.128",
+  "versionCode": 172,
+  "url": "https://github.com/AbdoAlaa2025/newzy-releases/releases/download/v0.9.128-vc172/newzy-life-0.9.128.apk",
+  "sha256": "a6a9a69cb07de951cbde97ce25a2f5124f6b44a5dbf5d82261d37311cb23dced",
+  "size": 133558069,
   "notes": "ar",
-  "versionName": "0.9.127",
-  "sizeBytes": 133557421,
+  "versionName": "0.9.128",
+  "sizeBytes": 133558069,
   "releasedAt": "2026-12-22",
   "notes_ar": {
     "ar": [
-      "0.9.127 — التنزيل بيكمّل من مكانه بدل ما يبدأ من الصفر",
-      "لو فيه ملف ناقص على الجهاز، التنزيل بيكمل منه بـRange request (HTTP 206) بدل ما يبدأ من أول وجديد",
-      "اتأكد إن السيرفر بيدعم الاستكمال على رابط الإصدار: 206 و128,551,225 بايت من عند 5,000,000",
-      "لو السيرفر تجاهل الطلب (200)، الملف بيتفرّغ والتنزيل يبدأ من الأول بنضافة",
-      "البصمة SHA-256 لسه بتتفحص قبل التثبيت، فاستكمال غلط مستحيل يتثبت"
+      "0.9.128 — تنزيل التحديث بيكمل ويثبت",
+      "اتصلح اكتشاف الإتمام: الاتصال بيخلص على CONNECTED (5) مش DISCONNECTED، فتنزيل 133 ميجا كان بيتحسب «واقف» وهو خلص",
+      "الإتمام بقى بالبايتات (got >= total)، واتأكد على الملف الكامل: 133,557,421 بايت في 14.6 ثانية",
+      "دليل من المحاكي: النبضة اشتغلت من 6.5 ميجا لحد 133,557,421 من غير أي توقف",
+      "is_downloading/dl_got/dl_total بقوا شايفين التنزيل بالتقطير فصندوق التقدّم بيشتغل"
     ]
   },
-  "apkUrl": "https://github.com/AbdoAlaa2025/newzy-releases/releases/download/v0.9.127-vc171/newzy-life-0.9.127.apk",
-  "publishedAt": "2026-12-22T14:34:49.574081+00:00",
-  "notes_en": "0.9.127 — update download now resumes instead of restarting\n- If a partial APK is already on disk, the download continues from that byte (Range request, HTTP 206) instead of starting over\n- Server verified to honour Range on the release URL: 206, 128,551,225 bytes from offset 5,000,000\n- If the server ignores the range (200), the file is truncated and the download restarts cleanly\n- SHA-256 is still checked before install, so a bad resume can never install"
+  "apkUrl": "https://github.com/AbdoAlaa2025/newzy-releases/releases/download/v0.9.128-vc172/newzy-life-0.9.128.apk",
+  "publishedAt": "2026-12-22T15:30:57.711082+00:00",
+  "notes_en": "0.9.128 — update download completes and installs\n- Fixed completion detection: the transfer ends in CONNECTED (5), not DISCONNECTED, so a finished 133 MB download was being reported as a stall\n- Completion is now measured by bytes (got >= total), verified on the full file: 133,557,421 bytes in 14.6s\n- Proof from the emulator run: heartbeats ran from 6.5 MB to 133,557,421 with no stall\n- is_downloading / dl_got / dl_total now report the streamed download so the progress box works"
 }
