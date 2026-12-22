@@ -229,9 +229,19 @@ if [ "${UPDATE_CYCLE:-0}" = "1" ]; then
         case "$FOC" in *packageinstaller*|*PackageInstaller*) echo "شاشة تثبيت النظام ظهرت"; break;; esac
       done
       # تثبيت من شاشة النظام عبر uiautomator (دي views حقيقية، مش سطح Godot)
-      adb shell uiautomator dump /sdcard/ui.xml >/dev/null 2>&1 || true
-      adb pull /sdcard/ui.xml ui.xml >/dev/null 2>&1 || true
-      INSTALL=$(python3 ci/find_install_btn.py ui.xml || echo "")
+      # شاشة التثبيت بتمر بمرحلة «Staging app…» قبل ما زرار التثبيت يظهر —
+      # بنستنى لحد 3 دقايق ونسأل كل 5 ثواني.
+      INSTALL=""
+      for k in $(seq 1 36); do
+        adb shell uiautomator dump /sdcard/ui.xml >/dev/null 2>&1 || true
+        adb pull /sdcard/ui.xml ui.xml >/dev/null 2>&1 || true
+        INSTALL=$(python3 ci/find_install_btn.py ui.xml 2>/dev/null || echo "")
+        if [ -n "$INSTALL" ]; then echo "INSTALL_BTN_FOUND after ${k}x5s: $INSTALL"; break; fi
+        if [ $((k % 4)) -eq 0 ]; then
+          echo "install_wait_${k}: $(adb shell dumpsys window 2>/dev/null | grep mCurrentFocus | tr -d '\r')"
+        fi
+        sleep 5
+      done
       echo "INSTALL_BTN=$INSTALL"
       if [ -n "$INSTALL" ]; then
         adb shell input tap $INSTALL || true
