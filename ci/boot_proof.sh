@@ -8,6 +8,18 @@ adb shell pm list packages | grep -F "$PKG" || { echo "::error::الحزمة م�
 # منع رسالة «Viewing full screen» بتاعة أندرويد إنها تغطي الشاشة
 adb shell settings put secure immersive_mode_confirmations confirmed || true
 
+dismiss_anr() {
+  adb shell uiautomator dump /sdcard/anr.xml >/dev/null 2>&1 || true
+  adb pull /sdcard/anr.xml /tmp/anr.xml >/dev/null 2>&1 || true
+  local XY
+  XY=$(python3 ci/find_anr_wait.py /tmp/anr.xml 2>/dev/null || echo "")
+  if [ -n "$XY" ]; then
+    echo "ANR_DISMISS at $XY"
+    adb shell input tap $XY || true
+    sleep 2
+  fi
+}
+
 echo "— فتح اللعبة"
 adb shell monkey -p "$PKG" -c android.intent.category.LAUNCHER 1 >/dev/null 2>&1 || true
 sleep 8
@@ -20,6 +32,7 @@ sleep 2
 echo "— نستنى شاشة التحميل + فحص التحديث"
 for i in $(seq 1 12); do
   sleep 5
+  dismiss_anr
   adb exec-out screencap -p > "boot-$i.png" || true
   if adb logcat -d 2>/dev/null | grep -q 'BOOT_UPDATE kind='; then
     echo "ظهر كارت التحديث عند المحاولة $i"
