@@ -1,18 +1,18 @@
 {
-  "version": "0.9.107",
-  "versionCode": 151,
-  "url": "https://github.com/AbdoAlaa2025/newzy-releases/releases/download/v0.9.107-vc151/newzy-life-0.9.107.apk",
-  "sha256": "e1de41f1256872858ffbf4c0e220ee37fedb185678b015900d594c20b532ec1b",
-  "size": 129443344,
-  "notes": "إصلاحات نصية: «أنت» بهمزتها في كل مواضعها، وشيلنا سطر مكرر من حوار الشخصيات، والأرقام اللاتينية في تلميح أول تشغيل، وزرار الحذف الصغير بقى × بدل رمز مش بيتعرض في الخط.\nونفس إصلاحات الأثاث والملابس والأفاتار بتاعة 0.9.106.",
-  "versionName": "0.9.107",
-  "sizeBytes": 129443344,
+  "version": "0.9.111",
+  "versionCode": 155,
+  "url": "https://github.com/AbdoAlaa2025/newzy-releases/releases/download/v0.9.111-vc155/newzy-life-0.9.111.apk",
+  "sha256": "a2a8a1c410aa20df8e189be42efe84c4a3192f25e8bbd07a1b8ec2d8315cd13b",
+  "size": 171984539,
+  "notes": "مفيش تغيير ظاهر في اللعب.\nصلّحنا التثبيت من جوه اللعبة: بقى يسجّل سبب أي فشل بدل ما يسكت، والتحديث بيقولك هو واقف فين.",
+  "versionName": "0.9.111",
+  "sizeBytes": 171984539,
   "releasedAt": "2026-12-22",
   "notes_ar": [
-    "إصلاحات نصية: «أنت» بهمزتها في كل مواضعها، وشيلنا سطر مكرر من حوار الشخصيات، والأرقام اللاتينية في تلميح أول تشغيل، وزرار الحذف الصغير بقى × بدل رمز مش بيتعرض في الخط.",
-    "ونفس إصلاحات الأثاث والملابس والأفاتار بتاعة 0.9.106."
+    "مفيش تغيير ظاهر في اللعب.",
+    "صلّحنا التثبيت من جوه اللعبة: بقى يسجّل سبب أي فشل بدل ما يسكت، والتحديث بيقولك هو واقف فين."
   ],
-  "apkUrl": "https://github.com/AbdoAlaa2025/newzy-releases/releases/download/v0.9.107-vc151/newzy-life-0.9.107.apk",
-  "publishedAt": "2026-12-22T08:46:31.388604+00:00",
+  "apkUrl": "https://github.com/AbdoAlaa2025/newzy-releases/releases/download/v0.9.111-vc155/newzy-life-0.9.111.apk",
+  "publishedAt": "2026-12-22T09:20:36.844439+00:00",
   "notes_en": "Newzy Life 0.9.109\n\nNo gameplay change: identical to 0.9.108. Released to verify the in-app update cycle end to end."
 }
