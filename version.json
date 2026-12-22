@@ -1,24 +1,21 @@
 {
-  "version": "0.9.122",
-  "versionCode": 166,
-  "url": "https://github.com/AbdoAlaa2025/newzy-releases/releases/download/v0.9.122-vc166/newzy-life-0.9.122.apk",
-  "sha256": "828632d9707a7a997537f2771134ce330da1e739ab21d24dab83780b2bac7600",
-  "size": 133549741,
+  "version": "0.9.123",
+  "versionCode": 167,
+  "url": "https://github.com/AbdoAlaa2025/newzy-releases/releases/download/v0.9.123-vc167/newzy-life-0.9.123.apk",
+  "sha256": "494581479ec9f2341018d3330f03149d46bb8a9fa774f7f13a5a0945b3a58204",
+  "size": 133549729,
   "notes": "ar",
-  "versionName": "0.9.122",
-  "sizeBytes": 133549741,
+  "versionName": "0.9.123",
+  "sizeBytes": 133549729,
   "releasedAt": "2026-12-22",
   "notes_ar": {
     "ar": [
-      "0.9.122 — طبق 2400×1080 (20:9) بقى خلفية شاشة البداية",
-      "المسرح بقى 2400×1080، الطبق الجديد بدل 16:9، مفيش تمديد",
-      "النص جوه مستطيلات المالك على 2400: الاسم 566 (المطلوب 567)، «2027» 938 (938)، التحية 653 (651)",
-      "الارتفاع زي ما هو مش ممدود: الاسم +3.3% و2027 +1.8% والتحية +1.2%",
-      "اللودر 3px سماوي من x1008 لـ1392 على y988، وسطر الإصدار تحته",
-      "الشاشات الأضيق من 20:9: الطبق بيتقص من الجنبين والنص بيفضل في مكانه"
+      "0.9.123 — سطر الإصدار بقى أوضح",
+      "«الإصدار 0.9.123» مقاسه من 26 لـ36 وأبيض أوضح، وبعيد عن خط اللودر",
+      "الباقي زي ما هو: طبق 2400×1080 والنص في مستطيلات المالك"
     ]
   },
-  "apkUrl": "https://github.com/AbdoAlaa2025/newzy-releases/releases/download/v0.9.122-vc166/newzy-life-0.9.122.apk",
-  "publishedAt": "2026-12-22T12:35:18.120485+00:00",
-  "notes_en": "0.9.122 — 20:9 (2400x1080) plate is now the boot background\n- The 2400x1080 plate replaces the 16:9 one; stage is 2400x1080, no stretching\n- Text placed in the owner's 2400x1080 pixel rectangles, same font sizes as before:\n  name 566px vs 567 target, \"2027\" 938px vs 938, greeting 653px vs 651\n- Heights unchanged and unstretched: name +3.3%, year +1.8%, greeting +1.2%\n- Loader 3px cyan at x1008-1392, y988; version line below\n- Narrower screens crop the plate from the sides (cover), text stays in place"
+  "apkUrl": "https://github.com/AbdoAlaa2025/newzy-releases/releases/download/v0.9.123-vc167/newzy-life-0.9.123.apk",
+  "publishedAt": "2026-12-22T12:39:42.016822+00:00",
+  "notes_en": "0.9.123 — version line is bigger and easier to read\n- \"الإصدار 0.9.123\" font 26 -> 36, brighter (95% white), moved down clear of the loader line\n- Everything else unchanged: 2400x1080 plate, text in the owner's pixel rectangles"
 }
