@@ -1,24 +1,24 @@
 {
-  "version": "0.9.121",
-  "versionCode": 165,
-  "url": "https://github.com/AbdoAlaa2025/newzy-releases/releases/download/v0.9.121-vc165/newzy-life-0.9.121.apk",
-  "sha256": "caf6d0bd470dbd70e87174e317c68ac43100e4e4f2e7f04a5c670f691af46812",
-  "size": 131284441,
+  "version": "0.9.122",
+  "versionCode": 166,
+  "url": "https://github.com/AbdoAlaa2025/newzy-releases/releases/download/v0.9.122-vc166/newzy-life-0.9.122.apk",
+  "sha256": "828632d9707a7a997537f2771134ce330da1e739ab21d24dab83780b2bac7600",
+  "size": 133549741,
   "notes": "ar",
-  "versionName": "0.9.121",
-  "sizeBytes": 131284441,
+  "versionName": "0.9.122",
+  "sizeBytes": 133549741,
   "releasedAt": "2026-12-22",
   "notes_ar": {
     "ar": [
-      "0.9.121 — طبق ثيم 2027 الرسمي بقى خلفية شاشة البداية",
-      "الخلفية هي الطبق المعتمد (cover) — مفيش خلفية مرسومة",
-      "النص جوه مستطيلات المالك بالبكسل: الاسم 567px (المقاس 566)، «2027» 938px (938)، التحية 651px (652)",
-      "الارتفاع مش ممدود: الاسم +3.3% و2027 +1.8% والتحية +1.2% من ارتفاع المستطيل — كله جوه الـ5%",
-      "اللودر خط 3px سماوي #22D3EE من x806 لـ1113 على y988، وسطر الإصدار تحته",
-      "المسرح بيتكبّر كوحدة واحدة، فـ1920×1080 و2400×1080 نفس التركيب"
+      "0.9.122 — طبق 2400×1080 (20:9) بقى خلفية شاشة البداية",
+      "المسرح بقى 2400×1080، الطبق الجديد بدل 16:9، مفيش تمديد",
+      "النص جوه مستطيلات المالك على 2400: الاسم 566 (المطلوب 567)، «2027» 938 (938)، التحية 653 (651)",
+      "الارتفاع زي ما هو مش ممدود: الاسم +3.3% و2027 +1.8% والتحية +1.2%",
+      "اللودر 3px سماوي من x1008 لـ1392 على y988، وسطر الإصدار تحته",
+      "الشاشات الأضيق من 20:9: الطبق بيتقص من الجنبين والنص بيفضل في مكانه"
     ]
   },
-  "apkUrl": "https://github.com/AbdoAlaa2025/newzy-releases/releases/download/v0.9.121-vc165/newzy-life-0.9.121.apk",
-  "publishedAt": "2026-12-22T12:30:04.605665+00:00",
-  "notes_en": "0.9.121 — official 2027 plate is now the boot background\n- Boot screen uses the approved 2027 background plate (cover), no drawn background\n- Text placed inside the owner's exact pixel rectangles on a 1920x1080 stage:\n  name 567px wide (measured 566), \"2027\" 938px (measured 938), greeting 651px (measured 652)\n- Heights follow the same font, no stretching: name +3.3%, year +1.8%, greeting +1.2% of the target box\n- Loader: 3px cyan #22D3EE line at x806-1113, y988, with the version line below it\n- Stage scales as one unit, so 1920x1080 and 2400x1080 keep the same composition"
+  "apkUrl": "https://github.com/AbdoAlaa2025/newzy-releases/releases/download/v0.9.122-vc166/newzy-life-0.9.122.apk",
+  "publishedAt": "2026-12-22T12:35:18.120485+00:00",
+  "notes_en": "0.9.122 — 20:9 (2400x1080) plate is now the boot background\n- The 2400x1080 plate replaces the 16:9 one; stage is 2400x1080, no stretching\n- Text placed in the owner's 2400x1080 pixel rectangles, same font sizes as before:\n  name 566px vs 567 target, \"2027\" 938px vs 938, greeting 653px vs 651\n- Heights unchanged and unstretched: name +3.3%, year +1.8%, greeting +1.2%\n- Loader 3px cyan at x1008-1392, y988; version line below\n- Narrower screens crop the plate from the sides (cover), text stays in place"
 }
