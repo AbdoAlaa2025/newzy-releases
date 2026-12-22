@@ -1,21 +1,19 @@
 {
-  "version": "0.9.129",
-  "versionCode": 173,
-  "url": "https://github.com/AbdoAlaa2025/newzy-releases/releases/download/v0.9.129-vc173/newzy-life-0.9.129.apk",
-  "sha256": "67f0791c3401cff186eaf436c80fc6fb48dbfe0fa58f053077073222da25370b",
-  "size": 133558233,
-  "notes": "ar",
-  "versionName": "0.9.129",
-  "sizeBytes": 133558233,
+  "version": "0.9.130",
+  "versionCode": 174,
+  "url": "https://github.com/AbdoAlaa2025/newzy-releases/releases/download/v0.9.130-vc174/newzy-life-0.9.130.apk",
+  "sha256": "458351566c353323c6553d4a7f180b4a6b0fe7ed4a5b150ced01d7b9974cfb6a",
+  "size": 133559149,
+  "notes": "شاشة التحميل بقت تطبع أرقام حقيقية: المحتوى اللي اتقرا (91 صنف)، وعدد ملفات الأصول (8 صور، 99 موديل، 5 تكستشر)، وزمن كل خطوة من خطوات التحميل.\nاختبار التحميل بقى يفشل لو المحتوى ماقراش (items=0) حتى لو الشريط وصل 100%.\nمفيش أي تغيير في الشكل.",
+  "versionName": "0.9.130",
+  "sizeBytes": 133559149,
   "releasedAt": "2026-12-22",
-  "notes_ar": {
-    "ar": [
-      "0.9.129 — زرار «كمّل» مبقاش يعلّق بعد تنزيل التحديث",
-      "بعد ما التنزيل يخلص أو يقف، زرار «كمّل من حيث ما وقفت» بيرجع شغال بدل ما يفضل مكتوب «بيتنزّل التحديث…» للأبد",
-      "جواه إصلاح 0.9.128: التنزيل بيتقاس بالبايتات، فتنزيل 133 ميجا كامل بيتحسب خلص (مثبت على المحاكي مرتين: 133,557,421 و133,558,069 بايت)"
-    ]
-  },
-  "apkUrl": "https://github.com/AbdoAlaa2025/newzy-releases/releases/download/v0.9.129-vc173/newzy-life-0.9.129.apk",
-  "publishedAt": "2026-12-22T16:16:04.722115+00:00",
-  "notes_en": "0.9.129 — the continue button no longer stays stuck after an update download\n- After the download finishes or fails, \"Continue\" comes back enabled instead of showing \"Downloading update…\" forever\n- Includes the 0.9.128 fix: the update download is measured by bytes, so a finished 133 MB download counts as done (verified on the emulator twice: 133,557,421 and 133,558,069 bytes received)"
+  "notes_ar": [
+    "شاشة التحميل بقت تطبع أرقام حقيقية: المحتوى اللي اتقرا (91 صنف)، وعدد ملفات الأصول (8 صور، 99 موديل، 5 تكستشر)، وزمن كل خطوة من خطوات التحميل.",
+    "اختبار التحميل بقى يفشل لو المحتوى ماقراش (items=0) حتى لو الشريط وصل 100%.",
+    "مفيش أي تغيير في الشكل."
+  ],
+  "apkUrl": "https://github.com/AbdoAlaa2025/newzy-releases/releases/download/v0.9.130-vc174/newzy-life-0.9.130.apk",
+  "publishedAt": "2026-12-22T19:11:38.363052+00:00",
+  "notes_en": "Loading screen now reports real numbers: content records read (91 items), real asset file counts (8 art, 99 models, 5 textures) and the time of each boot step. The boot test now fails when content was not read (items=0), even if the bar shows 100%. No visual change."
 }
