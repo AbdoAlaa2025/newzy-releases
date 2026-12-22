@@ -1,18 +1,18 @@
 {
-  "version": "0.9.116",
-  "versionCode": 160,
-  "url": "https://github.com/AbdoAlaa2025/newzy-releases/releases/download/v0.9.116-vc160/newzy-life-0.9.116.apk",
-  "sha256": "87d20f720ea70c0b062dfb601bb684c2cdfeb3670d4092b1a3a72f753e7cefc6",
-  "size": 129336943,
-  "notes": "شريط تنزيل ثابت على شاشة البداية: بيكتب الميجا اللي نزلت من الإجمالي، وزرار «كمّل» بيقفل ويقول «بيتنزّل التحديث» لحد ما يخلص.\nولو التنزيل وقف، بيظهر زرار «حاول تاني» — بيعيد التنزيل من الأول (مش استكمال من مكانه).",
-  "versionName": "0.9.116",
-  "sizeBytes": 129336943,
+  "version": "0.9.117",
+  "versionCode": 161,
+  "url": "https://github.com/AbdoAlaa2025/newzy-releases/releases/download/v0.9.117-vc161/newzy-life-0.9.117.apk",
+  "sha256": "81899a95551b86c49d2ed8257cccade371da4322f3ae5ad4b1d4dff32c293949",
+  "size": 129337227,
+  "notes": "شريط التنزيل على شاشة البداية بقى يطبع التقدّم في اللوج كل 10%، عشان نعرف التنزيل ماشي ولا واقف.\nمفيش تغيير في اللعب.",
+  "versionName": "0.9.117",
+  "sizeBytes": 129337227,
   "releasedAt": "2026-12-22",
   "notes_ar": [
-    "شريط تنزيل ثابت على شاشة البداية: بيكتب الميجا اللي نزلت من الإجمالي، وزرار «كمّل» بيقفل ويقول «بيتنزّل التحديث» لحد ما يخلص.",
-    "ولو التنزيل وقف، بيظهر زرار «حاول تاني» — بيعيد التنزيل من الأول (مش استكمال من مكانه)."
+    "شريط التنزيل على شاشة البداية بقى يطبع التقدّم في اللوج كل 10%، عشان نعرف التنزيل ماشي ولا واقف.",
+    "مفيش تغيير في اللعب."
   ],
-  "apkUrl": "https://github.com/AbdoAlaa2025/newzy-releases/releases/download/v0.9.116-vc160/newzy-life-0.9.116.apk",
-  "publishedAt": "2026-12-22T11:01:37.471419+00:00",
-  "notes_en": "Newzy Life 0.9.116\n\nA fixed download bar on the start screen with MB downloaded out of total; Continue is locked while downloading; if the download stops a \"Retry\" button restarts it from scratch (not a resume)."
+  "apkUrl": "https://github.com/AbdoAlaa2025/newzy-releases/releases/download/v0.9.117-vc161/newzy-life-0.9.117.apk",
+  "publishedAt": "2026-12-22T11:26:26.184444+00:00",
+  "notes_en": "Newzy Life 0.9.117\n\nDownload progress is now logged every 10% so a stalled download is visible. No gameplay change."
 }
