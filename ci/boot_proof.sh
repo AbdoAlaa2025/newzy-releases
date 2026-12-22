@@ -205,6 +205,7 @@ if [ "${UPDATE_CYCLE:-0}" = "1" ]; then
     fi
   done
   adb logcat -d 2>/dev/null | grep -E 'BOOT_UPDATE|UPD_' > upd-log.txt || true
+  echo "UPD_LOG_LINES=$(wc -l < upd-log.txt)"
   cat upd-log.txt || true
   if [ "$CARD" = "1" ]; then
     # الزرار الأساسي الوردي — بنلاقيه بالبكسل مش بالإحداثيات
@@ -214,12 +215,17 @@ if [ "${UPDATE_CYCLE:-0}" = "1" ]; then
       adb shell input tap $COORD || true
       sleep 3
       echo "=== بعد الدوسة ==="
-      adb logcat -d 2>/dev/null | grep -E "UPD_PATH|UPD_SAY|NewzyInstall" | tail -10 || true
+      adb logcat -d 2>/dev/null | grep -E "UPD_PATH|UPD_STREAM|UPD_SAY|NewzyInstall" | tail -20 || true
+      echo "TAP_LOG_DONE"
       for i in $(seq 1 150); do
         sleep 5
         adb exec-out screencap -p > "dl-$i.png" || true
         FOC=$(adb shell dumpsys window 2>/dev/null | grep mCurrentFocus | tr -d '\r')
         echo "dl-$i focus=$FOC"
+        if [ $((i % 10)) -eq 0 ]; then
+          echo "--- DL_SNAP $i ---"
+          adb logcat -d 2>/dev/null | grep -E "UPD_TICK|UPD_HB|UPD_STREAM|UPD_PATH|UPD_PROGRESS" | tail -6 || true
+        fi
         case "$FOC" in *packageinstaller*|*PackageInstaller*) echo "شاشة تثبيت النظام ظهرت"; break;; esac
       done
       # تثبيت من شاشة النظام عبر uiautomator (دي views حقيقية، مش سطح Godot)
