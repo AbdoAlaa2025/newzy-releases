@@ -1,18 +1,18 @@
 {
-  "version": "0.9.111",
-  "versionCode": 155,
-  "url": "https://github.com/AbdoAlaa2025/newzy-releases/releases/download/v0.9.111-vc155/newzy-life-0.9.111.apk",
-  "sha256": "a2a8a1c410aa20df8e189be42efe84c4a3192f25e8bbd07a1b8ec2d8315cd13b",
-  "size": 171984539,
-  "notes": "مفيش تغيير ظاهر في اللعب.\nصلّحنا التثبيت من جوه اللعبة: بقى يسجّل سبب أي فشل بدل ما يسكت، والتحديث بيقولك هو واقف فين.",
-  "versionName": "0.9.111",
-  "sizeBytes": 171984539,
+  "version": "0.9.112",
+  "versionCode": 156,
+  "url": "https://github.com/AbdoAlaa2025/newzy-releases/releases/download/v0.9.112-vc156/newzy-life-0.9.112.apk",
+  "sha256": "65652423ac81588b984ed2e5ffbf9d47bc778035e7a8fe9a12cdd1feb96b77d9",
+  "size": 171984651,
+  "notes": "مفيش تغيير في اللعب.\nضفنا تسجيل لتشخيص التحديث: بيسجّل لما تدوس على زرار التحديث، وبعدها كل خطوة بتنزّل أو تثبّت.",
+  "versionName": "0.9.112",
+  "sizeBytes": 171984651,
   "releasedAt": "2026-12-22",
   "notes_ar": [
-    "مفيش تغيير ظاهر في اللعب.",
-    "صلّحنا التثبيت من جوه اللعبة: بقى يسجّل سبب أي فشل بدل ما يسكت، والتحديث بيقولك هو واقف فين."
+    "مفيش تغيير في اللعب.",
+    "ضفنا تسجيل لتشخيص التحديث: بيسجّل لما تدوس على زرار التحديث، وبعدها كل خطوة بتنزّل أو تثبّت."
   ],
-  "apkUrl": "https://github.com/AbdoAlaa2025/newzy-releases/releases/download/v0.9.111-vc155/newzy-life-0.9.111.apk",
-  "publishedAt": "2026-12-22T09:20:36.844439+00:00",
-  "notes_en": "Newzy Life 0.9.109\n\nNo gameplay change: identical to 0.9.108. Released to verify the in-app update cycle end to end."
+  "apkUrl": "https://github.com/AbdoAlaa2025/newzy-releases/releases/download/v0.9.112-vc156/newzy-life-0.9.112.apk",
+  "publishedAt": "2026-12-22T09:32:55.660678+00:00",
+  "notes_en": "Newzy Life 0.9.112\n\nNo gameplay change. Adds update diagnostics: logs the button press and every step of download and install."
 }
