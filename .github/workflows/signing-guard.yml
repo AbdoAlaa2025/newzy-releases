@@ -56,6 +56,17 @@ jobs:
           curl -fsSL "$REGISTRY_URL" -o /tmp/fp.json
           echo "registry version: $(jq -r '.version' /tmp/fp.json) — apps: $(jq -r '.apps | length' /tmp/fp.json)"
 
+      - name: بصمة أصول الإصدار (هل الملفات اتغيّرت؟)
+        id: assets
+        if: github.event_name == 'release' || inputs.tag != ''
+        env:
+          GITHUB_TOKEN: ${{ github.token }}
+        run: |
+          set -uo pipefail
+          OUT=$(python3 tools/asset_manifest.py --tag "${{ env.REL_TAG }}" --check || echo "assets_unchanged=false")
+          echo "$OUT"
+          VAL=$(printf '%s\n' "$OUT" | grep -o 'assets_unchanged=[a-z]*' | tail -1 | cut -d= -f2)
+          echo "unchanged=${VAL:-false}" >> "$GITHUB_OUTPUT"
       - name: فحص سكربتات البناء (تستات بتفشل من غير ما توقف)
         run: python3 tools/test_rc_scan.py --root .
 
@@ -101,7 +112,7 @@ jobs:
           true
 
       - name: فحص إثبات التستات (لازم مربوط بـrun من GitHub)
-        if: github.event_name == 'release' || inputs.tag != ''
+        if: (github.event_name == 'release' || inputs.tag != '') && steps.assets.outputs.unchanged != 'true'
         run: |
           set -euo pipefail
           mkdir -p /tmp/proof
@@ -167,7 +178,7 @@ jobs:
       - name: فحص التتابع الفعلي (مقارنة بالـAPK المنشور اللي قبله)
         # التتابع مش الشهادة بس: نفس applicationId، نفس الشهادة (أو سلسلة تدوير
         # بتوصل من شهادة المنشور القديم)، وversionCode أكبر. أي واحدة تفشل = رفض.
-        if: github.event_name == 'release' || inputs.tag != ''
+        if: (github.event_name == 'release' || inputs.tag != '') && steps.assets.outputs.unchanged != 'true'
         env:
           GITHUB_TOKEN: ${{ github.token }}
         run: |
@@ -187,6 +198,13 @@ jobs:
           done
           exit $rc
 
+      - name: تسجيل بصمة الأصول (بعد النجاح)
+        if: success() && (github.event_name == 'release' || inputs.tag != '')
+        env:
+          GITHUB_TOKEN: ${{ github.token }}
+        run: |
+          set -uo pipefail
+          python3 tools/asset_manifest.py --tag "${{ env.REL_TAG }}" --write || echo "::warning::مقدرتش أسجّل بصمة الأصول"
       - name: فحص ملفات الـAPK المدفوعة
         if: github.event_name == 'push'
         run: |
