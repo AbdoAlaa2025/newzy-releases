@@ -1,0 +1,1690 @@
+{
+  "taken_at": "2026-12-23",
+  "note": "حالة كل إصدار وتاجه والكوميت اللي التاج بيشاور عليه قبل أي تعديل",
+  "tag_refs": {
+    "v0.2.0": "be4f80a53440f19bbac8237112e9e798888e6319",
+    "v0.3.0": "be4f80a53440f19bbac8237112e9e798888e6319",
+    "v0.3.1": "df5092e35712e936ae35d9245994c2f346b88c22",
+    "v0.3.2": "5f298d8ed92e574b8ae374b29ef935604bbb7536",
+    "v0.4.0": "7417fcaad495d2afbf6e2202b9d11ff2f2694726",
+    "v0.4.1": "9400e9376c72f25925493c65af6fed6657e5e994",
+    "v0.4.2": "7b655b9e36110d03fec08d469be8194ae568e45c",
+    "v0.4.3": "aaa0c934298b6c4fe2c680b66928cab530e253c0",
+    "v0.4.4": "ee1b907d0df9acf1b6e332281505a46dfca3084b",
+    "v0.4.5": "9eed56f469d9aa968ca5f3d4a6f844aaad585898",
+    "v0.4.6": "767badaa24b26cc842f3e3b6f84b0c2b45742269",
+    "v0.4.7": "dfeba74d21a8a97cacf4fbfbd969352013e28f16",
+    "v0.4.8": "eca2e326b365207a2b33a81ec7c90ae3c2df2d7b",
+    "v0.4.9": "7eb8dc70ad14410f9df7558ac994910f566e91f5",
+    "v0.5.0": "f3a69455e27ce50e9cdae0208825b729afaa37f7",
+    "v0.5.1": "100a4016b54b217294305f511f0624396688a2d2",
+    "v0.6.0": "eff1144e10b22950add17462819105688c0480ac",
+    "v0.6.1": "e2f0225e1ea4b29d68ff9a6f54b95ab95f840b39",
+    "v0.7.0": "77683e53c35e9faa025d5fd20739d30c96e5ddc0",
+    "v0.7.1": "818022cfa3c3359599c6ad774bcbfb11187fdbb6",
+    "v0.7.2": "e3084861e460857b56d748075060a2f8b6808bcc",
+    "v0.7.3": "5e0516aa273641ee9c1736d645084c089ceb2908",
+    "v0.7.4": "05a9f882b0d05831ad5ebb6766e0ec6dda2b8ad9",
+    "v0.7.5": "6148f5cd475c3a61edb6ebe7cd0bbe945567d3d9",
+    "v0.7.6": "a5bdbc067da2e5c87cadfa1fbaf08fa59385fab3",
+    "v0.7.7": "348c85c10cbfe900a2f0c2bc41487e63bdcfe9e9",
+    "v0.7.8": "1141338f91181db6c19577280e0495a55a21863a",
+    "v0.7.9": "7337b5ff5b0301df92d21f70597e724dd58b74f9",
+    "v0.8.0": "5c430a8f9cd841d6668710b713930c636b0f0438",
+    "v0.8.1": "6017e59ed93b24487164944e3931c24f0040d256",
+    "v0.8.2": "0e11e4b8d5915d91b9d58f1e1ecdfaef458d29f7",
+    "v0.8.3": "fd51bbcccf0ec5b46cb86613ff82bbb857316c2c",
+    "v0.8.4": "bbbfed7d9ca2dbee7a89b1699fea1f3c665c5f9b",
+    "v0.9.0": "d77ae94e7289aa8c088c14776cddad57e641a826",
+    "v0.9.1": "574eadfa7474fb488702fad23c44f7d79498b8ac",
+    "v0.9.10": "1e785d25f3414fa0cc81b606c6200b5962bc1488",
+    "v0.9.100-vc144": "8abc43dab0d6a68b943204f5f4d85bf288870309",
+    "v0.9.101-vc145": "d727954895dcc4dca428e7007bd2b90b0f376c5c",
+    "v0.9.102-vc146": "134737734d91edb82ecceaf4a5692a40cb17cda7",
+    "v0.9.103-vc147": "898367bba28c624c7c6c1f1aa1e66ca3abacc459",
+    "v0.9.104-vc148": "31fb938c3417c58eb715cc11bf75c0cc0723c82c",
+    "v0.9.105-vc149": "31fb938c3417c58eb715cc11bf75c0cc0723c82c",
+    "v0.9.106-vc150": "f8c4a379b8bc0964aaf4e162dbd58d814fdb35d1",
+    "v0.9.107-vc151": "68428629af3d21b0cb630be46db23f02b0e40eed",
+    "v0.9.108-vc152": "9a4ab5d1d8f3da4c2a1c6534be33af983d4a0aaf",
+    "v0.9.109-vc153": "e7aa04eb6a816b06392c57d38fa95946f686dad4",
+    "v0.9.11": "7d00ac5529a4031d3517e121d6611b1f6790cf54",
+    "v0.9.110-vc154": "81f607b9bbbd460cc129feccb44f4d00bcf63ad6",
+    "v0.9.111-vc155": "81f607b9bbbd460cc129feccb44f4d00bcf63ad6",
+    "v0.9.112-vc156": "a90133a663fad40b393aa03beb5683fd573ed879",
+    "v0.9.113-vc157": "d55093d3f8dd4e0a8a4d299b76a0242102f04aff",
+    "v0.9.114-vc158": "d4e4c586a836bb608644c3e674392630274f04b7",
+    "v0.9.115-vc159": "7a4df550e32111fd8ccec30a767ee97b0ca28581",
+    "v0.9.116-vc160": "93055f7a3fbc52c7b85bd2fdd0d1936533b6c188",
+    "v0.9.117-vc161": "1123db2e204cd7c052220f5f4541abf54f4a92f6",
+    "v0.9.118-vc162": "6a1c0b71da1ebce66d7459d7fc8d6cd058918cee",
+    "v0.9.119-vc163": "5869562106d7dc4a39d7d329a9cc8bfaefb83cd3",
+    "v0.9.12": "19805d06789233ca600e62ed60f5334f75c0f6d9",
+    "v0.9.120-vc164": "312da15075ceba696c7aaa3d4a4594b190772391",
+    "v0.9.121-vc165": "b17a6200bca9cdc05b132413a96f6f1c872b1693",
+    "v0.9.122-vc166": "fdcb4ba3648af5c509ced929b1dd15ebb64a677f",
+    "v0.9.123-vc167": "eefbaa698602450f5b8e36d272f75d0980a84509",
+    "v0.9.124-vc168": "3619bad3a66e7afe62146211dad4b30d315ed1ba",
+    "v0.9.125-vc169": "5925c3ffc834c2781357960cf430e67176f671e0",
+    "v0.9.126-vc170": "566267cebfd37b4055e66efb60f5af8fca11d7a9",
+    "v0.9.127-vc171": "e5f4f428314eee331629cb7c82a61d49d1d75ce9",
+    "v0.9.128-vc172": "6a626c6d2726d0748e6f2669c0a4ec597b6da9f4",
+    "v0.9.129-vc173": "199c132112c70c27a226f03a0420bf73d21480d5",
+    "v0.9.13": "82ee6bb133112900375b43b7e504eb6ba5fac864",
+    "v0.9.130-vc174": "234089a0a0e1f1d3d2e2b13f53eb9ded31970dc9",
+    "v0.9.14": "e8b91a37384eb3ac02dd3a34da4bf388c85e1ec5",
+    "v0.9.15": "6d6cb7680fbba4bdf5bf5af1699b9d519e139999",
+    "v0.9.16": "2a5a99312d5575fc7a177c042b1d7a8dde7379c0",
+    "v0.9.17": "d5428ddbc68b3efb47259482eed8984c860def67",
+    "v0.9.18": "0ced896020c15c2814a5d70f9605fdfc90652678",
+    "v0.9.19": "7f0b5e0bca3f4709f13fc78cb5a1b0f0175f07a5",
+    "v0.9.2": "019c4ed27f9e4332f4dd908a2fec8df25422504f",
+    "v0.9.20": "8458fce597d58ac282b9adb5866d45154e8c44d9",
+    "v0.9.21": "8fb9297b24aa4263b86ad4e57beee24d08ca3df9",
+    "v0.9.22": "c19cbf471ce682c26cb7a7d300c7efd81a47173b",
+    "v0.9.23": "72df7e127195403b4b9af564772d87ef481fdd33",
+    "v0.9.24": "ed0f000fc0966a79be579bccbc13cba4a50de19b",
+    "v0.9.25": "469ac35719b59ecda24c9f133623de8744d8f29f",
+    "v0.9.26": "f7b59b08e054802cbf5c37d02dbc2a7ebaf838a2",
+    "v0.9.27": "5e13e15ef976173c8492810dca2e53acf6f5ac84",
+    "v0.9.28": "0b4d1686254515264be6a87fa3afeaf82dec761d",
+    "v0.9.29": "24d8d5db7eb30f2ac669fca19e4483aa1c5460c4",
+    "v0.9.3": "bb4fbb2ebb8931922dec1dae57a272d52d38e35b",
+    "v0.9.30": "266b0f35e988bbfdb502638345bf0ac44d4b01ff",
+    "v0.9.31": "45e6831b275e1c72780ce62f75f16c66da02ece3",
+    "v0.9.32": "0698b33630286b53f163884cacb66c0168c2cdf9",
+    "v0.9.33": "39f18f3fa3d8f2047508487eabebb7dfcb5ae40a",
+    "v0.9.34": "85abf54468f4de279f65dda68ed1927281f69324",
+    "v0.9.35": "b3ce20b17e13418f85cacbf8fc843efca5c9618f",
+    "v0.9.36": "dd7a9a2405a6f724fa987dd08ab07f573e03864b",
+    "v0.9.37": "9a59bec707ac2c89016b85a460eb924013be61c5",
+    "v0.9.38": "15fa0aa694bb2a6ded8eb61131cf41c915711dbe",
+    "v0.9.39": "b24f2b918deaa9ce2f8d5f29787ec38decabbd2d",
+    "v0.9.4": "02573cf5c5a84fbec99f85aca191c32d7ede0677",
+    "v0.9.40": "5d1efa6a94c9f36c2a39e9eebd7d6327729c7098",
+    "v0.9.41": "3df138fd4427a8d3a48d6c0f684f38d715e556fc",
+    "v0.9.42": "4f75b1d8cfa6da196aef1f53665365fcbb38d919",
+    "v0.9.43": "10690870d377b771bcdb513cfa5ba887ffc4e84e",
+    "v0.9.44": "ac8b392b852feb8303565286bb795c5e6bb66fd5",
+    "v0.9.45": "bdf3e9ca399a7d7d7e019501e489b0f68f1e9cf4",
+    "v0.9.46": "421a464a999fb82e009c0e23df9141247ab0d705",
+    "v0.9.47": "c7a1bc1ebcbfa8c6156d118d7890183fc4531bbe",
+    "v0.9.48": "0a0f91c76a0249b20f17774540252a2e8907ad56",
+    "v0.9.49": "4747578c017998d3b8cab84fbc20dcc15bad9289",
+    "v0.9.5": "ee3170e969f64e87b94f756e0fab26c0ad2f503d",
+    "v0.9.50": "4b67ec6b25dcf9b6b4b15f55c249e0d95fbed3fe",
+    "v0.9.53": "1fce310b9d2e688bb83c9dedf5d5e31552a811bf",
+    "v0.9.54": "4ad83a5c43d85a0dd4f0242fdd1daeb4ce2d054e",
+    "v0.9.55": "9b04e295665cca08d20b49ad85d20cdc49238365",
+    "v0.9.56": "d6cc80048ea317f0f7a1ce47aab6a6567ea9e342",
+    "v0.9.57": "fdfbffdbc5eb63825b02143750aa0e56d2c7399a",
+    "v0.9.58": "ae71ae40f27ccb1e60c9e59f3b8685a636aeea80",
+    "v0.9.59-vc103": "03fffc3eaea5c9d901f1af7b5680eb12c8a5210a",
+    "v0.9.6": "be3d2f27af9443f92abc4010a9cd0e220bcf2be9",
+    "v0.9.60-vc104": "3a5593c7bd67b40517b8deec5c29538f507f591b",
+    "v0.9.61-vc105": "15fa93fcd6abe6f4d702e8ecffc9499d4ab8f2de",
+    "v0.9.62-vc106": "4aef018cc5155c415371492a44b4713a67d6b9f3",
+    "v0.9.63-vc107": "93ee2b12e565f51459edc3b97b3f681eabf1d6ad",
+    "v0.9.64-vc108": "bbdf3cb1f79b5075b29466f61aa6bd2ddc67ebcd",
+    "v0.9.65-vc109": "a1510ef885439885cf50c6192ca1476500ff879f",
+    "v0.9.66-vc110": "869b6f02d5b4b375ab6337dd0e574c55d55f5d12",
+    "v0.9.67-vc111": "8005c95f434eab5e12939dc855cc6c3a01cfb438",
+    "v0.9.68-vc112": "7913fa476930c4eab4dbb2f3c420fb942f429ab3",
+    "v0.9.69-vc113": "df3df8149195c3559316621529305e86ca1f0485",
+    "v0.9.7": "c7cbbc904fa32587f139a08d2a97a56d9c3eb397",
+    "v0.9.70-vc114": "7448437871bce3c93dd93d5f57cfe0ea721fcec3",
+    "v0.9.71-vc115": "81b1839615a44dca276abce18dd20e0c1ff3cd5d",
+    "v0.9.72-vc116": "916ffa2a3c4d9125ed29aeeed80da86ac0cca025",
+    "v0.9.73-vc117": "ace19762ad950a8c8a2ffe0e6085f887f55e752d",
+    "v0.9.74-vc118": "b63fa89f888f4f29d4fa7e031d02689c60024fe2",
+    "v0.9.78-vc122": "75553ed02430d0fdb281f960953f5cbd8ac5c9a8",
+    "v0.9.79-vc123": "839150824daf0d2bf21eb6fb974d4435be5d088c",
+    "v0.9.8": "30626ae895a09086833716195cb10ff086ec94fc",
+    "v0.9.80-vc124": "9ab23d737b1b428b48dbdd4eeff92bfb7deccabf",
+    "v0.9.81-vc125": "ebbfe1f9a923bd57e85215959ce367e3c42dd35d",
+    "v0.9.82-vc126": "a9464119a39166d45304f4cb49ba632fdb265536",
+    "v0.9.83-vc127": "6a2e67669bff6948c1b62c3efbce88ad35400903",
+    "v0.9.84-vc128": "ed74b9be35a170c48395cf3f1f10d51aff41f560",
+    "v0.9.85-vc129": "d2b4f29c8580acb885d89e9a662a8903128eaa2e",
+    "v0.9.86-vc130": "254b748cc37335e24a4d4fbae89eda4e3eb830b1",
+    "v0.9.87-vc131": "75150a541eb22433fff31b154e52ba5773e85fbb",
+    "v0.9.88-vc132": "fac53cb254b2649390ac72fa9172cef62d0e3c8d",
+    "v0.9.89-vc133": "b7aa965b4f750703d54c8435d80d535d2f7dfac2",
+    "v0.9.9": "22b1d54bb1d45216453a3787dd66a5412428c90c",
+    "v0.9.90-vc134": "85b0a46322e5f002e4ac45bbb6df4aaf778f012b",
+    "v0.9.91-vc135": "72af419d99faea1c972912aef2259724bc3b25f1",
+    "v0.9.92-vc136": "8f1c78048f9699df1604c44bedb046c745aaa83e",
+    "v0.9.93-vc137": "68bb702cb1bd66ae6db403c0f0fb70fdc0f12500",
+    "v0.9.94-vc138": "5813a7b8e70599100b74035e767e018fae95e17f",
+    "v0.9.95-vc139": "1cbd41e31e633bb5e9bc75fa84ea08bef80a5352",
+    "v0.9.96-vc140": "bf6d9dbb88a7c033ee3c1e9667a377c082e83763",
+    "v0.9.97-vc141": "87e90f237b7a58e8a6d0cbd97e71ab863bd6adef",
+    "v0.9.98-vc142": "d374f8098b72363741a01e7327895437781f8328",
+    "v0.9.99-vc143": "07e8712ee07e8892866737bf5f97ec5bbe95f193"
+  },
+  "releases": [
+    {
+      "id": 493147276,
+      "tag_name": "v0.9.129-vc173",
+      "draft": true,
+      "published_at": "2026-12-23T09:14:08Z",
+      "assets": [
+        "newzy-life-0.9.129.apk|sha256:67f0791c3401cff186eaf436c80fc6fb48dbfe0fa58f053077073222da25370b",
+        "t173.log|sha256:edb7112770e0f9f7040424b22758a9fa1c802a3fd7d2a298fa1d390af59dbfc2",
+        "test-proof.json|sha256:c2565931188265f553fe0f2bb6038a3b1c6e10d6e90c05908bfcfe75825fbc35"
+      ]
+    },
+    {
+      "id": 492768202,
+      "tag_name": "untagged-f748b79e503ae2b5200f",
+      "draft": true,
+      "published_at": "2026-12-22T12:04:25Z",
+      "assets": [
+        "newzy-life-0.9.119.apk|sha256:ebc2c523557761b8e26216a2b4cb80f446f6703822b6ae13717cc25f44f47ec5",
+        "t163.log|sha256:fc820a23cebd867a9e2d02349c76f35ad699e194ad252dc75a8928b4456efb95",
+        "test-proof.json|sha256:81b48a64a2d3499f2e4fe7b5301c5c88da835f9a0c70f61b58b8c4266fe987a4"
+      ]
+    },
+    {
+      "id": 492990779,
+      "tag_name": "untagged-eb3f7a43ec6749d2c0fa",
+      "draft": true,
+      "published_at": "2026-12-22T14:34:16Z",
+      "assets": [
+        "newzy-life-0.9.127.apk|sha256:b8d6021d289b92b9776ca1b9009853ba8eba130f872374545069336fe09766c8",
+        "t171.log|sha256:437293d436fc6cebb1b92c540d5f8b73b4fcf989f7f5d8835d1cd5a0e29659c8",
+        "test-proof.json|sha256:5e44860527ac7a24ba7bd0fb868046a9e05fbd8e442b550535556d4f3ff1624f"
+      ]
+    },
+    {
+      "id": 492818925,
+      "tag_name": "untagged-d910b6984f45f7c988aa",
+      "draft": true,
+      "published_at": "2026-12-22T12:39:06Z",
+      "assets": [
+        "newzy-life-0.9.123.apk|sha256:494581479ec9f2341018d3330f03149d46bb8a9fa774f7f13a5a0945b3a58204",
+        "t167.log|sha256:404b5dd94efb07050142d60815288a1c6e014264785d93655854f76a12177c44",
+        "test-proof.json|sha256:fe998c5b6e77adb7d12787fe278da270bdd2f03462163bf00a169f466cd0936d"
+      ]
+    },
+    {
+      "id": 492812757,
+      "tag_name": "untagged-d8a6711233619b6860cd",
+      "draft": true,
+      "published_at": "2026-12-22T12:34:44Z",
+      "assets": [
+        "newzy-life-0.9.122.apk|sha256:828632d9707a7a997537f2771134ce330da1e739ab21d24dab83780b2bac7600",
+        "t166.log|sha256:78835ffa59f8c85a38b851a2e864bad5f296988135f757fce9b2263353a7cd0f",
+        "test-proof.json|sha256:d805cd87540da67aba999233bc0ae11ab8ce8f65f044f5afc919bb233c082fe1"
+      ]
+    },
+    {
+      "id": 492666074,
+      "tag_name": "untagged-cac7be91c6fb5afa3a96",
+      "draft": true,
+      "published_at": "2026-12-22T10:57:41Z",
+      "assets": [
+        "newzy-life-0.9.115.apk|sha256:fab33f6b47d9e74cd3715d3e4e2a6ea6d8f88252cb79ea603148576dfdce8801",
+        "t159.log|sha256:fda470e1f31fb7d867bef74df4c9614f33b049af8a7035efe1cb0e23b1256b22",
+        "test-proof.json|sha256:79ff1b4d65d20e39c8b797997d804fe11ed1046dc28e7aff2c2d0975096d5f60"
+      ]
+    },
+    {
+      "id": 492554976,
+      "tag_name": "untagged-ca47618a020b65622b7a",
+      "draft": true,
+      "published_at": "2026-12-22T09:32:23Z",
+      "assets": [
+        "newzy-life-0.9.112.apk|sha256:65652423ac81588b984ed2e5ffbf9d47bc778035e7a8fe9a12cdd1feb96b77d9",
+        "t156.log|sha256:d507d201cd7b23f806fbd1cfeab17f81dccb436b9e6dc965ccf122c6bbde3244",
+        "test-proof.json|sha256:39c765c321f3009e5f34534da8ee76f2141b916e0657ce436fe03c60995554d2"
+      ]
+    },
+    {
+      "id": 492758374,
+      "tag_name": "untagged-c0c0ca8693c6198b6c50",
+      "draft": true,
+      "published_at": "2026-12-22T11:57:47Z",
+      "assets": [
+        "newzy-life-0.9.118.apk|sha256:62cfb05c1e8bccd19c586b2626457d2b5d0ea0307cba5caf172c27281eafc966",
+        "t162.log|sha256:52c909aa5ed334e7c8a02ec7527c4eee414a280ccd1459003ea25338fc047d3f",
+        "test-proof.json|sha256:6c187e6b2a858358512f4601acaad2b5bbcb59aa305840bbfe8e354409656927"
+      ]
+    },
+    {
+      "id": 492825284,
+      "tag_name": "untagged-9fac62a7991251f9f816",
+      "draft": true,
+      "published_at": "2026-12-22T12:42:59Z",
+      "assets": [
+        "newzy-life-0.9.124.apk|sha256:2b2a717df44f2bd54245e34089352d185beb8765d9117c011c16fdf016d1088a",
+        "t168.log|sha256:c613b649aaf365e9129b33e8a209bed42325956dc274515217a53c450e419272",
+        "test-proof.json|sha256:5878b72d2d33efba05ada4edce353f1355ffec1ae4bb986e305a8b6cfd50289a"
+      ]
+    },
+    {
+      "id": 492514191,
+      "tag_name": "untagged-8e1885f53aa53b7ffd71",
+      "draft": true,
+      "published_at": "2026-12-22T08:58:51Z",
+      "assets": [
+        "newzy-life-0.9.110.apk|sha256:fe562c4a468a2a5fac0a1ac09b8890e028672e18c8042886de5984e3a00c24d1",
+        "t154.log|sha256:e6571f3cc0b595625cf97821b1d0c2fa49fc0ca0509a9e90b4a358fc49957fe2",
+        "test-proof.json|sha256:f0b7a82c31753812bbc4636bdeb3eb26c8bc6d8807dd63a2f722a3da6cd53dad"
+      ]
+    },
+    {
+      "id": 492983760,
+      "tag_name": "untagged-77db1811df9d7b400de8",
+      "draft": true,
+      "published_at": "2026-12-22T14:30:27Z",
+      "assets": [
+        "newzy-life-0.9.126.apk|sha256:457506c25027a39b77c20ee3ed22cc278a6e2b23fb4221100e717f27b4f648e0",
+        "t170.log|sha256:04bbed41519de56447fd416f6f933212d328d24f78ba9713cbca43e3a2119fbc",
+        "test-proof.json|sha256:7fe805b3b369d5927b5f6a229cec18ab1d828920db84b62d1f0627637014b431"
+      ]
+    },
+    {
+      "id": 492794973,
+      "tag_name": "untagged-6c2eb6ac8521de9198c5",
+      "draft": true,
+      "published_at": "2026-12-22T12:22:03Z",
+      "assets": [
+        "newzy-life-0.9.120.apk|sha256:d0db7f01f49654ea5bde50b0d630984c03b5d265de3dde2cc4e578dda1eb3a24",
+        "t164.log|sha256:a3628570d8ae0e03cf814ee57dc40110859b0bcfd2bbe97432b9aabc5de2f09f",
+        "test-proof.json|sha256:88162a1e5be89c49da8488268a023396a5db95e0841b2b9179376b174b599ec2"
+      ]
+    },
+    {
+      "id": 492642868,
+      "tag_name": "untagged-5274bcb66feaf5c8e892",
+      "draft": true,
+      "published_at": "2026-12-22T10:39:24Z",
+      "assets": [
+        "newzy-life-0.9.114.apk|sha256:5ffe56c97cbd5dd7093446ba0436f80de930ea213960dbc6e0da4a116d897212",
+        "t158.log|sha256:7b39000de5c0d8cd0d75457b8e42549946e33f40b929dc7e5971f71309a75f6a",
+        "test-proof.json|sha256:00bf31e68331b23d4100c3f775944f46583de1a9c2b251970e23d721869ce3a4"
+      ]
+    },
+    {
+      "id": 493077448,
+      "tag_name": "untagged-42ff3f8c34c7947d753d",
+      "draft": true,
+      "published_at": "2026-12-22T15:30:24Z",
+      "assets": [
+        "newzy-life-0.9.128.apk|sha256:a6a9a69cb07de951cbde97ce25a2f5124f6b44a5dbf5d82261d37311cb23dced",
+        "t172.log|sha256:89d1ed1c115dae16131339267fcb1bf6e551094cb7022258378ee6efb771fe7c",
+        "test-proof.json|sha256:0c7b92393f29eb962df3973db3b4da139365f73939f6c70cfa22c1eeda589c28"
+      ]
+    },
+    {
+      "id": 492702150,
+      "tag_name": "untagged-4155a48a7870e5a0f9cf",
+      "draft": true,
+      "published_at": "2026-12-22T11:25:54Z",
+      "assets": [
+        "newzy-life-0.9.117.apk|sha256:81899a95551b86c49d2ed8257cccade371da4322f3ae5ad4b1d4dff32c293949",
+        "t161.log|sha256:8ca7e7f482d7abee34aac487c70e17595f44544fb0eea1d23c2b1cd60a2b1c54",
+        "test-proof.json|sha256:752631c5d460efd9fe780ceabfb94bdc981b202f4ccb3fc73562c4bf0f6b242d"
+      ]
+    },
+    {
+      "id": 492670486,
+      "tag_name": "untagged-30d17c17df331bafb4fe",
+      "draft": true,
+      "published_at": "2026-12-22T11:01:05Z",
+      "assets": [
+        "newzy-life-0.9.116.apk|sha256:87d20f720ea70c0b062dfb601bb684c2cdfeb3670d4092b1a3a72f753e7cefc6",
+        "t160.log|sha256:060514b2da3cad3a012b47ed7a737b83cd21557cdaa9c04b56356c77f1340110",
+        "test-proof.json|sha256:e26b1dbed69720d42f4f344534782bb05b273293c5b3c03c3c6a5587ed71aabf"
+      ]
+    },
+    {
+      "id": 492531874,
+      "tag_name": "untagged-2f4b365c48c9428062d0",
+      "draft": true,
+      "published_at": "2026-12-22T09:13:25Z",
+      "assets": [
+        "newzy-life-0.9.111.apk|sha256:a2a8a1c410aa20df8e189be42efe84c4a3192f25e8bbd07a1b8ec2d8315cd13b",
+        "t155.log|sha256:a9e6126c1e56e56e4e9c394f729cca903f372c1a2398e82d31817bdded52216f",
+        "test-proof.json|sha256:496990a51722b953e739ccdfd89ddb79ff00febdd437fc3fc205bc5f21fbf84f"
+      ]
+    },
+    {
+      "id": 492805674,
+      "tag_name": "untagged-25ca3f9698e047199787",
+      "draft": true,
+      "published_at": "2026-12-22T12:29:31Z",
+      "assets": [
+        "newzy-life-0.9.121.apk|sha256:caf6d0bd470dbd70e87174e317c68ac43100e4e4f2e7f04a5c670f691af46812",
+        "t165.log|sha256:711de68d2c272bbb28e348898a850466d0d38b60b58da0c9ff4f58d9202cc796",
+        "test-proof.json|sha256:a136e489b24bba656e48d02b01adcbc2ad637abf4f6b6c7c31c3b60f51d644ea"
+      ]
+    },
+    {
+      "id": 492621161,
+      "tag_name": "untagged-0604e347a4bda17579da",
+      "draft": true,
+      "published_at": "2026-12-22T10:22:43Z",
+      "assets": [
+        "newzy-life-0.9.113.apk|sha256:6e63f2cb59899771898d757e204d24d969db614541ef231851c212866278ca92",
+        "t157.log|sha256:b16859d49bc326e6ad76c90d06e7e3c6b58c865639f2a4742cfeb2e953e5ecbb",
+        "test-proof.json|sha256:9da24b6e92b0a512bd86e3218d1dd3ef2812af307bda81ce66fe85513e732636"
+      ]
+    },
+    {
+      "id": 492854375,
+      "tag_name": "untagged-03ce655439377fe3cda7",
+      "draft": true,
+      "published_at": "2026-12-22T13:03:50Z",
+      "assets": [
+        "newzy-life-0.9.125.apk|sha256:17d0d208d892730e025d9dfb05e2a07802b136fe672415387691ce82a444fec2",
+        "t169.log|sha256:02852e54ccf3d4ac9a4f9eb885b78190efe9609485440ef7d88594d32820b89c",
+        "test-proof.json|sha256:cbf124a42de60cfa94340ac8c0d96daf8b8158ebbe030794a3fef4326ec36dea"
+      ]
+    },
+    {
+      "id": 490950367,
+      "tag_name": "v0.9.96-vc140",
+      "draft": true,
+      "published_at": "2026-12-21T09:14:36Z",
+      "assets": [
+        "newzy-life-0.9.96.apk|sha256:09647460648b1711ae6550ffc6ee654a333a55071124a8b4cca88d08aa736a42",
+        "test-proof.json|sha256:e110488350446dfb685de620bfde7763136d9a7a09085f201972cd58959ecebb",
+        "tests-0.9.97-vc141.log|sha256:4b6b6cb3fccd98d4a97a589a9826c2c62ca5deae532979ff28d0cea17fe9ae19"
+      ]
+    },
+    {
+      "id": 489562433,
+      "tag_name": "untagged-f3d0b515ab70473ea4a3",
+      "draft": true,
+      "published_at": "2026-12-20T07:52:29Z",
+      "assets": [
+        "newzy-life-0.9.95.apk|sha256:742bd87dee6adfb98122e2f3bc1158835bfe7deed8aec6ba4512ab60aea2db2e",
+        "test-proof-0.9.95.json|sha256:a74f6ac8bf220cefb02622dde40355237ce601094015daa2eb15e2a40bcaba49",
+        "test-proof.json|sha256:95f9a2b3c309534bb6abd2c90319dc6a2a56ad6107841252a728457fb270bb52",
+        "tests-0.9.95.log|sha256:44471b69922c22de41e6804be43fc80a3b6ff7a54aa336b80cbe809c4bed77ee",
+        "tests-0.9.95b.log|sha256:64837122e5927b3b671f1132def088168cc47fc805c33a214ca2cd98072f0bcf"
+      ]
+    },
+    {
+      "id": 489500293,
+      "tag_name": "v0.9.91-vc135",
+      "draft": true,
+      "published_at": "2026-12-19T22:22:19Z",
+      "assets": [
+        "newzy-life-0.9.91.apk|sha256:b9ca52fc33d43c5e95d2e6e723bd30ce526b7ec0876a9996921aa26f74b40dfc"
+      ]
+    },
+    {
+      "id": 489491969,
+      "tag_name": "v0.9.90-vc134",
+      "draft": true,
+      "published_at": "2026-12-19T22:09:51Z",
+      "assets": [
+        "newzy-life-0.9.90.apk|sha256:75a35c2bab659c9efebde21241024b4655a49305021a89aba5bfc8154d10e031"
+      ]
+    },
+    {
+      "id": 489488341,
+      "tag_name": "v0.9.89-vc133",
+      "draft": true,
+      "published_at": "2026-12-19T22:04:28Z",
+      "assets": [
+        "newzy-life-0.9.89.apk|sha256:9f43f65bbf58423fab2e61cc30ad00789f1a8904022b17419386954e4cd42f8a"
+      ]
+    },
+    {
+      "id": 489483054,
+      "tag_name": "v0.9.88-vc132",
+      "draft": true,
+      "published_at": "2026-12-19T21:56:28Z",
+      "assets": [
+        "newzy-life-0.9.88.apk|sha256:4d4413b9c18ab7fe526b8a7a349632a8928998748ca95a9b561c6fbc12dddbcc"
+      ]
+    },
+    {
+      "id": 489477956,
+      "tag_name": "v0.9.87-vc131",
+      "draft": true,
+      "published_at": "2026-12-19T21:48:50Z",
+      "assets": [
+        "newzy-life-0.9.87.apk|sha256:cc2472afd7c2ec0137b5d8999ed8d978e1ac4c0c62fc6169850105427b5cd484"
+      ]
+    },
+    {
+      "id": 493384933,
+      "tag_name": "v0.9.130-vc174",
+      "draft": false,
+      "published_at": "2026-12-22T19:11:04Z",
+      "assets": [
+        "newzy-life-0.9.130.apk|sha256:458351566c353323c6553d4a7f180b4a6b0fe7ed4a5b150ced01d7b9974cfb6a",
+        "test-0.9.130.log|sha256:1835618668667d18116379685d80c50b45471f59074499e7f10bd8d889fb8ca6",
+        "test-proof.json|sha256:a93c5324353649438ea1b5af1677b1c6aef80e947c6580b2ec622cbda31b21ce"
+      ]
+    },
+    {
+      "id": 492492061,
+      "tag_name": "v0.9.109-vc153",
+      "draft": false,
+      "published_at": "2026-12-22T08:41:00Z",
+      "assets": [
+        "newzy-life-0.9.109.apk|sha256:5d86ee08f6762de81295a8a1afe88d33737b9642e7c1b8e69d1863721ec1d16e",
+        "t153.log|sha256:5675ce47f32ca59b1108979c8748fb9e95f9a33614c861becba002559723f4c7",
+        "test-proof.json|sha256:8d65170e64f67df483a9a647b03b0bf5dd97ab7ab3064f942c588015ba074987"
+      ]
+    },
+    {
+      "id": 492474556,
+      "tag_name": "v0.9.108-vc152",
+      "draft": false,
+      "published_at": "2026-12-22T08:27:08Z",
+      "assets": [
+        "newzy-life-0.9.108.apk|sha256:8ea3d8e9f212d960d68ae68e4ed330f8769c540522c11e7265af3547811c040a",
+        "t152.log|sha256:a069988030ea4ab65b49b12b70894ebbdcb9b2fe00fce737a96212cc2d6eb888",
+        "test-proof.json|sha256:dc24e98492f8fd46b0df4cdde2a7eb3a13565c316d9e76ec594c9a25e24e4d0d"
+      ]
+    },
+    {
+      "id": 491828459,
+      "tag_name": "v0.9.107-vc151",
+      "draft": false,
+      "published_at": "2026-12-21T20:45:29Z",
+      "assets": [
+        "newzy-life-0.9.107.apk|sha256:e1de41f1256872858ffbf4c0e220ee37fedb185678b015900d594c20b532ec1b",
+        "t151.log|sha256:16390e1d721c4c60c5e420eed2aa1ffc24a575a94c25770b3a2312b83857fee2",
+        "test-proof.json|sha256:fd6b2288e010fa2859022910b1bab4cb7c4adde8023ce974c33bc20724ac7426"
+      ]
+    },
+    {
+      "id": 491566021,
+      "tag_name": "v0.9.106-vc150",
+      "draft": false,
+      "published_at": "2026-12-21T17:15:22Z",
+      "assets": [
+        "newzy.apk|sha256:5ac9bbe509e38bc6735763658534e58bac51fa1e4e0f0d61eb836761dc4db35f",
+        "test-proof.json|sha256:b91039ca68831a854b5f75f945ccdef282389cad96be1377844d8e80c152ef19"
+      ]
+    },
+    {
+      "id": 491550786,
+      "tag_name": "v0.9.105-vc149",
+      "draft": false,
+      "published_at": "2026-12-21T17:03:10Z",
+      "assets": [
+        "newzy.apk|sha256:a3e2843d4c0cee15ced3f484fe02f653797cd1e0e995ba46dcea33335aea3739",
+        "test-proof.json|sha256:df672612fab658b20895bca2adbebb018bc2529a3f15f49609972bd4aad30f72"
+      ]
+    },
+    {
+      "id": 491543457,
+      "tag_name": "v0.9.104-vc148",
+      "draft": false,
+      "published_at": "2026-12-21T16:57:20Z",
+      "assets": [
+        "newzy.apk|sha256:4556d386f31d1e1d2bcd89ee69ef8d49c819508fe3b2ab2c500e727f7b6805ef",
+        "test-proof.json|sha256:52a351bde724c729e52106c8e0ba858393aa7c794a19b41597a12d65319f7254"
+      ]
+    },
+    {
+      "id": 491194540,
+      "tag_name": "v0.9.103-vc147",
+      "draft": false,
+      "published_at": "2026-12-21T12:43:20Z",
+      "assets": [
+        "newzy.apk|sha256:ac67f55c380063128d49989b8a6351dc417c704fbb34d42ec606ebc85940ebd3",
+        "test-proof.json|sha256:3e2ee97ed0ceb2b6f43cbabceb58480d0fd5a73adde9e1076b143f250fc00ee9"
+      ]
+    },
+    {
+      "id": 491176219,
+      "tag_name": "v0.9.102-vc146",
+      "draft": false,
+      "published_at": "2026-12-21T12:28:22Z",
+      "assets": [
+        "newzy.apk|sha256:191d211780e25f069d843dc0799fe6a07d935688e7b809485f046e69d56cb339",
+        "test-proof.json|sha256:3edb6b4293c7dc09ac71f310d50418a20dab8ae40bf56031b9ff6945dd75f3a5"
+      ]
+    },
+    {
+      "id": 491016489,
+      "tag_name": "v0.9.101-vc145",
+      "draft": false,
+      "published_at": "2026-12-21T10:12:33Z",
+      "assets": [
+        "newzy.apk|sha256:f3ed1f9a7b30fb12c83f24b0952ad1927eeb273e1da2d180c25396c653e4c477",
+        "test-proof.json|sha256:f2a0839edc0ed7a2e6ef76832962d5611f66fa006b1967391ff74689e6652c37"
+      ]
+    },
+    {
+      "id": 490984642,
+      "tag_name": "v0.9.100-vc144",
+      "draft": false,
+      "published_at": "2026-12-21T09:45:19Z",
+      "assets": [
+        "newzy-life-0.9.100.apk|sha256:6129a8ad0b34578fea098de6bd1032ad4b54c39344e439b2c2e4fefe35c4de6a",
+        "test-proof.json|sha256:38696e60ff15a3ed613f85e5db2f5a27d168760c475c7f9b150319ec61fd6a15"
+      ]
+    },
+    {
+      "id": 490970014,
+      "tag_name": "v0.9.99-vc143",
+      "draft": false,
+      "published_at": "2026-12-21T09:32:16Z",
+      "assets": [
+        "newzy-life-0.9.99.apk|sha256:0709802335d63b4b2622394f46e12b51e833517beb0a964c0ca789b72a0b2ebb",
+        "test-proof.json|sha256:6d23828f5fab3f278a684d96168b5c83eb638903b8ca4e2f10567fb938625aa9"
+      ]
+    },
+    {
+      "id": 490965392,
+      "tag_name": "v0.9.98-vc142",
+      "draft": false,
+      "published_at": "2026-12-21T09:28:17Z",
+      "assets": [
+        "newzy-life-0.9.98.apk|sha256:3f63d962f7c66677a51e7a8a5dea7df01fcad2ded760865b3d8e8419c3eefeb7",
+        "test-proof.json|sha256:494057b7d6f3122b9f386f1143e8178c287f7834ec8d2ca9b991fe447427a5ab"
+      ]
+    },
+    {
+      "id": 490955559,
+      "tag_name": "v0.9.97-vc141",
+      "draft": false,
+      "published_at": "2026-12-21T09:22:40Z",
+      "assets": [
+        "newzy-life-0.9.97.apk|sha256:4b0658ade554391c07e756abb0edc849ee54fcd1511c727115c30154610533a8",
+        "test-proof.json|sha256:6bfe2b9eb169f23289e43ba040f186937d3e6cf591788de0c48da6db6a937430"
+      ]
+    },
+    {
+      "id": 489818616,
+      "tag_name": "v0.9.95-vc139",
+      "draft": false,
+      "published_at": "2026-12-20T08:10:37Z",
+      "assets": [
+        "newzy-life-0.9.95.apk|sha256:619f1ef5b9cbcc8468aff974001e4c1b5349b39dd84785ef03f13eb0cfd7eb3e",
+        "test-proof.json|sha256:0274e0ffad8b003fc73fed4919f6c63bba602bc1adf8f1117d8002e1948a11ef",
+        "tests-0.9.96-vc140.log|sha256:95877ccb35c5e1b37ddc4923869faf7daccb432bf475f0b8504921dfa716d402"
+      ]
+    },
+    {
+      "id": 489517654,
+      "tag_name": "v0.9.94-vc138",
+      "draft": false,
+      "published_at": "2026-12-19T22:49:00Z",
+      "assets": [
+        "newzy-life-0.9.94.apk|sha256:8f88f951b7c7fd303016e515a98b26e78bbe05a083b16157009cc103fc7d1706",
+        "t145.log|sha256:f870530680103c87b9fb7223cee2a716bc6e0b460e9d919e165a5f980571b566",
+        "t146.log|sha256:dab5c4238d3bf24923c35757f6c6dba59e70c2270e8237eef67825e95b407143",
+        "t164.log|sha256:a3628570d8ae0e03cf814ee57dc40110859b0bcfd2bbe97432b9aabc5de2f09f",
+        "t165.log|sha256:711de68d2c272bbb28e348898a850466d0d38b60b58da0c9ff4f58d9202cc796",
+        "t166.log|sha256:78835ffa59f8c85a38b851a2e864bad5f296988135f757fce9b2263353a7cd0f",
+        "t167.log|sha256:404b5dd94efb07050142d60815288a1c6e014264785d93655854f76a12177c44",
+        "t168.log|sha256:c613b649aaf365e9129b33e8a209bed42325956dc274515217a53c450e419272",
+        "t169.log|sha256:02852e54ccf3d4ac9a4f9eb885b78190efe9609485440ef7d88594d32820b89c",
+        "t170.log|sha256:04bbed41519de56447fd416f6f933212d328d24f78ba9713cbca43e3a2119fbc",
+        "t171.log|sha256:437293d436fc6cebb1b92c540d5f8b73b4fcf989f7f5d8835d1cd5a0e29659c8",
+        "t172.log|sha256:89d1ed1c115dae16131339267fcb1bf6e551094cb7022258378ee6efb771fe7c",
+        "t173.log|sha256:edb7112770e0f9f7040424b22758a9fa1c802a3fd7d2a298fa1d390af59dbfc2",
+        "tests-0.9.100-vc144.log|sha256:ebcf786a194fa261276392415f0fd8ade3235f2db4108b0edbb6a6f19c20bd39",
+        "tests-0.9.95-vc139.log|sha256:ca1344aaebb363de3559e3594cbe96f09b80575f62a4d110b0ce60cdd58bf675",
+        "tests-0.9.97-vc141-b.log|sha256:4b6b6cb3fccd98d4a97a589a9826c2c62ca5deae532979ff28d0cea17fe9ae19",
+        "tests-0.9.98-vc142.log|sha256:deb525039a9c76a53868a8f13c833b598421bbf7d0ca6b1ef945b5ac936ffb00",
+        "tests-0.9.99-vc143.log|sha256:13168e63b7a397dbb1d55961fdf5bce50837b5fca3e3861673e53d24d44e693b"
+      ]
+    },
+    {
+      "id": 489512779,
+      "tag_name": "v0.9.93-vc137",
+      "draft": false,
+      "published_at": "2026-12-19T22:41:29Z",
+      "assets": [
+        "newzy-life-0.9.93.apk|sha256:d80d300f3077879075c946707de530a1fed4d872e6963e87f9a019357a443a1e"
+      ]
+    },
+    {
+      "id": 489503472,
+      "tag_name": "v0.9.92-vc136",
+      "draft": false,
+      "published_at": "2026-12-19T22:27:10Z",
+      "assets": [
+        "newzy-life-0.9.92.apk|sha256:b9041e74225da936e69140ab3f93f1f8fde37ca99ca5892bde264a41cfbb2264"
+      ]
+    },
+    {
+      "id": 489469413,
+      "tag_name": "v0.9.86-vc130",
+      "draft": false,
+      "published_at": "2026-12-19T21:36:01Z",
+      "assets": [
+        "newzy-life-0.9.86.apk|sha256:1b1194386a21c20fe5f593cc2893cfddbe754e3e087a861ecf6a378242b0c30a"
+      ]
+    },
+    {
+      "id": 489172904,
+      "tag_name": "v0.9.85-vc129",
+      "draft": false,
+      "published_at": "2026-12-19T14:52:30Z",
+      "assets": [
+        "newzy-life-0.9.85.apk|sha256:e6dc8b7286fe62d9916be387c6138cf69ff38a6d3401cee685ba566c972d927b"
+      ]
+    },
+    {
+      "id": 489169383,
+      "tag_name": "v0.9.84-vc128",
+      "draft": false,
+      "published_at": "2026-12-19T14:47:54Z",
+      "assets": [
+        "newzy-life-0.9.84.apk|sha256:f10bbec77881d9010010f90670bb7879ec74da1e2f4e2424c6853151dcc062d0"
+      ]
+    },
+    {
+      "id": 489165913,
+      "tag_name": "v0.9.83-vc127",
+      "draft": false,
+      "published_at": "2026-12-19T14:43:25Z",
+      "assets": [
+        "newzy-life-0.9.83.apk|sha256:91e51dbf15223ff8be4eeb5b717fe3b6d70273cb06ba8f6353b564bd4ca318bd"
+      ]
+    },
+    {
+      "id": 489162703,
+      "tag_name": "v0.9.82-vc126",
+      "draft": false,
+      "published_at": "2026-12-19T14:39:10Z",
+      "assets": [
+        "newzy-life-0.9.82.apk|sha256:cbbf27c738e6d67907a6a02048f8c0ecd89130ee80c62fca68e0201ace3412fe"
+      ]
+    },
+    {
+      "id": 489154564,
+      "tag_name": "v0.9.81-vc125",
+      "draft": false,
+      "published_at": "2026-12-19T14:28:22Z",
+      "assets": [
+        "newzy-life-0.9.81.apk|sha256:8f12bb5c76fc609954c098ba4b83ed37cada91aa8c3eacfc28654a12ca2ab4a1"
+      ]
+    },
+    {
+      "id": 489148963,
+      "tag_name": "v0.9.80-vc124",
+      "draft": false,
+      "published_at": "2026-12-19T14:20:46Z",
+      "assets": [
+        "newzy-life-0.9.80.apk|sha256:498c5fb5cbe43d54ae8b28c4b9d085476755a79649b95b42d5486c89e28b20f8"
+      ]
+    },
+    {
+      "id": 489145233,
+      "tag_name": "v0.9.79-vc123",
+      "draft": false,
+      "published_at": "2026-12-19T14:15:48Z",
+      "assets": [
+        "newzy-life-0.9.79.apk|sha256:d5683a59767651dbc7b284a3978d9607143b783d759cf8566fee0cab669027c9"
+      ]
+    },
+    {
+      "id": 489138465,
+      "tag_name": "v0.9.78-vc122",
+      "draft": false,
+      "published_at": "2026-12-19T14:06:41Z",
+      "assets": [
+        "newzy-life-0.9.78.apk|sha256:e02b392551fb6a43f2b2f64ccc8e5f7ede2426d5e0c0d59504d78a7d16ab0c61"
+      ]
+    },
+    {
+      "id": 488834767,
+      "tag_name": "v0.9.74-vc118",
+      "draft": false,
+      "published_at": "2026-12-19T06:18:02Z",
+      "assets": [
+        "newzy-life-0.9.74.apk|sha256:53028c33f8c5fb98c1f94838714390f2bdbc9283db779f37e50e483eac14571a"
+      ]
+    },
+    {
+      "id": 488622606,
+      "tag_name": "v0.9.73-vc117",
+      "draft": false,
+      "published_at": "2026-12-19T00:08:57Z",
+      "assets": [
+        "newzy-life-0.9.73.apk|sha256:490ecbbabce269ad08d0121282d38f1bed76262bd8f356446f729bdb2f5734dc"
+      ]
+    },
+    {
+      "id": 488542669,
+      "tag_name": "v0.9.72-vc116",
+      "draft": false,
+      "published_at": "2026-12-18T22:21:15Z",
+      "assets": [
+        "newzy-life-0.9.72.apk|sha256:c7a8e861559cc18fbc0f0166bc5fc72265a5eb4139afa5a8467d2950c81aebbd"
+      ]
+    },
+    {
+      "id": 488404464,
+      "tag_name": "v0.9.71-vc115",
+      "draft": false,
+      "published_at": "2026-12-18T19:53:43Z",
+      "assets": [
+        "newzy-life-0.9.71.apk|sha256:607dabda496d5366df74ee3e615a35fbf161b25a2d8a2b702fc112120933bb07"
+      ]
+    },
+    {
+      "id": 487768856,
+      "tag_name": "v0.9.70-vc114",
+      "draft": false,
+      "published_at": "2026-12-18T11:05:44Z",
+      "assets": [
+        "newzy-life-0.9.70.apk|sha256:2fc94e2b931fa15ed17997388da1184c1e1f54b8412167b131fdf4d5b5630841"
+      ]
+    },
+    {
+      "id": 487766525,
+      "tag_name": "v0.9.69-vc113",
+      "draft": false,
+      "published_at": "2026-12-18T11:03:37Z",
+      "assets": [
+        "newzy-life-0.9.69.apk|sha256:dcbb01375516f19119eda28caedb88440e81d50d696ad7cc5720761561de707c"
+      ]
+    },
+    {
+      "id": 487704765,
+      "tag_name": "v0.9.68-vc112",
+      "draft": false,
+      "published_at": "2026-12-18T10:09:19Z",
+      "assets": [
+        "newzy-life-0.9.68.apk|sha256:018bc99d1586efeba1ae9095d750febbd6b9bfbfcd02f9e9a8a1494106e9d8ed"
+      ]
+    },
+    {
+      "id": 487650884,
+      "tag_name": "v0.9.67-vc111",
+      "draft": false,
+      "published_at": "2026-12-18T09:23:02Z",
+      "assets": [
+        "newzy-life-0.9.67.apk|sha256:f5eef58ab7796ace92417d6c435901507ada4838ba78e68d28b89a2ff5b453f1"
+      ]
+    },
+    {
+      "id": 487611174,
+      "tag_name": "v0.9.66-vc110",
+      "draft": false,
+      "published_at": "2026-12-18T08:47:10Z",
+      "assets": [
+        "newzy-life-0.9.66.apk|sha256:433cfff175fbed6a01ed7ac991f2e70e49d9a17891330faedf75b92496978767"
+      ]
+    },
+    {
+      "id": 487595667,
+      "tag_name": "v0.9.65-vc109",
+      "draft": false,
+      "published_at": "2026-12-18T08:32:49Z",
+      "assets": [
+        "newzy-life-0.9.65.apk|sha256:e61c3db5e63b176407682104a3f2e29b857cb5bb7fdf65f619c6bd6fe4aca3b0"
+      ]
+    },
+    {
+      "id": 487572954,
+      "tag_name": "v0.9.64-vc108",
+      "draft": false,
+      "published_at": "2026-12-18T08:10:50Z",
+      "assets": [
+        "newzy-life-0.9.64.apk|sha256:92930ee51e1f772ed0a88fca2d8d7baf3444da464a60e00aee310c57f5cb2df2"
+      ]
+    },
+    {
+      "id": 487531231,
+      "tag_name": "v0.9.63-vc107",
+      "draft": false,
+      "published_at": "2026-12-18T07:27:04Z",
+      "assets": [
+        "newzy-life-0.9.63.apk|sha256:e33971739ce23851777d0f1e60328d7b1701d6ad2c37096fa3009afaa2fa2bfd"
+      ]
+    },
+    {
+      "id": 487530331,
+      "tag_name": "v0.9.62-vc106",
+      "draft": false,
+      "published_at": "2026-12-18T07:26:05Z",
+      "assets": [
+        "newzy-life-0.9.62.apk|sha256:a0b7692904f34b55eb7370532c2672b54d1c0e3e7eea813650f2d3286d308f62"
+      ]
+    },
+    {
+      "id": 487529468,
+      "tag_name": "v0.9.61-vc105",
+      "draft": false,
+      "published_at": "2026-12-18T07:25:05Z",
+      "assets": [
+        "newzy-life-0.9.61.apk|sha256:f913adf4f3a22169a7b625a91bd7cbfcfbf54bf5c2969078a9e937b5093f6b68"
+      ]
+    },
+    {
+      "id": 487528692,
+      "tag_name": "v0.9.60-vc104",
+      "draft": false,
+      "published_at": "2026-12-18T07:24:12Z",
+      "assets": [
+        "newzy-life-0.9.60.apk|sha256:ba0646234c63dbbb21abd62bbf4e02d979198217a739a07967ddf5f6d995849b"
+      ]
+    },
+    {
+      "id": 487509967,
+      "tag_name": "v0.9.59-vc103",
+      "draft": false,
+      "published_at": "2026-12-18T07:02:26Z",
+      "assets": [
+        "newzy-life-0.9.59.apk|sha256:a0cee8b6ec277e18f43535394cd49f5edfac647bbcaac29927ca869e43b4fa58"
+      ]
+    },
+    {
+      "id": 487048461,
+      "tag_name": "v0.9.58",
+      "draft": false,
+      "published_at": "2026-12-17T21:24:17Z",
+      "assets": [
+        "newzy-life-0.9.58.apk|sha256:d7a89dad52dfa4d0c9336b4d807c5ed196d237158c1d88b30afbd1e62a1d8b44"
+      ]
+    },
+    {
+      "id": 487035544,
+      "tag_name": "v0.9.57",
+      "draft": false,
+      "published_at": "2026-12-17T21:12:54Z",
+      "assets": [
+        "newzy-life-0.9.57.apk|sha256:3aeef9495e3643094d4284252383afbe3581075a54084b3c50be146977af3543"
+      ]
+    },
+    {
+      "id": 487032687,
+      "tag_name": "v0.9.56",
+      "draft": false,
+      "published_at": "2026-12-17T21:10:33Z",
+      "assets": [
+        "newzy-life-0.9.56.apk|sha256:88d5d7f10c33f3d5db2cdf92f522d72d7977f088f9113e68df8ae88c6874a58b"
+      ]
+    },
+    {
+      "id": 487024711,
+      "tag_name": "v0.9.55",
+      "draft": false,
+      "published_at": "2026-12-17T21:03:42Z",
+      "assets": [
+        "newzy-life-0.9.55.apk|sha256:852c140cf6c5d274b7ed428cd942357e49d9d2eb763c175a1931b58a5832119f"
+      ]
+    },
+    {
+      "id": 487017465,
+      "tag_name": "v0.9.54",
+      "draft": false,
+      "published_at": "2026-12-17T20:57:28Z",
+      "assets": [
+        "newzy-life-0.9.54.apk|sha256:193a83ae197d3be3abec39514885ec8023dcff09f75ed1f0063f84376b654f8b"
+      ]
+    },
+    {
+      "id": 487006253,
+      "tag_name": "v0.9.53",
+      "draft": false,
+      "published_at": "2026-12-17T20:48:01Z",
+      "assets": [
+        "newzy-life-0.9.53.apk|sha256:5e2aa6b6252534a6f3b23649eb9b17e4e2b18c1e7c13ec8982a4857e079ceaef"
+      ]
+    },
+    {
+      "id": 486890070,
+      "tag_name": "v0.9.50",
+      "draft": false,
+      "published_at": "2026-12-17T19:10:51Z",
+      "assets": [
+        "newzy-life-0.9.50.apk|sha256:6ce65555ca92f73c431bec602222ae2dc30bc75b18377f3c8ce54191eb7ff1b6"
+      ]
+    },
+    {
+      "id": 486883937,
+      "tag_name": "v0.9.49",
+      "draft": false,
+      "published_at": "2026-12-17T19:05:43Z",
+      "assets": [
+        "newzy-life-0.9.49.apk|sha256:bfb798e5a757ad8bdbdc4b8f40bc7c44e1e918d1aa60cd0abf465b0c54da88b2"
+      ]
+    },
+    {
+      "id": 486878981,
+      "tag_name": "v0.9.48",
+      "draft": false,
+      "published_at": "2026-12-17T19:01:53Z",
+      "assets": [
+        "newzy-life-0.9.48.apk|sha256:e3b54efe4161657e352b0632990492d956545b4a36d7c83d9d5a516d81a54dbb"
+      ]
+    },
+    {
+      "id": 486876146,
+      "tag_name": "v0.9.47",
+      "draft": false,
+      "published_at": "2026-12-17T18:59:36Z",
+      "assets": [
+        "newzy-life-0.9.47.apk|sha256:c6ca27ba24178b25355c9608aad6241bd6043405e79021e51d0d17f90fa98416"
+      ]
+    },
+    {
+      "id": 486873732,
+      "tag_name": "v0.9.46",
+      "draft": false,
+      "published_at": "2026-12-17T18:57:36Z",
+      "assets": [
+        "newzy-life-0.9.46.apk|sha256:b2232c12ee0fed755eaf8f1163d1c934e24f3a43b1c5afcb931c342914c7ac49"
+      ]
+    },
+    {
+      "id": 486869783,
+      "tag_name": "v0.9.45",
+      "draft": false,
+      "published_at": "2026-12-17T18:54:21Z",
+      "assets": [
+        "newzy-life-0.9.45.apk|sha256:09a8ac5a5f75c369598a7dd079e3cc65209be94a752bc6de3e76c0aec51dd3ba"
+      ]
+    },
+    {
+      "id": 486864817,
+      "tag_name": "v0.9.44",
+      "draft": false,
+      "published_at": "2026-12-17T18:50:05Z",
+      "assets": [
+        "newzy-life-0.9.44.apk|sha256:2246e125cd187d2ae45633d1dc61a787010ca870572a3c8fb910c7cd7a8b5eae"
+      ]
+    },
+    {
+      "id": 485776993,
+      "tag_name": "v0.9.43",
+      "draft": false,
+      "published_at": "2026-12-17T03:10:39Z",
+      "assets": [
+        "newzy-life-0.9.43.apk|sha256:f27ef119d6f014e13a8be3d9b6007dffaa34d4fc93cd477c1c03f886bfef892d"
+      ]
+    },
+    {
+      "id": 485765746,
+      "tag_name": "v0.9.42",
+      "draft": false,
+      "published_at": "2026-12-17T02:56:19Z",
+      "assets": [
+        "newzy-life-0.9.42.apk|sha256:a321d79c2f0de8d1b371c7628f23e888b21751b2ae9cc1c24c8d4f80ccb1092a"
+      ]
+    },
+    {
+      "id": 485725831,
+      "tag_name": "v0.9.41",
+      "draft": false,
+      "published_at": "2026-12-17T02:06:54Z",
+      "assets": [
+        "newzy-life-0.9.41.apk|sha256:4ade8408512f7cfded7c7ee708b5216285194a67e4368e25a05c5d58b46c8532"
+      ]
+    },
+    {
+      "id": 485549334,
+      "tag_name": "v0.9.40",
+      "draft": false,
+      "published_at": "2026-12-16T22:30:38Z",
+      "assets": [
+        "newzy-life-0.9.40.apk|sha256:75e065d0366d23ca3f335d983510b5c83877d356873b4d1440175ebc4c434cae"
+      ]
+    },
+    {
+      "id": 485540185,
+      "tag_name": "v0.9.39",
+      "draft": false,
+      "published_at": "2026-12-16T22:21:14Z",
+      "assets": [
+        "newzy-life-0.9.39.apk|sha256:47a6498256bb12c47e653a7b5d7612dd8b47583e1a2443ffcaf55852d0aff671"
+      ]
+    },
+    {
+      "id": 485522366,
+      "tag_name": "v0.9.38",
+      "draft": false,
+      "published_at": "2026-12-16T22:03:39Z",
+      "assets": [
+        "newzy-life-0.9.38.apk|sha256:fc89555cf42f84003b7898f55dac64ff7a620bedaf7065aa50057683a5ac3cad"
+      ]
+    },
+    {
+      "id": 485518536,
+      "tag_name": "v0.9.37",
+      "draft": false,
+      "published_at": "2026-12-16T21:59:55Z",
+      "assets": [
+        "newzy-life-0.9.37.apk|sha256:6f3e3f1c8fc986992d36646af3cd3e4b97da9aa52001167d49eff6313de315f6"
+      ]
+    },
+    {
+      "id": 485176523,
+      "tag_name": "v0.9.36",
+      "draft": false,
+      "published_at": "2026-12-16T17:16:26Z",
+      "assets": [
+        "newzy-life-0.9.36.apk|sha256:71c11d86cbc87ac44515cc2b373653e914d054d4e9fae3151c89f2d1f7b1a4b0"
+      ]
+    },
+    {
+      "id": 484965988,
+      "tag_name": "v0.9.35",
+      "draft": false,
+      "published_at": "2026-12-16T14:50:11Z",
+      "assets": [
+        "newzy-life-0.9.35.apk|sha256:81b6d3eac142a0a1febcdd70f8ce54ca9a088d8df704a08bdf274a3d8401951c"
+      ]
+    },
+    {
+      "id": 484450384,
+      "tag_name": "v0.9.34",
+      "draft": false,
+      "published_at": "2026-12-16T08:07:46Z",
+      "assets": [
+        "newzy-life-0.9.34.apk|sha256:fe597781840a7f5dff17f0325e9be90b625bf8099645e08c8d7bcf2ac519b584"
+      ]
+    },
+    {
+      "id": 484446908,
+      "tag_name": "v0.9.33",
+      "draft": false,
+      "published_at": "2026-12-16T08:04:39Z",
+      "assets": [
+        "newzy-life-0.9.33.apk|sha256:025421f9c175b3975fa5f24d52b299869624d7d021aef14904bfc44943be602f"
+      ]
+    },
+    {
+      "id": 484439525,
+      "tag_name": "v0.9.32",
+      "draft": false,
+      "published_at": "2026-12-16T07:57:26Z",
+      "assets": [
+        "newzy-life-0.9.32.apk|sha256:8e05a71f64a6560c3d5b59ca357301c17b4b1b0f0eeb26ec6d1ee8b25a219542"
+      ]
+    },
+    {
+      "id": 484435915,
+      "tag_name": "v0.9.31",
+      "draft": false,
+      "published_at": "2026-12-16T07:53:43Z",
+      "assets": [
+        "newzy-life-0.9.31.apk|sha256:ce61d0ad1500e29835df4a72c20a198c9f0623695f4575edacd5b86f059760bc"
+      ]
+    },
+    {
+      "id": 484431028,
+      "tag_name": "v0.9.30",
+      "draft": false,
+      "published_at": "2026-12-16T07:48:53Z",
+      "assets": [
+        "newzy-life-0.9.30.apk|sha256:12c2def76762b72130e5b2ee040c3c66f26a0789a90c411287fb9c9b284b2350"
+      ]
+    },
+    {
+      "id": 484429210,
+      "tag_name": "v0.9.29",
+      "draft": false,
+      "published_at": "2026-12-16T07:46:56Z",
+      "assets": [
+        "newzy-life-0.9.29.apk|sha256:0f60ad2bb3d845d700e6d5800c46abd318a654a0210b8c81960b98f52eeeccb2"
+      ]
+    },
+    {
+      "id": 484425950,
+      "tag_name": "v0.9.28",
+      "draft": false,
+      "published_at": "2026-12-16T07:43:34Z",
+      "assets": [
+        "newzy-life-0.9.28.apk|sha256:7ed491a36862c03bb6188427c3519a8f82a511a1f42b02c3603e1fc5d777a4f6"
+      ]
+    },
+    {
+      "id": 481996049,
+      "tag_name": "v0.9.27",
+      "draft": false,
+      "published_at": "2026-12-14T17:01:28Z",
+      "assets": [
+        "newzy-life-0.9.27.apk|sha256:b2530604795d0072d416b44e76833b346b503055c22a4c8195de5f5d6386c5a0"
+      ]
+    },
+    {
+      "id": 481981682,
+      "tag_name": "v0.9.26",
+      "draft": false,
+      "published_at": "2026-12-14T16:51:01Z",
+      "assets": [
+        "newzy-life-0.9.26.apk|sha256:497f1bba1d0303ead959f89eb7311b2a4c68267e3f316f69efedf4c58adcd433"
+      ]
+    },
+    {
+      "id": 481974897,
+      "tag_name": "v0.9.25",
+      "draft": false,
+      "published_at": "2026-12-14T16:46:09Z",
+      "assets": [
+        "newzy-life-0.9.25.apk|sha256:cd18c68a3a7ed66b7acca99cac4d1cf8e8eca1cc0bb4b356626cc1b5b2dcc70f"
+      ]
+    },
+    {
+      "id": 481972590,
+      "tag_name": "v0.9.24",
+      "draft": false,
+      "published_at": "2026-12-14T16:44:29Z",
+      "assets": [
+        "newzy-life-0.9.24.apk|sha256:9de6706fe9520ca7689df22908171c39c17d33618af250cc4c948818b19a8611"
+      ]
+    },
+    {
+      "id": 481954681,
+      "tag_name": "v0.9.23",
+      "draft": false,
+      "published_at": "2026-12-14T16:32:07Z",
+      "assets": [
+        "newzy-life-0.9.23.apk|sha256:50d4db82e5f6c031f8a8ea481e78425f5e54e111875ea682fc341d0818939f20"
+      ]
+    },
+    {
+      "id": 481952176,
+      "tag_name": "v0.9.22",
+      "draft": false,
+      "published_at": "2026-12-14T16:30:20Z",
+      "assets": [
+        "newzy-life-0.9.22.apk|sha256:ac37450a16ee3c5a6bccfbf6727a5fb6f1649559cd6163941c89c43b352c2f9c"
+      ]
+    },
+    {
+      "id": 481949635,
+      "tag_name": "v0.9.21",
+      "draft": false,
+      "published_at": "2026-12-14T16:28:30Z",
+      "assets": [
+        "newzy-life-0.9.21.apk|sha256:48815fa7e055945d4f9ae56713d4d7d7105758e86238db5d33cdbb8100ed245d"
+      ]
+    },
+    {
+      "id": 481945970,
+      "tag_name": "v0.9.20",
+      "draft": false,
+      "published_at": "2026-12-14T16:25:48Z",
+      "assets": [
+        "newzy-life-0.9.20.apk|sha256:cb0b7475205fbe237d9b53a5efae4cc99362eda26caa3e8ded011fca4acb0b77"
+      ]
+    },
+    {
+      "id": 481943318,
+      "tag_name": "v0.9.19",
+      "draft": false,
+      "published_at": "2026-12-14T16:23:51Z",
+      "assets": [
+        "newzy-life-0.9.19.apk|sha256:6e5079692f8cf744f12524b65321088810fbcca721c07c5f0ce2febad970124d"
+      ]
+    },
+    {
+      "id": 481910551,
+      "tag_name": "v0.9.18",
+      "draft": false,
+      "published_at": "2026-12-14T16:00:21Z",
+      "assets": [
+        "newzy-life-0.9.18.apk|sha256:f69b7f4b44fd8e2e783c6e9b56ac18c7906b86fc7cc8c9b1d00f2be8a43c158e"
+      ]
+    },
+    {
+      "id": 481902756,
+      "tag_name": "v0.9.17",
+      "draft": false,
+      "published_at": "2026-12-14T15:54:53Z",
+      "assets": [
+        "newzy-life-0.9.17.apk|sha256:d023cfcf6492b25029bd41fad65e2bffcf37a2c7987c80a7f2377b1679c9784c"
+      ]
+    },
+    {
+      "id": 481623358,
+      "tag_name": "v0.9.16",
+      "draft": false,
+      "published_at": "2026-12-14T12:39:49Z",
+      "assets": [
+        "newzy-life-0.9.16.apk|sha256:32ff5ea14c3da0599943bf376dfdc75399dc18d2f8126896eeaec8c6a391e646"
+      ]
+    },
+    {
+      "id": 481581650,
+      "tag_name": "v0.9.15",
+      "draft": false,
+      "published_at": "2026-12-14T12:07:02Z",
+      "assets": [
+        "newzy-life-0.9.15.apk|sha256:cab5a8b7826a7627135d402f1edbf4752c4b5c60aac4121877019c608c3eb365"
+      ]
+    },
+    {
+      "id": 481573520,
+      "tag_name": "v0.9.14",
+      "draft": false,
+      "published_at": "2026-12-14T12:00:08Z",
+      "assets": [
+        "newzy-life-0.9.14.apk|sha256:00943d26463b0f2f0077eab204465809b3c5edb2d891d66ea50ccb5b6e67023a"
+      ]
+    },
+    {
+      "id": 481555064,
+      "tag_name": "v0.9.13",
+      "draft": false,
+      "published_at": "2026-12-14T11:44:34Z",
+      "assets": [
+        "newzy-life-0.9.13.apk|sha256:6f25196cac9d941f98257b9ea14fb2d1afce0d6386000f1fa07c5993b7300ded"
+      ]
+    },
+    {
+      "id": 481548974,
+      "tag_name": "v0.9.12",
+      "draft": false,
+      "published_at": "2026-12-14T11:39:25Z",
+      "assets": [
+        "newzy-life-0.9.12.apk|sha256:b07ecb51670b4e3e260b183374a82be0e7a4fe19c606b78987ed9192cb7d5296"
+      ]
+    },
+    {
+      "id": 481540223,
+      "tag_name": "v0.9.11",
+      "draft": false,
+      "published_at": "2026-12-14T11:31:57Z",
+      "assets": [
+        "newzy-life-0.9.11.apk|sha256:7c2cb7f84e7d19a415038b8f44ce1e102eed0af8e9690203fdef7aa97412bcbc"
+      ]
+    },
+    {
+      "id": 481477232,
+      "tag_name": "v0.9.10",
+      "draft": false,
+      "published_at": "2026-12-14T10:42:02Z",
+      "assets": [
+        "newzy-life-0.9.10.apk|sha256:2d2ca3ce7972bb946eecc478c4fbfe267ce4f4ff8aee950f84bc69f76ad6660c"
+      ]
+    },
+    {
+      "id": 481471465,
+      "tag_name": "v0.9.9",
+      "draft": false,
+      "published_at": "2026-12-14T10:37:05Z",
+      "assets": [
+        "newzy-life-0.9.9.apk|sha256:2288bf75009d9ada6d9bf453645f866d6a8bbd5d68278c7cdc402f095491eceb"
+      ]
+    },
+    {
+      "id": 481462683,
+      "tag_name": "v0.9.8",
+      "draft": false,
+      "published_at": "2026-12-14T10:30:12Z",
+      "assets": [
+        "newzy-life-0.9.8.apk|sha256:20c7695140713c4effa631c21e24a862029b9e01b758f639fad1d59cf27b5978"
+      ]
+    },
+    {
+      "id": 481374574,
+      "tag_name": "v0.9.7",
+      "draft": false,
+      "published_at": "2026-12-14T09:29:48Z",
+      "assets": [
+        "newzy-life-0.9.7.apk|sha256:d3eb6d60290c1c97699bcd799462c2cbc213303f4cfafd82f7fc1a3a9e49b12a"
+      ]
+    },
+    {
+      "id": 481328976,
+      "tag_name": "v0.9.6",
+      "draft": false,
+      "published_at": "2026-12-14T08:49:49Z",
+      "assets": [
+        "newzy-life-0.9.6.apk|sha256:0d63f9d0d0d8bee0162b385f439a67c1904515670d26b7ec6c90cb527c1e14b6"
+      ]
+    },
+    {
+      "id": 481303735,
+      "tag_name": "v0.9.5",
+      "draft": false,
+      "published_at": "2026-12-14T08:25:55Z",
+      "assets": [
+        "newzy-life-0.9.5.apk|sha256:070e4ab1924f4aa24661cefd6e4e0887a5eef4ccd0821bfb67d69991df4693ca"
+      ]
+    },
+    {
+      "id": 481286670,
+      "tag_name": "v0.9.4",
+      "draft": false,
+      "published_at": "2026-12-14T08:09:34Z",
+      "assets": [
+        "newzy-life-0.9.4.apk|sha256:bbdc5300cd3b2035849aff732fddca9e3dd5bcb51f227b9f94b34c566eda9820"
+      ]
+    },
+    {
+      "id": 481276328,
+      "tag_name": "v0.9.3",
+      "draft": false,
+      "published_at": "2026-12-14T07:59:09Z",
+      "assets": [
+        "newzy-life-0.9.3.apk|sha256:8a92509a60b0c9fba779db4335aa98094db779049d4a02962f71d4bf7ab73ae0"
+      ]
+    },
+    {
+      "id": 481269272,
+      "tag_name": "v0.9.2",
+      "draft": false,
+      "published_at": "2026-12-14T07:52:07Z",
+      "assets": [
+        "newzy-life-0.9.2.apk|sha256:065cb9a205f2bcfa9f98ffe89aedfcd060aac03f58146cadd3921d4c65c64f86"
+      ]
+    },
+    {
+      "id": 481261194,
+      "tag_name": "v0.9.1",
+      "draft": false,
+      "published_at": "2026-12-14T07:43:15Z",
+      "assets": [
+        "newzy-life-0.9.1.apk|sha256:03390cae574137ecd59cf574a4c20db31492ec9aca7bbf122fa5159604116943"
+      ]
+    },
+    {
+      "id": 481249958,
+      "tag_name": "v0.9.0",
+      "draft": false,
+      "published_at": "2026-12-14T07:31:18Z",
+      "assets": [
+        "newzy-life-0.9.0.apk|sha256:7b6da22464c4e7d8d2022530a7b20392a3f39d2a76dff0187e5a6627f5d090f6"
+      ]
+    },
+    {
+      "id": 481239501,
+      "tag_name": "v0.8.4",
+      "draft": false,
+      "published_at": "2026-12-14T07:20:07Z",
+      "assets": [
+        "newzy-life-0.8.4.apk|sha256:a36ab8ab93ca2b493a7f4fcfeaedc4f88da083d02fe748277782310881fe196e"
+      ]
+    },
+    {
+      "id": 481200269,
+      "tag_name": "v0.8.3",
+      "draft": false,
+      "published_at": "2026-12-14T06:33:57Z",
+      "assets": [
+        "newzy-life-0.8.3.apk|sha256:45965e80b85ee5dab4c3fccdeb2aaf427990740f113e752d7d4ec37861ccb19f"
+      ]
+    },
+    {
+      "id": 481192410,
+      "tag_name": "v0.8.2",
+      "draft": false,
+      "published_at": "2026-12-14T06:24:55Z",
+      "assets": [
+        "newzy-life-0.8.2.apk|sha256:b2afb8a346bfc5ea6ccb4bc71690d3a350d813980f36cb4d3aff80942202d220"
+      ]
+    },
+    {
+      "id": 481188074,
+      "tag_name": "v0.8.1",
+      "draft": false,
+      "published_at": "2026-12-14T06:19:49Z",
+      "assets": [
+        "newzy-life-0.8.1.apk|sha256:dd4923fc20fbaf117ea280a914c85a85265d830bff0665d3815b23f5b86d3856"
+      ]
+    },
+    {
+      "id": 481179773,
+      "tag_name": "v0.8.0",
+      "draft": false,
+      "published_at": "2026-12-14T06:09:21Z",
+      "assets": [
+        "newzy-life-0.8.0.apk|sha256:274e530aeafa041016cde69d6419ad0d069aad6a34e73964cede3754791ebc8d"
+      ]
+    },
+    {
+      "id": 481173479,
+      "tag_name": "v0.7.9",
+      "draft": false,
+      "published_at": "2026-12-14T06:01:22Z",
+      "assets": [
+        "newzy-life-0.7.9.apk|sha256:e6a1ce89ed6b0c38541db07e5c833f4ce30203be9254bc46e3979f59a924a84d"
+      ]
+    },
+    {
+      "id": 481166889,
+      "tag_name": "v0.7.8",
+      "draft": false,
+      "published_at": "2026-12-14T05:52:41Z",
+      "assets": [
+        "newzy-life-0.7.8.apk|sha256:fa8845ad57d225e3526265d3114604209cbec456bc53676054f50efb00359f81"
+      ]
+    },
+    {
+      "id": 481156092,
+      "tag_name": "v0.7.7",
+      "draft": false,
+      "published_at": "2026-12-14T05:37:38Z",
+      "assets": [
+        "newzy-life-0.7.7.apk|sha256:c5711cd844c1863a667ad202dc63455191358a27fa9e6e805bf8cd76229ec157"
+      ]
+    },
+    {
+      "id": 481146606,
+      "tag_name": "v0.7.6",
+      "draft": false,
+      "published_at": "2026-12-14T05:23:53Z",
+      "assets": [
+        "newzy-life-0.7.6.apk|sha256:6cbec602f67210347e1b095eb9af3069b0e15be57ef62f78ed5f079c7c24d7aa"
+      ]
+    },
+    {
+      "id": 481114395,
+      "tag_name": "v0.7.5",
+      "draft": false,
+      "published_at": "2026-12-14T04:37:20Z",
+      "assets": [
+        "newzy-life-0.7.5.apk|sha256:e9c6fcbe43fc36b78455944f69d65739cb2321598cdf66713e7925d600550219"
+      ]
+    },
+    {
+      "id": 481113231,
+      "tag_name": "v0.7.4",
+      "draft": false,
+      "published_at": "2026-12-14T04:35:30Z",
+      "assets": [
+        "newzy-life-0.7.4.apk|sha256:533d876ea3ddef0061948a2fe7227af79210e3f55b734bd0decc0a8b0d809543"
+      ]
+    },
+    {
+      "id": 481109700,
+      "tag_name": "v0.7.3",
+      "draft": false,
+      "published_at": "2026-12-14T04:30:17Z",
+      "assets": [
+        "newzy-life-0.7.3.apk|sha256:c7dc510482472e89054bc11bead63b52bdcccfebb075def41143f0dea9ebd6be"
+      ]
+    },
+    {
+      "id": 481103561,
+      "tag_name": "v0.7.2",
+      "draft": false,
+      "published_at": "2026-12-14T04:21:47Z",
+      "assets": [
+        "newzy-life-0.7.2.apk|sha256:ec84e5e37f911b3ad3df1e7005473f51344d90710f3c37a8f4ebf7a4cc8d3dce"
+      ]
+    },
+    {
+      "id": 481066744,
+      "tag_name": "v0.7.1",
+      "draft": false,
+      "published_at": "2026-12-14T03:27:23Z",
+      "assets": [
+        "newzy-life-0.7.1.apk|sha256:2fa482b08719d559ea9444a1931a8be7394d12d06658e0086994f58feac13d19"
+      ]
+    },
+    {
+      "id": 481029192,
+      "tag_name": "v0.7.0",
+      "draft": false,
+      "published_at": "2026-12-14T02:34:22Z",
+      "assets": [
+        "newzy-life-0.7.0.apk|sha256:87871e29a6fc69ff9e3cfe5d3c80c563abea80a91c53f652d9fa77e450a3231d"
+      ]
+    },
+    {
+      "id": 480979541,
+      "tag_name": "v0.6.1",
+      "draft": false,
+      "published_at": "2026-12-14T01:18:22Z",
+      "assets": [
+        "newzy-life-0.6.1.apk|sha256:cf218a87fc5d7039c17b63be4cde098ed66fc91784bdbe7d9ca904da955f04b5"
+      ]
+    },
+    {
+      "id": 480961753,
+      "tag_name": "v0.6.0",
+      "draft": false,
+      "published_at": "2026-12-14T00:51:04Z",
+      "assets": [
+        "newzy-life-0.6.0.apk|sha256:e265d3e5412a007f9a2e51b059fe8db9fc04e2522dc1c1d51b0f36195f9fdeea"
+      ]
+    },
+    {
+      "id": 480946897,
+      "tag_name": "v0.5.1",
+      "draft": false,
+      "published_at": "2026-12-14T00:27:13Z",
+      "assets": [
+        "newzy-life-0.5.1.apk|sha256:c0a98928ffcf6277316a80c33643fef0161ed9700c1a3708be94f4341615e4bd"
+      ]
+    },
+    {
+      "id": 480941003,
+      "tag_name": "v0.5.0",
+      "draft": false,
+      "published_at": "2026-12-14T00:18:09Z",
+      "assets": [
+        "newzy-life-0.5.0.apk|sha256:4ef79c3a7c40b09bea4c9f62345a722da1c6c8e78a600bde5eec16be4b80a46f"
+      ]
+    },
+    {
+      "id": 480903796,
+      "tag_name": "v0.4.9",
+      "draft": false,
+      "published_at": "2026-12-13T23:19:14Z",
+      "assets": [
+        "newzy-life-0.4.9.apk|sha256:cf516caf5ef12c52bb876a97234e370dc4bb557256ffd832aa13733a16deec86"
+      ]
+    },
+    {
+      "id": 480902335,
+      "tag_name": "v0.4.8",
+      "draft": false,
+      "published_at": "2026-12-13T23:16:55Z",
+      "assets": [
+        "newzy-life-0.4.8.apk|sha256:8b7a20bc53d28c7d950ccf81c6281f2f06e7246ef493d4298bfa23e2d16474cc"
+      ]
+    },
+    {
+      "id": 480869775,
+      "tag_name": "v0.4.7",
+      "draft": false,
+      "published_at": "2026-12-13T22:28:26Z",
+      "assets": [
+        "newzy-life-0.4.7.apk|sha256:e6949c2d3822249f84ba3f22561242095fe3262deba486d9cc095c0c4efe9849"
+      ]
+    },
+    {
+      "id": 480866722,
+      "tag_name": "v0.4.6",
+      "draft": false,
+      "published_at": "2026-12-13T22:23:40Z",
+      "assets": [
+        "newzy-life-0.4.6.apk|sha256:44409c6f14ef6127ffe72c4512bca51072f768f89245c3f9cac9f48b36c264cd"
+      ]
+    },
+    {
+      "id": 480832394,
+      "tag_name": "v0.4.5",
+      "draft": false,
+      "published_at": "2026-12-13T21:40:10Z",
+      "assets": [
+        "newzy-life-0.4.5.apk|sha256:1f18e2586bd038714fc4f3fd80a0712bdb7f842d04e6b0cc717558efedb4d689"
+      ]
+    },
+    {
+      "id": 480818128,
+      "tag_name": "v0.4.4",
+      "draft": false,
+      "published_at": "2026-12-13T21:20:36Z",
+      "assets": [
+        "newzy-life-0.4.4.apk|sha256:032880ef50ee06cf5881b99f362f73db2929fea5403431b87d9254bde1ce3438"
+      ]
+    },
+    {
+      "id": 480815492,
+      "tag_name": "v0.4.3",
+      "draft": false,
+      "published_at": "2026-12-13T21:16:46Z",
+      "assets": [
+        "newzy-life-0.4.3.apk|sha256:c6460f8617d2d6781d96d928d5b39e857739e21376f1fa0e15c2b94efbf57c3d"
+      ]
+    },
+    {
+      "id": 480776594,
+      "tag_name": "v0.4.2",
+      "draft": false,
+      "published_at": "2026-12-13T20:23:46Z",
+      "assets": [
+        "newzy-life-0.4.2.apk|sha256:11c50f620eef73085b0b9ddce3a8ff56a0e31dbed794003247878b5ef31a364b"
+      ]
+    },
+    {
+      "id": 480771959,
+      "tag_name": "v0.4.1",
+      "draft": false,
+      "published_at": "2026-12-13T20:17:38Z",
+      "assets": [
+        "newzy-life-0.4.1.apk|sha256:b27ff4cdcd2305a694ddac7d79c23af7a8b89c5cadb5b4fb60763ff1efa90b37"
+      ]
+    },
+    {
+      "id": 480762593,
+      "tag_name": "v0.4.0",
+      "draft": false,
+      "published_at": "2026-12-13T20:05:09Z",
+      "assets": [
+        "newzy-life-0.4.0.apk|sha256:5ebf1d758ae740f5dabfebbeb0e67f482dbd893ee8db2e4436ab3fbe5db6e0ea"
+      ]
+    },
+    {
+      "id": 480499068,
+      "tag_name": "v0.3.2",
+      "draft": false,
+      "published_at": "2026-12-13T14:33:01Z",
+      "assets": [
+        "newzy-life-0.3.2.apk|sha256:738eca51eb4f65210d959839c4948b1eb986b13d93ce7e83f1b018b957839c12"
+      ]
+    },
+    {
+      "id": 480495237,
+      "tag_name": "v0.3.1",
+      "draft": false,
+      "published_at": "2026-12-13T14:28:22Z",
+      "assets": [
+        "newzy-life-0.3.1.apk|sha256:d25dceebbf158d1003d11de6e4bad7197498233a8cf3fd27e2a4305efe6d1640"
+      ]
+    },
+    {
+      "id": 480492399,
+      "tag_name": "v0.3.0",
+      "draft": false,
+      "published_at": "2026-12-13T14:24:59Z",
+      "assets": [
+        "newzy-life-0.3.0.apk|sha256:18bfcb5d1ef0781f3f27c2004648b8db06ef7be4d032262ab74d09d55ec8ee13"
+      ]
+    },
+    {
+      "id": 480485028,
+      "tag_name": "v0.2.0",
+      "draft": false,
+      "published_at": "2026-12-13T14:15:27Z",
+      "assets": [
+        "newzy-life-0.2.0.apk|sha256:e309eed4f0e6cb28cc304cf8c1a80d0c7fd373d01f01dddfb8ee2fbfb2b93455"
+      ]
+    }
+  ]
+}
