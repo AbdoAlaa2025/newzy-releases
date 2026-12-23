@@ -1,0 +1,8 @@
+{
+  "digest": "40b38ebe40b784c79505f98bde72fd84b0e695dc9a63bfabccb8b29fea4a86e0",
+  "assets": [
+    "newzy-life-0.9.124.apk:sha256:2b2a717df44f2bd54245e34089352d185beb8765d9117c011c16fdf016d1088a",
+    "t168.log:sha256:c613b649aaf365e9129b33e8a209bed42325956dc274515217a53c450e419272",
+    "test-proof.json:sha256:5878b72d2d33efba05ada4edce353f1355ffec1ae4bb986e305a8b6cfd50289a"
+  ]
+}
