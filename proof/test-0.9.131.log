@@ -1,0 +1,20 @@
+== 0/8 build props vs export_presets.cfg ==
+props pkg=com.abdoalaa.newzylife code=175 name=0.9.131 | preset pkg=com.abdoalaa.newzylife code=175 name=0.9.131
+PASS build props
+== 1/6 content parity (data/catalog.json vs code) ==
+PASS content-check
+== 2/6 save integrity (26 groups) ==
+PASS save-check
+== 3/6 backup export -> corrupt -> restore, both restore paths ==
+PASS restore-test (both paths)
+PASS backup-test
+== 5/6 updater failure path ==
+PASS upfailtest
+== 6/6 first 60 seconds ==
+PASS first-run
+== 7/7 boot update plan (data/wifi/offline) ==
+PASS boot-update
+== 8/8 boot loading steps ==
+PASS boot-steps
+SUMMARY: 8 checks passed · rc=0
+TESTS_OK
