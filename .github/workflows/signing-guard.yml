@@ -275,8 +275,19 @@ jobs:
         if: failure() && (github.event_name == 'release' || inputs.tag != '')
         env:
           REPO: ${{ github.repository }}
+          REL_ID: ${{ github.event.release.id }}
         run: |
           set -uo pipefail
+          # رن قديم على إصدار اتغيّر أو اتمسح ممنوع يرجّع الإصدار الحالي draft:
+          # بنقارن رقم الإصدار اللي الرن ده اتعمل عليه بالإصدار اللي شايل التاج دلوقتي.
+          CUR_ID=$(gh api "repos/$REPO/releases/tags/${{ env.REL_TAG }}" --jq .id 2>/dev/null || echo "")
+          if [ -z "$CUR_ID" ]; then echo "مفيش إصدار بالتاج ده دلوقتي — مفيش رجوع"; exit 0; fi
+          if [ -n "${REL_ID:-}" ] && [ "$CUR_ID" != "$REL_ID" ]; then
+            echo "الرن ده على إصدار قديم (event=$REL_ID · الحالي=$CUR_ID) — مفيش رجوع"; exit 0
+          fi
+          if [ "$(gh api "repos/$REPO/releases/$CUR_ID" --jq .draft)" = "true" ]; then
+            echo "الإصدار draft خلاص — مفيش رجوع تاني"; exit 0
+          fi
           gh release edit "${{ env.REL_TAG }}" --draft
           echo "::error::الإصدار ${{ env.REL_TAG }} رجع draft — مش منشور لحد ما يتصلح"
           # ممنوع version.json يفضل بيعلن نسخة لينكها 404 — ده بيعمل «الحزمة خاطئة» عند المستخدم.
