@@ -443,14 +443,25 @@ jobs:
           if [ -n "$APK_DIG" ]; then
             [ "$GOT" = "${APK_DIG#sha256:}" ] || fail "بصمة الملف اللي نزل ($GOT) مش بصمة الإصدار ($APK_DIG)"
           fi
+          # الفيد بيتقري من CDN، وتحديثه بيوصل متأخر دقايق. القراءة بتتعاد بـbackoff
+          # (٥ / ١٥ / ٤٥ ثانية) — لكن ملف الـAPK نفسه لو بصمته غلط، فشل فورًا من غير إعادة:
+          # إعادة المحاولة للقراءة بس، مش لتغطية ملف غلط.
+          fetch_feed() {
+            curl -sS -o /tmp/ver.json -w '%{http_code}' --max-time 20 "https://raw.githubusercontent.com/$REPO/main/version.json" || echo 000
+          }
           ok=0
-          for i in 1 2 3 4 5 6; do
-            code=$(curl -sS -o /tmp/ver.json -w '%{http_code}' --max-time 20 "https://raw.githubusercontent.com/$REPO/main/version.json" || echo 000)
-            if [ "$code" = "200" ]; then ok=1; break; fi
-            echo "::warning::version.json attempt $i/6: HTTP $code"; sleep 5
+          for w in 0 5 15 45; do
+            [ "$w" != "0" ] && sleep "$w"
+            code=$(fetch_feed)
+            if [ "$code" = "200" ]; then ok=1; echo "version.json read ok (wait=$w)"; break; fi
+            echo "::warning::version.json HTTP $code (انتظار $w)"
           done
-          [ "$ok" = "1" ] || fail "مش قادر أجيب version.json بعد ٦ محاولات"
-          REL_TAG="$REL_TAG" APK_URL="$APK_URL" APK_SIZE="$APK_SIZE" GOT="$GOT" python3 - <<'PYVER'
+          [ "$ok" = "1" ] || fail "مش قادر أجيب version.json بعد ٤ محاولات (٥/١٥/٤٥ ثانية)"
+          for attempt in 1 2 3; do
+            sleep $(( attempt == 1 ? 0 : (attempt == 2 ? 5 : 15) ))
+            code=$(fetch_feed)
+            [ "$code" = "200" ] || { echo "::warning::فيد HTTP $code محاولة $attempt"; continue; }
+            if REL_TAG="$REL_TAG" APK_URL="$APK_URL" APK_SIZE="$APK_SIZE" GOT="$GOT" python3 - <<'PYVER'
           import json, os, re, sys
           tag = os.environ["REL_TAG"]; url = os.environ["APK_URL"]
           sha = os.environ["GOT"]
@@ -477,6 +488,11 @@ jobs:
               sys.exit(1)
           print("feed ok: %s / %s / %s" % (ver, code, sha))
           PYVER
+            then FEED_OK=1; echo "feed matches (attempt=$attempt)"; break
+            fi
+            echo "::warning::الفيد لسه مش مطابق (محاولة $attempt) — ده تأخير انتشار، إعادة قراءة"
+          done
+          [ "${FEED_OK:-0}" = "1" ] || fail "الفيد مش مطابق للإصدار بعد ٣ قراءات — تأكد إن version.json اتحدّث فعلًا"
           FURL=$(python3 -c 'import json;d=json.load(open("/tmp/ver.json"));print(d.get("url") or d.get("apkUrl") or "")')
           fcode=$(curl -sSL -o /dev/null -w '%{http_code}' --max-time 600 "$FURL" || echo 000)
           [ "$fcode" = "200" ] || fail "لينك الفيد ($FURL) رجّع HTTP $fcode — المستخدم هيشوف تحديث والتنزيل يفشل"
