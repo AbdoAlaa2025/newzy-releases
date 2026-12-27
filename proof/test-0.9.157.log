@@ -1,0 +1,26 @@
+== 0/8 build props vs export_presets.cfg ==
+props pkg=com.abdoalaa.newzylife code=201 name=0.9.157 | preset pkg=com.abdoalaa.newzylife code=201 name=0.9.157
+PASS build props
+== 1/6 content parity (data/catalog.json vs code) ==
+PASS content-check
+== 2/6 save integrity (26 groups) ==
+PASS save-check
+== 3/6 backup export -> corrupt -> restore, both restore paths ==
+PASS restore-test (both paths)
+PASS backup-test
+== 5/6 updater failure path ==
+PASS upfailtest
+== 6/6 first 60 seconds ==
+PASS first-run
+== 7/7 boot update plan (data/wifi/offline) ==
+PASS boot-update
+== 8/8 boot loading steps ==
+PASS boot-steps
+== 9/9 version chip matches build ==
+PASS ver-chip VER_CHECK chip=الإصدار 0.9.157 build=0.9.157 ok=true
+== 10/10 saved looks (بند ٣٣) ==
+PASS outfit-save OUTFIT_TEST ok=true save=true count=3 apply=true restored=true keys=14 full_look=true delete count=2
+== 11/11 photo filters (بند ٣١) ==
+PASS photo-filters PHOTO_FILTER_TEST ok=true m0=0.42/0.50/0.66 m1=0.50/0.53/0.56 m2=0.36/0.51/0.80 m3=0.53/0.53/0.53 m4=0.51/0.54/0.62
+SUMMARY: 11 checks passed · rc=0
+TESTS_OK
