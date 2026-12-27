@@ -52,8 +52,22 @@ jobs:
 
       - name: جلب السجل المركزي
         run: |
-          set -euo pipefail
-          curl -fsSL "$REGISTRY_URL" -o /tmp/fp.json
+          set -uo pipefail
+          # raw.githubusercontent.com بيرد 502/503 من غير سابق إنذار. محاولة واحدة
+          # كانت كفاية إن الحارس يفشل على إصدار سليم، فبقى ٦ محاولات بمهلة ٥ ثواني.
+          ok=0
+          for i in 1 2 3 4 5 6; do
+            code=$(curl -sS -o /tmp/fp.json -w '%{http_code}' --max-time 20 "$REGISTRY_URL" || echo 000)
+            if [ "$code" = "200" ] && python3 -c 'import json;json.load(open("/tmp/fp.json"))' 2>/dev/null; then
+              ok=1; echo "registry attempt $i/6: HTTP $code — ok"; break
+            fi
+            echo "::warning::registry attempt $i/6: HTTP $code — إعادة المحاولة بعد ٥ ثواني"
+            sleep 5
+          done
+          if [ "$ok" != "1" ]; then
+            echo "::error::السجل المركزي مش قابل للجلب بعد ٦ محاولات ($REGISTRY_URL) — الحارس مش قادر يتحقق من البصمة، والنشر بيقف."
+            exit 1
+          fi
           echo "registry version: $(jq -r '.version' /tmp/fp.json) — apps: $(jq -r '.apps | length' /tmp/fp.json)"
 
       - name: بصمة أصول الإصدار (هل الملفات اتغيّرت؟)
@@ -292,7 +306,7 @@ jobs:
           echo "::error::الإصدار ${{ env.REL_TAG }} رجع draft — مش منشور لحد ما يتصلح"
           # ممنوع version.json يفضل بيعلن نسخة لينكها 404 — ده بيعمل «الحزمة خاطئة» عند المستخدم.
           python3 - <<'PY'
-          import json, os, re, base64, urllib.request
+          import json, os, re, time, base64, urllib.request
 
           repo = os.environ["REPO"]; tag = os.environ["REL_TAG"]; tok = os.environ["GH_TOKEN"]
 
@@ -322,6 +336,103 @@ jobs:
           body = json.dumps({"message": "version.json -> %s (رجوع بعد رفض %s)" % (ver, tag),
                              "content": base64.b64encode(json.dumps(d, ensure_ascii=False, indent=2).encode()).decode(),
                              "sha": cur["sha"]}).encode()
-          out = api("https://api.github.com/repos/%s/contents/version.json" % repo, data=body, method="PUT")
+          out = None
+          for i in range(1, 4):
+              try:
+                  out = api("https://api.github.com/repos/%s/contents/version.json" % repo, data=body, method="PUT")
+                  break
+              except Exception as e:
+                  print("::warning::رجوع الفيد محاولة %d/3 فشلت: %s" % (i, e))
+                  time.sleep(5)
+          if out is None:
+              print("::error::مش قادر أرجّع الفيد — version.json ممكن يكون لسه بيعلن %s ولينكه بيرجع 404 للمستخدم. صلّحه بإيدك." % tag)
+              raise SystemExit(1)
           print("::error::الفيد رجع لـ%s — commit %s" % (ver, out["commit"]["sha"]))
           PY
+          # تأكيد أخير: الفيد مابقاش بيشاور على النسخة المرفوضة. لو لسه، ده بالظبط
+          # اللي بيعمل «فيه تحديث» والتنزيل يفشل عند المستخدم — لازم يبان بصوت عالي.
+          for i in 1 2 3 4 5 6; do
+            sleep 5
+            FEED_URL=$(curl -sS --max-time 20 "https://raw.githubusercontent.com/$REPO/main/version.json" 2>/dev/null | python3 -c 'import sys,json;d=json.load(sys.stdin);print(d.get("url") or d.get("apkUrl") or "")' 2>/dev/null || echo "")
+            if [ -n "$FEED_URL" ] && ! printf '%s' "$FEED_URL" | grep -q "${{ env.REL_TAG }}"; then
+              echo "feed_clean=1 attempt=$i feed_url=$FEED_URL"
+              break
+            fi
+            echo "::warning::version.json لسه بيشاور على ${{ env.REL_TAG }} (محاولة $i/6)"
+            if [ "$i" = "6" ]; then
+              echo "::error::version.json لسه بيعلن النسخة المرفوضة ${{ env.REL_TAG }} — المستخدم هيشوف تحديث والتنزيل هيفشل. صلّح الفيد بإيدك."
+              exit 1
+            fi
+          done
+
+  publish-verify:
+    # بوابة ما بعد النشر: الحارس ممكن يعدّي والإصدار يفضل draft، أو الفيد يفضل بيشاور
+    # على لينك 404 — والمستخدم يشوف «فيه تحديث» والتنزيل يفشل. أي حالة غير
+    # «منشور + الملف بينزل 200 + البصمة مطابقة + الفيد بيشاور على نفس النسخة» = أحمر بصوت عالي.
+    needs: guard
+    if: always() && needs.guard.result == 'success' && (github.event_name == 'release' || inputs.tag != '')
+    runs-on: ubuntu-latest
+    timeout-minutes: 15
+    steps:
+      - name: منشور + تحميل مجهول 200 + بصمة مطابقة + الفيد على نفس النسخة
+        env:
+          GH_TOKEN: ${{ github.token }}
+          REPO: ${{ github.repository }}
+          REL_TAG: ${{ github.event.release.tag_name || inputs.tag }}
+        run: |
+          set -uo pipefail
+          fail() { echo "::error::$1"; exit 1; }
+          REL=$(gh api "repos/$REPO/releases/tags/$REL_TAG" 2>/dev/null) || fail "مفيش إصدار بالتاج $REL_TAG"
+          DRAFT=$(printf '%s' "$REL" | jq -r .draft)
+          [ "$DRAFT" = "false" ] || fail "الإصدار $REL_TAG لسه draft — مش منشور للمستخدم"
+          APK_URL=$(printf '%s' "$REL" | jq -r '[.assets[] | select(.state=="uploaded" and (.name|endswith(".apk")))][0].browser_download_url // empty')
+          APK_SIZE=$(printf '%s' "$REL" | jq -r '[.assets[] | select(.state=="uploaded" and (.name|endswith(".apk")))][0].size // 0')
+          APK_DIG=$(printf '%s' "$REL" | jq -r '[.assets[] | select(.state=="uploaded" and (.name|endswith(".apk")))][0].digest // empty')
+          [ -n "$APK_URL" ] || fail "الإصدار $REL_TAG مفيش فيه APK مرفوع"
+          echo "release apk=$APK_URL size=$APK_SIZE digest=$APK_DIG"
+          code=$(curl -sSL -o /tmp/dl.apk -w '%{http_code}' --max-time 600 "$APK_URL" || echo 000)
+          [ "$code" = "200" ] || fail "التحميل المجهول رجّع HTTP $code — لينك الإصدار مش شغال للمستخدم"
+          GOT=$(sha256sum /tmp/dl.apk | cut -d' ' -f1)
+          SZ=$(stat -c%s /tmp/dl.apk)
+          [ "$SZ" = "$APK_SIZE" ] || fail "حجم الملف اللي نزل ($SZ) مش حجم الأصل ($APK_SIZE)"
+          if [ -n "$APK_DIG" ]; then
+            [ "$GOT" = "${APK_DIG#sha256:}" ] || fail "بصمة الملف اللي نزل ($GOT) مش بصمة الإصدار ($APK_DIG)"
+          fi
+          ok=0
+          for i in 1 2 3 4 5 6; do
+            code=$(curl -sS -o /tmp/ver.json -w '%{http_code}' --max-time 20 "https://raw.githubusercontent.com/$REPO/main/version.json" || echo 000)
+            if [ "$code" = "200" ]; then ok=1; break; fi
+            echo "::warning::version.json attempt $i/6: HTTP $code"; sleep 5
+          done
+          [ "$ok" = "1" ] || fail "مش قادر أجيب version.json بعد ٦ محاولات"
+          REL_TAG="$REL_TAG" APK_URL="$APK_URL" APK_SIZE="$APK_SIZE" GOT="$GOT" python3 - <<'PYVER'
+          import json, os, re, sys
+          tag = os.environ["REL_TAG"]; url = os.environ["APK_URL"]
+          sha = os.environ["GOT"]
+          d = json.load(open("/tmp/ver.json"))
+          m = re.match(r"v(.+)-vc(\d+)$", tag)
+          ver, code = (m.group(1), int(m.group(2))) if m else (tag, 0)
+          bad = []
+          if str(d.get("version")) != ver:
+              bad.append("version: الفيد %s · الإصدار %s" % (d.get("version"), ver))
+          try:
+              if int(d.get("versionCode", -1)) != code:
+                  bad.append("versionCode: الفيد %s · الإصدار %s" % (d.get("versionCode"), code))
+          except (TypeError, ValueError):
+              bad.append("versionCode مش رقم في الفيد: %r" % (d.get("versionCode"),))
+          if (d.get("sha256") or "") != sha:
+              bad.append("sha256: الفيد %s · الملف %s" % (d.get("sha256"), sha))
+          fu = d.get("url") or d.get("apkUrl") or ""
+          if fu != url:
+              bad.append("url: الفيد %s · الإصدار %s" % (fu, url))
+          if bad:
+              print("::error::version.json مش بيوصف الإصدار المنشور — المستخدم هيشوف تحديث ولينك غلط")
+              for b in bad:
+                  print("::error::" + b)
+              sys.exit(1)
+          print("feed ok: %s / %s / %s" % (ver, code, sha))
+          PYVER
+          FURL=$(python3 -c 'import json;d=json.load(open("/tmp/ver.json"));print(d.get("url") or d.get("apkUrl") or "")')
+          fcode=$(curl -sSL -o /dev/null -w '%{http_code}' --max-time 600 "$FURL" || echo 000)
+          [ "$fcode" = "200" ] || fail "لينك الفيد ($FURL) رجّع HTTP $fcode — المستخدم هيشوف تحديث والتنزيل يفشل"
+          echo "PUBLISH_VERIFY_OK $REL_TAG"
