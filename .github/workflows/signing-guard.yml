@@ -126,7 +126,7 @@ jobs:
           true
 
       - name: فحص إثبات التستات (لازم مربوط بـrun من GitHub)
-        if: (github.event_name == 'release' || inputs.tag != '') && steps.assets.outputs.unchanged != 'true'
+        if: github.event_name == 'release' || inputs.tag != ''
         run: |
           set -euo pipefail
           mkdir -p /tmp/proof
@@ -286,7 +286,7 @@ jobs:
           exit $rc
 
       - name: إيقاف النشر لو الحارس رفض + رجوع الفيد لآخر نسخة سليمة
-        if: failure() && (github.event_name == 'release' || inputs.tag != '')
+        if: failure() && github.event_name == 'release'
         env:
           REPO: ${{ github.repository }}
           REL_ID: ${{ github.event.release.id }}
