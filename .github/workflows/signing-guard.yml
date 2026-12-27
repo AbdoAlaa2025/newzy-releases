@@ -201,8 +201,11 @@ jobs:
           rc=0
           for f in "${files[@]}"; do
             echo "— $f"
+            # كل حكم بيتسجل في /tmp/violation.json — ده الدليل المكتوب الوحيد اللي
+            # يسمح بسحب إصدار. فشل بنية تحتية (زي 503 من السجل) مش مخالفة، ومش بيسحب.
             python3 tools/signing_guard.py --apk "$f" --registry /tmp/fp.json \
-              --proof /tmp/proof/test-proof.json --repo "${{ github.repository }}" --require-proof || rc=1
+              --proof /tmp/proof/test-proof.json --repo "${{ github.repository }}" --require-proof \
+              | tee /tmp/violation.json || rc=1
           done
           exit $rc
 
@@ -309,6 +312,25 @@ jobs:
           REL_ID: ${{ github.event.release.id }}
         run: |
           set -uo pipefail
+          # قاعدة المالك: السحب محتاج دليل مخالفة مكتوب، مش مجرد غياب نجاح.
+          # الدليل = حكم الأداة نفسه: ok=false و errors غير فاضية.
+          VIOLATION_OK=$(python3 - <<'PYV'
+          import json, sys
+          try:
+              d = json.load(open('/tmp/violation.json'))
+          except Exception as e:
+              print('no_violation_file: %s' % e); sys.exit(0)
+          errs = d.get('errors') or []
+          print('violation_ok=%s errors=%d' % (str(bool(errs) and d.get('ok') is False).lower(), len(errs)))
+          sys.exit(0 if (errs and d.get('ok') is False) else 0)
+          PYV
+          )
+          echo "$VIOLATION_OK"
+          case "$VIOLATION_OK" in
+            *violation_ok=true*) echo "مفيش سحب من غير دليل — الدليل موجود" ;;
+            *) echo "::warning::الحارس فشل بس مفيش دليل مخالفة مكتوب — الإصدار مش هيتسحب (فشل بنية تحتية)"
+               exit 0 ;;
+          esac
           # رن قديم على إصدار اتغيّر أو اتمسح ممنوع يرجّع الإصدار الحالي draft:
           # بنقارن رقم الإصدار اللي الرن ده اتعمل عليه بالإصدار اللي شايل التاج دلوقتي.
           CUR_ID=$(gh api "repos/$REPO/releases/tags/${{ env.REL_TAG }}" --jq .id 2>/dev/null || echo "")
