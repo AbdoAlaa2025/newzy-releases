@@ -1,0 +1,52 @@
+name: publish-verify
+
+# التحقق الكامل بعد النشر: الفيد واللينك والإصدار لازم يوصفوا نفس الملف.
+# ليه workflow لوحده: الفيد (version.json) بيتحدّث بعد ما حارس التوقيع ينجح، فمطالبته
+# في نفس رن الإصدار كانت بتخلي كل نشر يفشل أول محاولة. هنا بنتحقق على push الفيد نفسه:
+# منشور + تحميل مجهول 200 + حجم وبصمة مطابقة + اللينك اللي في الفيد شغال.
+on:
+  push:
+    branches: [main, master]
+    paths:
+      - "version.json"
+  workflow_dispatch:
+
+jobs:
+  verify:
+    runs-on: ubuntu-latest
+    timeout-minutes: 15
+    steps:
+      - name: الفيد بيوصف إصدار منشور + الملف بينزل + البصمة مطابقة
+        env:
+          GH_TOKEN: ${{ github.token }}
+          REPO: ${{ github.repository }}
+        run: |
+          set -uo pipefail
+          fail() { echo "::error::$1"; exit 1; }
+          # الفيد من الـAPI (مش CDN) — ده اللي المستخدم هيقراه بعد شوية
+          gh api "repos/$REPO/contents/version.json" --jq .content | base64 -d > /tmp/feed.json
+          VER=$(jq -r .version /tmp/feed.json)
+          CODE=$(jq -r .versionCode /tmp/feed.json)
+          SHA=$(jq -r '.sha256 // empty' /tmp/feed.json)
+          URL=$(jq -r '.url // .apkUrl // empty' /tmp/feed.json)
+          [ -n "$VER" ] && [ "$CODE" != "null" ] || fail "version.json ناقص version/versionCode"
+          [ -n "$URL" ] || fail "version.json مفيهوش url"
+          echo "feed ver=$VER code=$CODE sha=${SHA:0:16} url=$URL"
+          TAG="v$VER-vc$CODE"
+          REL=$(gh api "repos/$REPO/releases/tags/$TAG" 2>/dev/null) || fail "الفيد بيعلن $TAG ومفيش إصدار بالاسم ده"
+          DRAFT=$(printf '%s' "$REL" | jq -r .draft)
+          [ "$DRAFT" = "false" ] || fail "الإصدار $TAG لسه draft — الفيد بيوعد بحاجة مش منشورة"
+          code=$(curl -sSL -o /tmp/dl.apk -w '%{http_code}' --max-time 900 "$URL" || echo 000)
+          [ "$code" = "200" ] || fail "لينك الفيد رجّع HTTP $code — المستخدم هيشوف تحديث والتنزيل يفشل"
+          GOT=$(sha256sum /tmp/dl.apk | cut -d' ' -f1)
+          SZ=$(stat -c%s /tmp/dl.apk)
+          [ -n "$SHA" ] || fail "version.json مفيهوش sha256 — مش هنقدر نثبت إن الملف هو اللي اتبنى"
+          [ "$GOT" = "$SHA" ] || fail "بصمة الملف اللي نزل ($GOT) مش بصمة الفيد ($SHA)"
+          FEEDSZ=$(jq -r '.sizeBytes // 0' /tmp/feed.json)
+          [ "$FEEDSZ" = "0" ] || [ "$SZ" = "$FEEDSZ" ] || fail "حجم الملف ($SZ) مش حجم الفيد ($FEEDSZ)"
+          # البصمة اللي في الإصدار نفسه (digest من GitHub) لازم تطابق كمان
+          DIG=$(printf '%s' "$REL" | jq -r '[.assets[] | select(.name|endswith(".apk"))][0].digest // empty')
+          if [ -n "$DIG" ]; then
+            [ "$GOT" = "${DIG#sha256:}" ] || fail "بصمة الملف مش بصمة أصل الإصدار ($DIG)"
+          fi
+          echo "PUBLISH_VERIFY_OK $TAG size=$SZ"

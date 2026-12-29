@@ -492,7 +492,15 @@ jobs:
             fi
             echo "::warning::الفيد لسه مش مطابق (محاولة $attempt) — ده تأخير انتشار، إعادة قراءة"
           done
-          [ "${FEED_OK:-0}" = "1" ] || fail "الفيد مش مطابق للإصدار بعد ٣ قراءات — تأكد إن version.json اتحدّث فعلًا"
+          # الفيد بيتحدّث بعد ما الحارس ينجح (publish_apk.sh) — فمطالبته هنا بتخلي كل نشر
+          # يفشل أول محاولة ويحتاج تدخل يدوي. هنا بنتحقق من اللي ممكن التحقق منه دلوقتي
+          # (منشور + تحميل مجهول + حجم + بصمة)، والتحقق الكامل من الفيد بيتعمل في
+          # publish-verify.yml على push الفيد نفسه.
+          if [ "${FEED_OK:-0}" != "1" ]; then
+            echo "::warning::version.json لسه بيعلن نسخة قديمة — طبيعي وقت النشر (الفيد بيتحدّث بعد الحارس). التحقق الكامل في publish-verify.yml على push الفيد."
+            echo "PUBLISH_VERIFY_DEFERRED $REL_TAG"
+            exit 0
+          fi
           FURL=$(python3 -c 'import json;d=json.load(open("/tmp/ver.json"));print(d.get("url") or d.get("apkUrl") or "")')
           fcode=$(curl -sSL -o /dev/null -w '%{http_code}' --max-time 600 "$FURL" || echo 000)
           [ "$fcode" = "200" ] || fail "لينك الفيد ($FURL) رجّع HTTP $fcode — المستخدم هيشوف تحديث والتنزيل يفشل"
